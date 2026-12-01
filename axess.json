@@ -1,59 +1,33 @@
 {
- "guncellenme": "2026-11-30",
+ "guncellenme": "2026-12-01",
  "kampanyalar": [
   {
-   "id": "axess-axesse-ozel-tumide-5000-tl-indirim",
+   "id": "axess-tefal-ve-wmfde-1000-tl-chip-para-ustelik-9-taksit-firsati",
    "program": "axess",
    "bankalar": [
     "Akbank"
    ],
-   "tur": "diger",
+   "tur": "puan",
    "kategori": "diger",
-   "marka": null,
+   "marka": "Tefal ve WMF",
    "magazalar": [],
-   "baslik": "Axess’e özel Tumi’de 5.000 TL İndirim!",
-   "ozet": "Axess’e özel 27-30 Kasım 2026 tarihleri arasında Tumi mağazaları ve tek 50.000...",
+   "baslik": "Tefal ve WMF'de 1.000 TL chip-para, üstelik 9 taksit fırsatı!",
+   "ozet": "Axess’e özel Tefal, WMF mağazalarında veya tefal.com.tr, wmf.com.tr’de 9...",
    "kazanc": {
-    "deger": null,
-    "birim": null
+    "deger": 1000.0,
+    "birim": "TL_puan",
+    "ek_taksit": 9
    },
    "min_harcama_tl": null,
-   "baslangic": "2026-11-27",
-   "bitis": "2026-11-30",
+   "baslangic": "2026-12-01",
+   "bitis": "2026-12-31",
    "katilim_gerekli": true,
    "katilim_kanali": "Juzdan / SMS",
    "dahil_kartlar": [],
    "haric_kartlar": [],
-   "kaynak_url": "https://www.axess.com.tr/axess/kampanyalar/axesse-ozel-tumide-5000-tl-indirim",
+   "kaynak_url": "https://www.axess.com.tr/axess/kampanyalar/tefal-ve-wmfde-1000-tl-chip-para-ustelik-9-taksit-firsati",
    "durum": "aktif",
-   "detay_okundu": "2026-11-30"
-  },
-  {
-   "id": "axess-axesse-ozel-samsoniteta-4000-tl-indirim",
-   "program": "axess",
-   "bankalar": [
-    "Akbank"
-   ],
-   "tur": "diger",
-   "kategori": "diger",
-   "marka": null,
-   "magazalar": [],
-   "baslik": "Axess’e özel Samsonite’ta 4.000 TL İndirim!",
-   "ozet": "Axess’e özel 27-30 Kasım 2026 tarihleri arasında Samsonite mağazaları ve tek 6...",
-   "kazanc": {
-    "deger": null,
-    "birim": null
-   },
-   "min_harcama_tl": null,
-   "baslangic": "2026-11-27",
-   "bitis": "2026-11-30",
-   "katilim_gerekli": true,
-   "katilim_kanali": "Juzdan / SMS",
-   "dahil_kartlar": [],
-   "haric_kartlar": [],
-   "kaynak_url": "https://www.axess.com.tr/axess/kampanyalar/axesse-ozel-samsoniteta-4000-tl-indirim",
-   "durum": "aktif",
-   "detay_okundu": "2026-11-30"
+   "detay_okundu": "2026-12-01"
   },
   {
    "id": "axess-axess-ile-market-ve-gida-alisverislerinize-250-tl-chip-para-firsati",
@@ -80,7 +54,7 @@
    "haric_kartlar": [],
    "kaynak_url": "https://www.axess.com.tr/axess/kampanyalar/axess-ile-market-ve-gida-alisverislerinize-250-tl-chip-para-firsati",
    "durum": "aktif",
-   "detay_okundu": "2026-11-30"
+   "detay_okundu": "2026-12-01"
   },
   {
    "id": "axess-axess-troy-kartlarinizla-drda-1000-tlye-varan-indirim",
@@ -107,7 +81,7 @@
    "haric_kartlar": [],
    "kaynak_url": "https://www.axess.com.tr/axess/kampanyalar/axess-troy-kartlarinizla-drda-1000-tlye-varan-indirim",
    "durum": "aktif",
-   "detay_okundu": "2026-11-30"
+   "detay_okundu": "2026-12-01"
   },
   {
    "id": "axess-axesse-ozel-renault-ta-vade-farksiz-6-aya-varan-taksit-imkani",
@@ -134,7 +108,7 @@
    "haric_kartlar": [],
    "kaynak_url": "https://www.axess.com.tr/axess/kampanyalar/axesse-ozel-renault-ta-vade-farksiz-6-aya-varan-taksit-imkani",
    "durum": "aktif",
-   "detay_okundu": "2026-11-30"
+   "detay_okundu": "2026-12-01"
   },
   {
    "id": "axess-axesse-ozel-daciada-vade-farksiz-6-aya-varan-taksit-imkni",
@@ -161,142 +135,7 @@
    "haric_kartlar": [],
    "kaynak_url": "https://www.axess.com.tr/axess/kampanyalar/axesse-ozel-daciada-vade-farksiz-6-aya-varan-taksit-imkni",
    "durum": "aktif",
-   "detay_okundu": "2026-11-30"
-  },
-  {
-   "id": "axess-axess-ile-egitim-kurumlarina-ozel-pesin-harcamalariniza-4-taksit",
-   "program": "axess",
-   "bankalar": [
-    "Akbank"
-   ],
-   "tur": "taksit",
-   "kategori": "egitim",
-   "marka": null,
-   "magazalar": [],
-   "baslik": "Axess ile Eğitim Kurumlarına Özel Peşin Harcamalarınıza 4 Taksit",
-   "ozet": "Axess ve Wings kredi kartlarınız ile eğitim kurumlarında, 1.000 - 2.000.000 TL arasındaki...",
-   "kazanc": {
-    "deger": 4,
-    "birim": "taksit"
-   },
-   "min_harcama_tl": null,
-   "baslangic": "2026-11-01",
-   "bitis": "2026-11-30",
-   "katilim_gerekli": true,
-   "katilim_kanali": "Juzdan / SMS",
-   "dahil_kartlar": [],
-   "haric_kartlar": [],
-   "kaynak_url": "https://www.axess.com.tr/axess/kampanyalar/axess-ile-egitim-kurumlarina-ozel-pesin-harcamalariniza-4-taksit",
-   "durum": "aktif",
-   "detay_okundu": "2026-11-30"
-  },
-  {
-   "id": "axess-saglik-sektorune-ozel-harcamalariniza-3-taksit",
-   "program": "axess",
-   "bankalar": [
-    "Akbank"
-   ],
-   "tur": "taksit",
-   "kategori": "saglik",
-   "marka": null,
-   "magazalar": [],
-   "baslik": "Sağlık Sektörüne Özel Harcamalarınıza 3 Taksit",
-   "ozet": "Sağlık sektöründe, 1.000 - 500.000 TL arasındaki peşin harcamalarınızı faizsiz...",
-   "kazanc": {
-    "deger": 3,
-    "birim": "taksit"
-   },
-   "min_harcama_tl": null,
-   "baslangic": "2026-11-01",
-   "bitis": "2026-11-30",
-   "katilim_gerekli": true,
-   "katilim_kanali": "Juzdan / SMS",
-   "dahil_kartlar": [],
-   "haric_kartlar": [],
-   "kaynak_url": "https://www.axess.com.tr/axess/kampanyalar/saglik-sektorune-ozel-harcamalariniza-3-taksit",
-   "durum": "aktif",
-   "detay_okundu": "2026-11-30"
-  },
-  {
-   "id": "axess-axess-ile-yurt-disi-alisverislerinize-500-tl-chip-para-firsati",
-   "program": "axess",
-   "bankalar": [
-    "Akbank"
-   ],
-   "tur": "puan",
-   "kategori": "seyahat",
-   "marka": null,
-   "magazalar": [],
-   "baslik": "Axess ile Yurt Dışı Alışverişlerinize 500 TL Chip-para Fırsatı",
-   "ozet": "Axess ile yapacağınız toplamda 50.000 TL ve üzeri yurt dışı alışverişlerinizde 500...",
-   "kazanc": {
-    "deger": 500.0,
-    "birim": "TL_puan"
-   },
-   "min_harcama_tl": null,
-   "baslangic": "2026-11-13",
-   "bitis": "2026-11-30",
-   "katilim_gerekli": true,
-   "katilim_kanali": "Juzdan / SMS",
-   "dahil_kartlar": [],
-   "haric_kartlar": [],
-   "kaynak_url": "https://www.axess.com.tr/axess/kampanyalar/axess-ile-yurt-disi-alisverislerinize-500-tl-chip-para-firsati",
-   "durum": "aktif",
-   "detay_okundu": "2026-11-30"
-  },
-  {
-   "id": "axess-bkm-mutfak-atolyede-10-indirim",
-   "program": "axess",
-   "bankalar": [
-    "Akbank"
-   ],
-   "tur": "indirim",
-   "kategori": "egitim",
-   "marka": "BKM Mutfak Atölye",
-   "magazalar": [],
-   "baslik": "BKM Mutfak Atölye’de %10 indirim",
-   "ozet": "1-30 Kasım 2026 tarihleri arasında BKM Mutfak Atölye’de 100.000 TL ve eğitim...",
-   "kazanc": {
-    "deger": 10.0,
-    "birim": "yuzde"
-   },
-   "min_harcama_tl": null,
-   "baslangic": "2026-11-01",
-   "bitis": "2026-11-30",
-   "katilim_gerekli": false,
-   "katilim_kanali": "Juzdan / SMS",
-   "dahil_kartlar": [],
-   "haric_kartlar": [],
-   "kaynak_url": "https://www.axess.com.tr/axess/kampanyalar/bkm-mutfak-atolyede-10-indirim",
-   "durum": "aktif",
-   "detay_okundu": "2026-11-30"
-  },
-  {
-   "id": "axess-vergi-kurumlarina-ozel-pesin-harcamalariniza-3-taksit",
-   "program": "axess",
-   "bankalar": [
-    "Akbank"
-   ],
-   "tur": "taksit",
-   "kategori": "vergi",
-   "marka": null,
-   "magazalar": [],
-   "baslik": "Vergi Kurumlarına Özel Peşin Harcamalarınıza 3 Taksit",
-   "ozet": "Vergi kurumlarında, 2.000 TL - 1.000.000 TL arasındaki peşin harcamalarınızı faizsiz ve 3...",
-   "kazanc": {
-    "deger": 3,
-    "birim": "taksit"
-   },
-   "min_harcama_tl": null,
-   "baslangic": null,
-   "bitis": null,
-   "katilim_gerekli": true,
-   "katilim_kanali": "Juzdan / SMS",
-   "dahil_kartlar": [],
-   "haric_kartlar": [],
-   "kaynak_url": "https://www.axess.com.tr/axess/kampanyalar/vergi-kurumlarina-ozel-pesin-harcamalariniza-3-taksit",
-   "durum": "aktif",
-   "detay_okundu": "2026-11-30"
+   "detay_okundu": "2026-12-01"
   },
   {
    "id": "axess-tefal-ve-wmfde-pesin-fiyatina-6-taksit-firsati",
@@ -323,88 +162,7 @@
    "haric_kartlar": [],
    "kaynak_url": "https://www.axess.com.tr/axess/kampanyalar/tefal-ve-wmfde-pesin-fiyatina-6-taksit-firsati",
    "durum": "aktif",
-   "detay_okundu": "2026-11-30"
-  },
-  {
-   "id": "axess-axess-ile-taksitli-alisverislerinize-500-tl-chip-para-",
-   "program": "axess",
-   "bankalar": [
-    "Akbank"
-   ],
-   "tur": "puan",
-   "kategori": "diger",
-   "marka": null,
-   "magazalar": [],
-   "baslik": "Axess ile Taksitli Alışverişlerinize 500 TL Chip-para",
-   "ozet": "Axess ile yapacağınız toplamda 60.000 TL ve üzeri taksitli alışverişlerinize 500 TL...",
-   "kazanc": {
-    "deger": 500.0,
-    "birim": "TL_puan"
-   },
-   "min_harcama_tl": null,
-   "baslangic": null,
-   "bitis": null,
-   "katilim_gerekli": true,
-   "katilim_kanali": "Juzdan / SMS",
-   "dahil_kartlar": [],
-   "haric_kartlar": [],
-   "kaynak_url": "https://www.axess.com.tr/axess/kampanyalar/axess-ile-taksitli-alisverislerinize-500-tl-chip-para-",
-   "durum": "aktif",
-   "detay_okundu": "2026-11-30"
-  },
-  {
-   "id": "axess-evede-60-tl-chip-para",
-   "program": "axess",
-   "bankalar": [
-    "Akbank"
-   ],
-   "tur": "puan",
-   "kategori": "diger",
-   "marka": "Eve",
-   "magazalar": [],
-   "baslik": "Eve'de 60 TL chip-para!",
-   "ozet": "1-30 Kasım 2026 arasında Eve'de 600 TL ve üzeri ilk alışverişe 60 TL chip-para!",
-   "kazanc": {
-    "deger": 60.0,
-    "birim": "TL_puan"
-   },
-   "min_harcama_tl": null,
-   "baslangic": "2026-11-01",
-   "bitis": "2026-11-30",
-   "katilim_gerekli": true,
-   "katilim_kanali": "Juzdan / SMS",
-   "dahil_kartlar": [],
-   "haric_kartlar": [],
-   "kaynak_url": "https://www.axess.com.tr/axess/kampanyalar/evede-60-tl-chip-para",
-   "durum": "aktif",
-   "detay_okundu": "2026-11-30"
-  },
-  {
-   "id": "axess-axesse-ozel-atasunda-300-tl-chip-para",
-   "program": "axess",
-   "bankalar": [
-    "Akbank"
-   ],
-   "tur": "puan",
-   "kategori": "saglik",
-   "marka": null,
-   "magazalar": [],
-   "baslik": "Axess’e özel Atasun’da 300 TL Chip-Para!",
-   "ozet": "Axess’e özel Atasun mağazaları ve atasunoptik.com.tr’de 1 – 30 tek...",
-   "kazanc": {
-    "deger": 300.0,
-    "birim": "TL_puan"
-   },
-   "min_harcama_tl": null,
-   "baslangic": "2026-11-01",
-   "bitis": "2026-11-30",
-   "katilim_gerekli": true,
-   "katilim_kanali": "Juzdan / SMS",
-   "dahil_kartlar": [],
-   "haric_kartlar": [],
-   "kaynak_url": "https://www.axess.com.tr/axess/kampanyalar/axesse-ozel-atasunda-300-tl-chip-para",
-   "durum": "aktif",
-   "detay_okundu": "2026-11-30"
+   "detay_okundu": "2026-12-01"
   },
   {
    "id": "axess-iphone-duo-cekilisi",
@@ -431,7 +189,7 @@
    "haric_kartlar": [],
    "kaynak_url": "https://www.axess.com.tr/axess/kampanyalar/iphone-duo-cekilisi",
    "durum": "aktif",
-   "detay_okundu": "2026-11-30"
+   "detay_okundu": "2026-12-01"
   },
   {
    "id": "axess-akbank-troy-logolu-kartlariniza-ozel-evideada-300-tl-indirim-firsati",
@@ -458,7 +216,7 @@
    "haric_kartlar": [],
    "kaynak_url": "https://www.axess.com.tr/axess/kampanyalar/akbank-troy-logolu-kartlariniza-ozel-evideada-300-tl-indirim-firsati",
    "durum": "aktif",
-   "detay_okundu": "2026-11-30"
+   "detay_okundu": "2026-12-01"
   },
   {
    "id": "axess-axesse-ozel-passo-dukkanda-pesin-fiyatina-6-taksit-firsati",
@@ -471,21 +229,21 @@
    "marka": "Passo",
    "magazalar": [],
    "baslik": "Axess’e Özel Passo Dükkan’da Peşin Fiyatına 6 Taksit Fırsatı!",
-   "ozet": "Axess’e özel, 1 – 30 Kasım 2026 tarihleri arasında Passo peşin fiyatına...",
+   "ozet": "Axess’e özel, 1 – 31 Aralık 2026 tarihleri arasında Passo peşin fiyatına...",
    "kazanc": {
     "deger": 6,
     "birim": "taksit"
    },
    "min_harcama_tl": null,
-   "baslangic": "2026-11-01",
-   "bitis": "2026-11-30",
+   "baslangic": "2026-12-01",
+   "bitis": "2026-12-31",
    "katilim_gerekli": false,
    "katilim_kanali": "Juzdan / SMS",
    "dahil_kartlar": [],
    "haric_kartlar": [],
    "kaynak_url": "https://www.axess.com.tr/axess/kampanyalar/axesse-ozel-passo-dukkanda-pesin-fiyatina-6-taksit-firsati",
    "durum": "aktif",
-   "detay_okundu": "2026-11-30"
+   "detay_okundu": "2026-12-01"
   },
   {
    "id": "axess-lassada-7-aya-varan-taksit-firsati",
@@ -498,21 +256,21 @@
    "marka": "Lassa",
    "magazalar": [],
    "baslik": "Lassa'da 7 aya varan taksit fırsatı!",
-   "ozet": "Axess’e özel 20 Ekim – 30 Kasım 2026 tarihleri arasında kampanyaya Axess...",
+   "ozet": "Axess’e özel 1 - 31 Aralık 2026 tarihleri arasında kampanyaya katılan Axess 7...",
    "kazanc": {
     "deger": 7,
     "birim": "taksit"
    },
    "min_harcama_tl": null,
-   "baslangic": "2026-10-20",
-   "bitis": "2026-11-30",
+   "baslangic": "2026-12-01",
+   "bitis": "2026-12-31",
    "katilim_gerekli": false,
    "katilim_kanali": "Juzdan / SMS",
    "dahil_kartlar": [],
    "haric_kartlar": [],
    "kaynak_url": "https://www.axess.com.tr/axess/kampanyalar/lassada-7-aya-varan-taksit-firsati",
    "durum": "aktif",
-   "detay_okundu": "2026-11-30"
+   "detay_okundu": "2026-12-01"
   },
   {
    "id": "axess-ikeada-pesin-fiyatina-6-aya-varan-taksit-firsati",
@@ -539,7 +297,7 @@
    "haric_kartlar": [],
    "kaynak_url": "https://www.axess.com.tr/axess/kampanyalar/ikeada-pesin-fiyatina-6-aya-varan-taksit-firsati",
    "durum": "aktif",
-   "detay_okundu": "2026-11-30"
+   "detay_okundu": "2026-12-01"
   },
   {
    "id": "axess-axesse-ozel-valmentide-5-aya-varan-taksit",
@@ -566,10 +324,10 @@
    "haric_kartlar": [],
    "kaynak_url": "https://www.axess.com.tr/axess/kampanyalar/axesse-ozel-valmentide-5-aya-varan-taksit",
    "durum": "aktif",
-   "detay_okundu": "2026-11-30"
+   "detay_okundu": "2026-12-01"
   },
   {
-   "id": "axess-axesse-ozel-hepsiburadada-250-tl-chip-para-ve-pesin-fiyatina-12-taksit-firsati",
+   "id": "axess-axesse-ozel-hepsiburadada-400-tl-chip-para-ve-pesin-fiyatina-6-taksit-firsati",
    "program": "axess",
    "bankalar": [
     "Akbank"
@@ -580,23 +338,23 @@
    "magazalar": [
     "Hepsiburada"
    ],
-   "baslik": "Axess'e Özel Hepsiburada’da 250 TL Chip-Para ve Peşin Fiyatına 12 Taksit Fırsatı!",
-   "ozet": "Axess'e özel, Hepsiburada’da 16-30 Kasım 2026 tarihleri arasında tek seferde...",
+   "baslik": "Axess’e Özel Hepsiburada’da 400 TL Chip-Para ve Peşin Fiyatına 6 Taksit Fırsatı!",
+   "ozet": "Axess’e özel, 1 - 15 Aralık tarihleri arasında tek seferde yapılacak 4.000 TL...",
    "kazanc": {
-    "deger": 250.0,
+    "deger": 400.0,
     "birim": "TL_puan",
-    "ek_taksit": 12
+    "ek_taksit": 6
    },
    "min_harcama_tl": null,
-   "baslangic": "2026-11-16",
-   "bitis": "2026-11-30",
+   "baslangic": "2026-12-01",
+   "bitis": "2026-12-15",
    "katilim_gerekli": true,
    "katilim_kanali": "Juzdan / SMS",
    "dahil_kartlar": [],
    "haric_kartlar": [],
-   "kaynak_url": "https://www.axess.com.tr/axess/kampanyalar/axesse-ozel-hepsiburadada-250-tl-chip-para-ve-pesin-fiyatina-12-taksit-firsati",
+   "kaynak_url": "https://www.axess.com.tr/axess/kampanyalar/axesse-ozel-hepsiburadada-400-tl-chip-para-ve-pesin-fiyatina-6-taksit-firsati",
    "durum": "aktif",
-   "detay_okundu": "2026-11-30"
+   "detay_okundu": "2026-12-01"
   },
   {
    "id": "axess-dailydriveda-30-indirim",
@@ -623,7 +381,7 @@
    "haric_kartlar": [],
    "kaynak_url": "https://www.axess.com.tr/axess/kampanyalar/dailydriveda-30-indirim",
    "durum": "aktif",
-   "detay_okundu": "2026-11-30"
+   "detay_okundu": "2026-12-01"
   },
   {
    "id": "axess-axessle-lazzoni-magazalarindan-yapacaginiz-alisverisinizde-9-taksit-firsati",
@@ -650,63 +408,7 @@
    "haric_kartlar": [],
    "kaynak_url": "https://www.axess.com.tr/axess/kampanyalar/axessle-lazzoni-magazalarindan-yapacaginiz-alisverisinizde-9-taksit-firsati",
    "durum": "aktif",
-   "detay_okundu": "2026-11-30"
-  },
-  {
-   "id": "axess-axesse-ozel-n11comda-500-tl-chip-para",
-   "program": "axess",
-   "bankalar": [
-    "Akbank"
-   ],
-   "tur": "puan",
-   "kategori": "e-ticaret",
-   "marka": "n11",
-   "magazalar": [
-    "n11"
-   ],
-   "baslik": "Axess’e özel n11.com'da 500 TL Chip-Para!",
-   "ozet": "Axess'e özel, 1–15 Kasım 2026 tarihleri arasında www.n11.com’da tek TL...",
-   "kazanc": {
-    "deger": 500.0,
-    "birim": "TL_puan"
-   },
-   "min_harcama_tl": null,
-   "baslangic": "2026-11-01",
-   "bitis": "2026-11-15",
-   "katilim_gerekli": true,
-   "katilim_kanali": "Juzdan / SMS",
-   "dahil_kartlar": [],
-   "haric_kartlar": [],
-   "kaynak_url": "https://www.axess.com.tr/axess/kampanyalar/axesse-ozel-n11comda-500-tl-chip-para",
-   "durum": "bitti",
-   "detay_okundu": "2026-11-30"
-  },
-  {
-   "id": "axess-axess-ile-sigorta-harcamalariniza-ozel-pesin-harcamalariniza-2-taksit",
-   "program": "axess",
-   "bankalar": [
-    "Akbank"
-   ],
-   "tur": "taksit",
-   "kategori": "sigorta",
-   "marka": null,
-   "magazalar": [],
-   "baslik": "Axess ile Sigorta Harcamalarınıza Özel Peşin Harcamalarınıza 2 Taksit",
-   "ozet": "Axess ile 2.000 TL- 1.000.000 TL arasındaki peşin sigorta harcamalarını faizsiz ve 2 geri...",
-   "kazanc": {
-    "deger": 2,
-    "birim": "taksit"
-   },
-   "min_harcama_tl": null,
-   "baslangic": "2026-11-01",
-   "bitis": "2026-11-30",
-   "katilim_gerekli": true,
-   "katilim_kanali": "Juzdan / SMS",
-   "dahil_kartlar": [],
-   "haric_kartlar": [],
-   "kaynak_url": "https://www.axess.com.tr/axess/kampanyalar/axess-ile-sigorta-harcamalariniza-ozel-pesin-harcamalariniza-2-taksit",
-   "durum": "aktif",
-   "detay_okundu": "2026-11-30"
+   "detay_okundu": "2026-12-01"
   },
   {
    "id": "axess-yatas-beddingde-pesin-fiyatina-7-taksit-firsati",
@@ -725,15 +427,15 @@
     "birim": "taksit"
    },
    "min_harcama_tl": null,
-   "baslangic": "2026-11-01",
-   "bitis": "2026-11-30",
+   "baslangic": "2026-12-01",
+   "bitis": "2026-12-31",
    "katilim_gerekli": false,
    "katilim_kanali": "Juzdan / SMS",
    "dahil_kartlar": [],
    "haric_kartlar": [],
    "kaynak_url": "https://www.axess.com.tr/axess/kampanyalar/yatas-beddingde-pesin-fiyatina-7-taksit-firsati",
    "durum": "aktif",
-   "detay_okundu": "2026-11-30"
+   "detay_okundu": "2026-12-01"
   },
   {
    "id": "axess-puffyde-pesin-fiyatina-7-taksit-firsati",
@@ -752,15 +454,15 @@
     "birim": "taksit"
    },
    "min_harcama_tl": null,
-   "baslangic": "2026-11-01",
-   "bitis": "2026-11-30",
+   "baslangic": "2026-12-01",
+   "bitis": "2026-12-31",
    "katilim_gerekli": false,
    "katilim_kanali": "Juzdan / SMS",
    "dahil_kartlar": [],
    "haric_kartlar": [],
    "kaynak_url": "https://www.axess.com.tr/axess/kampanyalar/puffyde-pesin-fiyatina-7-taksit-firsati",
    "durum": "aktif",
-   "detay_okundu": "2026-11-30"
+   "detay_okundu": "2026-12-01"
   },
   {
    "id": "axess-enza-homeda-pesin-fiyatina-7-taksit-firsati",
@@ -779,15 +481,15 @@
     "birim": "taksit"
    },
    "min_harcama_tl": null,
-   "baslangic": "2026-11-01",
-   "bitis": "2026-11-30",
+   "baslangic": "2026-12-01",
+   "bitis": "2026-12-31",
    "katilim_gerekli": false,
    "katilim_kanali": "Juzdan / SMS",
    "dahil_kartlar": [],
    "haric_kartlar": [],
    "kaynak_url": "https://www.axess.com.tr/axess/kampanyalar/enza-homeda-pesin-fiyatina-7-taksit-firsati",
    "durum": "aktif",
-   "detay_okundu": "2026-11-30"
+   "detay_okundu": "2026-12-01"
   },
   {
    "id": "axess-axesse-simdi-basvuran-akbanklilar-10000-tlye-varan-chip-para-kazaniyorlar",
@@ -800,24 +502,24 @@
    "marka": null,
    "magazalar": [],
    "baslik": "Axess'e şimdi başvuran Akbanklılar 10.000 TL'ye varan chip-para kazanıyorlar",
-   "ozet": "İlk kez Axess’e başvurarak seçili sektörlerde yapacağınız her 6.000 TL...",
+   "ozet": "İlk kez Axess’e başvurarak seçili sektörlerde yapacağınız her 5.000 TL...",
    "kazanc": {
     "deger": 10000.0,
     "birim": "TL_puan"
    },
    "min_harcama_tl": null,
-   "baslangic": "2026-11-01",
-   "bitis": "2026-11-30",
+   "baslangic": "2026-12-01",
+   "bitis": "2026-12-31",
    "katilim_gerekli": true,
    "katilim_kanali": "Juzdan / SMS",
    "dahil_kartlar": [],
    "haric_kartlar": [],
    "kaynak_url": "https://www.axess.com.tr/axess/kampanyalar/axesse-simdi-basvuran-akbanklilar-10000-tlye-varan-chip-para-kazaniyorlar",
    "durum": "aktif",
-   "detay_okundu": "2026-11-30"
+   "detay_okundu": "2026-12-01"
   },
   {
-   "id": "axess-axess-ile-kasim-indirimlerinde-1500-tl-chip-para-firsati",
+   "id": "axess-axess-ile-giyim-elektronik-ve-kozmetikte-2000-tl-chip-para-firsati",
    "program": "axess",
    "bankalar": [
     "Akbank"
@@ -829,22 +531,49 @@
     "Hepsiburada",
     "Trendyol"
    ],
-   "baslik": "Axess ile Kasım İndirimlerinde 1.500 TL Chip-para Fırsatı",
-   "ozet": "Axess ile giyim, elektronik ve seçili pazaryerlerinde internetten yapacağınız TL...",
+   "baslik": "Axess ile Giyim, Elektronik ve Kozmetik'te 2.000 TL Chip-para Fırsatı",
+   "ozet": "Axess ile giyim, elektronik, kozmetik ve seçili pazar yerlerinde yapacağınız 4.500...",
    "kazanc": {
-    "deger": 1500.0,
+    "deger": 2000.0,
     "birim": "TL_puan"
    },
    "min_harcama_tl": null,
-   "baslangic": "2026-11-01",
-   "bitis": "2026-11-30",
+   "baslangic": null,
+   "bitis": null,
    "katilim_gerekli": true,
    "katilim_kanali": "Juzdan / SMS",
    "dahil_kartlar": [],
    "haric_kartlar": [],
-   "kaynak_url": "https://www.axess.com.tr/axess/kampanyalar/axess-ile-kasim-indirimlerinde-1500-tl-chip-para-firsati",
+   "kaynak_url": "https://www.axess.com.tr/axess/kampanyalar/axess-ile-giyim-elektronik-ve-kozmetikte-2000-tl-chip-para-firsati",
    "durum": "aktif",
-   "detay_okundu": "2026-11-30"
+   "detay_okundu": "2026-12-01"
+  },
+  {
+   "id": "axess-axess-ile-taksitli-alisverislerinize-500-tl-chip-para",
+   "program": "axess",
+   "bankalar": [
+    "Akbank"
+   ],
+   "tur": "puan",
+   "kategori": "diger",
+   "marka": null,
+   "magazalar": [],
+   "baslik": "Axess ile Taksitli Alışverişlerinize 500 TL Chip-para!",
+   "ozet": "Axess ile yapacağınız toplamda 60.000 TL ve üzeri taksitli alışverişlerinize 500 TL...",
+   "kazanc": {
+    "deger": 500.0,
+    "birim": "TL_puan"
+   },
+   "min_harcama_tl": null,
+   "baslangic": null,
+   "bitis": null,
+   "katilim_gerekli": true,
+   "katilim_kanali": "Juzdan / SMS",
+   "dahil_kartlar": [],
+   "haric_kartlar": [],
+   "kaynak_url": "https://www.axess.com.tr/axess/kampanyalar/axess-ile-taksitli-alisverislerinize-500-tl-chip-para",
+   "durum": "aktif",
+   "detay_okundu": "2026-12-01"
   },
   {
    "id": "axess-axess-ile-market-ve-gida-alisverislerinize-1000-tl-chip-para-firsati",
@@ -857,21 +586,21 @@
    "marka": null,
    "magazalar": [],
    "baslik": "Axess ile Market ve Gıda Alışverişlerinize 1.000 TL Chip-para Fırsatı",
-   "ozet": "Axess ile market ve gıda sektörlerinde yapacağınız 2.750 TL ve üzeri ilk her TL...",
+   "ozet": "Axess ile market ve gıda sektörlerinde yapacağınız 3.000 TL ve üzeri ilk her TL...",
    "kazanc": {
     "deger": 1000.0,
     "birim": "TL_puan"
    },
    "min_harcama_tl": null,
-   "baslangic": "2026-11-01",
-   "bitis": "2026-11-30",
+   "baslangic": "2026-12-01",
+   "bitis": "2026-12-31",
    "katilim_gerekli": true,
    "katilim_kanali": "Juzdan / SMS",
    "dahil_kartlar": [],
    "haric_kartlar": [],
    "kaynak_url": "https://www.axess.com.tr/axess/kampanyalar/axess-ile-market-ve-gida-alisverislerinize-1000-tl-chip-para-firsati",
    "durum": "aktif",
-   "detay_okundu": "2026-11-30"
+   "detay_okundu": "2026-12-01"
   },
   {
    "id": "axess-axesse-ozel-in-street-magazalarinda-10-indirim",
@@ -898,10 +627,38 @@
    "haric_kartlar": [],
    "kaynak_url": "https://www.axess.com.tr/axess/kampanyalar/axesse-ozel-in-street-magazalarinda-10-indirim",
    "durum": "aktif",
-   "detay_okundu": "2026-11-30"
+   "detay_okundu": "2026-12-01"
   },
   {
-   "id": "axess-axesse-ozel-incehesapcomda-pesin-fiyatina-6-aya-varan-taksit-firsati",
+   "id": "axess-korkmazda-750-tl-chip-para-ustelik-pesin-fiyatina-9-taksit-firsati-axess",
+   "program": "axess",
+   "bankalar": [
+    "Akbank"
+   ],
+   "tur": "puan",
+   "kategori": "mobilya",
+   "marka": "Korkmaz",
+   "magazalar": [],
+   "baslik": "Korkmaz'da 750 TL chip-para, üstelik peşin fiyatına 9 taksit fırsatı!",
+   "ozet": "Axess’e özel 1- 31 Aralık 2026 tarihleri arasında kampanyaya dahil Korkmaz ve...",
+   "kazanc": {
+    "deger": 750.0,
+    "birim": "TL_puan",
+    "ek_taksit": 9
+   },
+   "min_harcama_tl": null,
+   "baslangic": "2026-12-01",
+   "bitis": "2026-12-31",
+   "katilim_gerekli": true,
+   "katilim_kanali": "Juzdan / SMS",
+   "dahil_kartlar": [],
+   "haric_kartlar": [],
+   "kaynak_url": "https://www.axess.com.tr/axess/kampanyalar/korkmazda-750-tl-chip-para-ustelik-pesin-fiyatina-9-taksit-firsati-axess",
+   "durum": "aktif",
+   "detay_okundu": "2026-12-01"
+  },
+  {
+   "id": "axess-axesse-ozel-incehesapcomda-pesin-fiyatina-3-ve-5-taksit-firsati",
    "program": "axess",
    "bankalar": [
     "Akbank"
@@ -912,49 +669,22 @@
    "magazalar": [
     "İncehesap"
    ],
-   "baslik": "Axess'e Özel İncehesap.com’da Peşin Fiyatına 6 Aya Varan Taksit Fırsatı!",
-   "ozet": "Axess'e özel, 1 – 30 Kasım 2026 tarihleri arasında www.incehesap.com'da peşin...",
+   "baslik": "Axess'e Özel İncehesap.com’da Peşin Fiyatına 3 ve 5 Taksit Fırsatı!",
+   "ozet": "Axess'e özel, 1 – 31 Aralık 2026 tarihleri arasında www.incehesap.com'da peşin...",
    "kazanc": {
-    "deger": 6,
+    "deger": 5,
     "birim": "taksit"
    },
    "min_harcama_tl": null,
-   "baslangic": "2026-11-01",
-   "bitis": "2026-11-30",
+   "baslangic": "2026-12-01",
+   "bitis": "2026-12-31",
    "katilim_gerekli": false,
    "katilim_kanali": "Juzdan / SMS",
    "dahil_kartlar": [],
    "haric_kartlar": [],
-   "kaynak_url": "https://www.axess.com.tr/axess/kampanyalar/axesse-ozel-incehesapcomda-pesin-fiyatina-6-aya-varan-taksit-firsati",
+   "kaynak_url": "https://www.axess.com.tr/axess/kampanyalar/axesse-ozel-incehesapcomda-pesin-fiyatina-3-ve-5-taksit-firsati",
    "durum": "aktif",
-   "detay_okundu": "2026-11-30"
-  },
-  {
-   "id": "axess-axesse-ozel-korkmazda-pesin-fiyatina-8-taksit",
-   "program": "axess",
-   "bankalar": [
-    "Akbank"
-   ],
-   "tur": "taksit",
-   "kategori": "mobilya",
-   "marka": "Korkmaz",
-   "magazalar": [],
-   "baslik": "Axess’e özel Korkmaz’da Peşin Fiyatına 8 Taksit!",
-   "ozet": "Axess’e özel 1-30 Kasım tarihleri arasında, kampanyaya dahil Korkmaz ve 8 aya...",
-   "kazanc": {
-    "deger": 8,
-    "birim": "taksit"
-   },
-   "min_harcama_tl": null,
-   "baslangic": null,
-   "bitis": null,
-   "katilim_gerekli": false,
-   "katilim_kanali": "Juzdan / SMS",
-   "dahil_kartlar": [],
-   "haric_kartlar": [],
-   "kaynak_url": "https://www.axess.com.tr/axess/kampanyalar/axesse-ozel-korkmazda-pesin-fiyatina-8-taksit",
-   "durum": "aktif",
-   "detay_okundu": "2026-11-30"
+   "detay_okundu": "2026-12-01"
   },
   {
    "id": "axess-axesse-ozel-letgoda-ilanlarin-icin-vitamin-alimlarinda-25-indirim",
@@ -967,21 +697,21 @@
    "marka": null,
    "magazalar": [],
    "baslik": "Axess’e Özel letgo'da İlanların için Vitamin Alımlarında %25 İndirim!",
-   "ozet": "JZDN25 indirim kodunu kullanarak yapacağın tüm Vitamin özelliği satın %25...",
+   "ozet": "JZDN25 indirim kodunu kullanarak yapılacak tüm Vitamin özelliği satın %25...",
    "kazanc": {
     "deger": null,
     "birim": null
    },
    "min_harcama_tl": null,
-   "baslangic": "2026-11-01",
-   "bitis": "2026-11-30",
+   "baslangic": "2026-12-01",
+   "bitis": "2026-12-31",
    "katilim_gerekli": false,
    "katilim_kanali": "Juzdan / SMS",
    "dahil_kartlar": [],
    "haric_kartlar": [],
    "kaynak_url": "https://www.axess.com.tr/axess/kampanyalar/axesse-ozel-letgoda-ilanlarin-icin-vitamin-alimlarinda-25-indirim",
    "durum": "aktif",
-   "detay_okundu": "2026-11-30"
+   "detay_okundu": "2026-12-01"
   },
   {
    "id": "axess-axess-ile-koton-club-uyelerine-ozel-kotonda-15-indirim-firsati",
@@ -994,48 +724,21 @@
    "marka": "Koton",
    "magazalar": [],
    "baslik": "Axess ile Koton Club üyelerine özel Koton’da %15 indirim fırsatı!",
-   "ozet": "Axess ile Koton Club üyelerine özel 1-30 Kasım 2026 tarihleri arasında Koton TL...",
+   "ozet": "Axess ile Koton Club üyelerine özel 1-31 Aralık 2026 tarihleri arasında Koton...",
    "kazanc": {
     "deger": 15.0,
     "birim": "yuzde"
    },
    "min_harcama_tl": null,
-   "baslangic": "2026-11-01",
-   "bitis": "2026-11-30",
+   "baslangic": "2026-12-01",
+   "bitis": "2026-12-31",
    "katilim_gerekli": false,
    "katilim_kanali": "Juzdan / SMS",
    "dahil_kartlar": [],
    "haric_kartlar": [],
    "kaynak_url": "https://www.axess.com.tr/axess/kampanyalar/axess-ile-koton-club-uyelerine-ozel-kotonda-15-indirim-firsati",
    "durum": "aktif",
-   "detay_okundu": "2026-11-30"
-  },
-  {
-   "id": "axess-kingcomtrde-indirim-axess",
-   "program": "axess",
-   "bankalar": [
-    "Akbank"
-   ],
-   "tur": "diger",
-   "kategori": "diger",
-   "marka": "King.com.tr",
-   "magazalar": [],
-   "baslik": "King.com.tr'de indirim!",
-   "ozet": "Axess’e özel King.com.tr'de 1 – 30 Kasım 2026 tarihleri arasında %50 ve...",
-   "kazanc": {
-    "deger": null,
-    "birim": null
-   },
-   "min_harcama_tl": null,
-   "baslangic": "2026-11-01",
-   "bitis": "2026-11-30",
-   "katilim_gerekli": false,
-   "katilim_kanali": "Juzdan / SMS",
-   "dahil_kartlar": [],
-   "haric_kartlar": [],
-   "kaynak_url": "https://www.axess.com.tr/axess/kampanyalar/kingcomtrde-indirim-axess",
-   "durum": "aktif",
-   "detay_okundu": "2026-11-30"
+   "detay_okundu": "2026-12-01"
   },
   {
    "id": "axess-kahvecomda-moliendo-kahvelerde-15-indirim-firsati",
@@ -1062,7 +765,34 @@
    "haric_kartlar": [],
    "kaynak_url": "https://www.axess.com.tr/axess/kampanyalar/kahvecomda-moliendo-kahvelerde-15-indirim-firsati",
    "durum": "aktif",
-   "detay_okundu": "2026-11-30"
+   "detay_okundu": "2026-12-01"
+  },
+  {
+   "id": "axess-kingcomtrde-indirim-axess",
+   "program": "axess",
+   "bankalar": [
+    "Akbank"
+   ],
+   "tur": "diger",
+   "kategori": "diger",
+   "marka": "King.com.tr",
+   "magazalar": [],
+   "baslik": "King.com.tr'de indirim!",
+   "ozet": "Axess’e özel King.com.tr'de 1 – 31 Aralık 2026 tarihleri arasında %50 ve...",
+   "kazanc": {
+    "deger": null,
+    "birim": null
+   },
+   "min_harcama_tl": null,
+   "baslangic": "2026-12-01",
+   "bitis": "2026-12-31",
+   "katilim_gerekli": false,
+   "katilim_kanali": "Juzdan / SMS",
+   "dahil_kartlar": [],
+   "haric_kartlar": [],
+   "kaynak_url": "https://www.axess.com.tr/axess/kampanyalar/kingcomtrde-indirim-axess",
+   "durum": "aktif",
+   "detay_okundu": "2026-12-01"
   },
   {
    "id": "axess-axess-ile-gree-klimada-pesin-fiyatina-10-aya-varan-taksit",
@@ -1075,21 +805,21 @@
    "marka": "Axess ile Gree Klima",
    "magazalar": [],
    "baslik": "Axess ile Gree Klima'da peşin fiyatına 10 aya varan taksit!",
-   "ozet": "Axess ile 1-30 Kasım 2026 tarihleri arasında Gree Klima'dan yapacağınız alışverişlerde 10...",
+   "ozet": "Axess ile 1-31 Aralık 2026 tarihleri arasında Gree Klima'dan yapacağınız alışverişlerde...",
    "kazanc": {
     "deger": 10,
     "birim": "taksit"
    },
    "min_harcama_tl": null,
-   "baslangic": "2026-11-01",
-   "bitis": "2026-11-30",
+   "baslangic": "2026-12-01",
+   "bitis": "2026-12-31",
    "katilim_gerekli": false,
    "katilim_kanali": "Juzdan / SMS",
    "dahil_kartlar": [],
    "haric_kartlar": [],
    "kaynak_url": "https://www.axess.com.tr/axess/kampanyalar/axess-ile-gree-klimada-pesin-fiyatina-10-aya-varan-taksit",
    "durum": "aktif",
-   "detay_okundu": "2026-11-30"
+   "detay_okundu": "2026-12-01"
   },
   {
    "id": "axess-axesse-ozel-letgoda-cuzdanim-guvende-ile-yapacagin-alisverisine-200-tl-indirim",
@@ -1102,21 +832,21 @@
    "marka": null,
    "magazalar": [],
    "baslik": "Axess’e Özel Letgo'da Cüzdanım Güvende ile Yapacağın Alışverişine 200 TL İndirim!",
-   "ozet": "JZDN200 indirim kodunu kullanarak letgo'da Cüzdanım Güvende hizmeti ile 3.000...",
+   "ozet": "Axess’e özel 1 – 31 Aralık 2026 tarihleri arasında \"JZDN200\" indirim ile...",
    "kazanc": {
     "deger": null,
     "birim": null
    },
    "min_harcama_tl": null,
-   "baslangic": "2026-11-01",
-   "bitis": "2026-11-30",
+   "baslangic": "2026-12-01",
+   "bitis": "2026-12-31",
    "katilim_gerekli": false,
    "katilim_kanali": "Juzdan / SMS",
    "dahil_kartlar": [],
    "haric_kartlar": [],
    "kaynak_url": "https://www.axess.com.tr/axess/kampanyalar/axesse-ozel-letgoda-cuzdanim-guvende-ile-yapacagin-alisverisine-200-tl-indirim",
    "durum": "aktif",
-   "detay_okundu": "2026-11-30"
+   "detay_okundu": "2026-12-01"
   },
   {
    "id": "axess-axesse-ozel-madame-cocoda-400-tl-chip-para",
@@ -1129,48 +859,21 @@
    "marka": "Madame Coco",
    "magazalar": [],
    "baslik": "Axess’e Özel Madame Coco’da 400 TL chip-para!",
-   "ozet": "Axess’e özel 1 – 30 Kasım 2026 tarihleri arasında Madame Coco ve tek TL...",
+   "ozet": "Axess’e özel 1 – 31 Aralık 2026 tarihleri arasında Madame Coco ve tek TL...",
    "kazanc": {
     "deger": 400.0,
     "birim": "TL_puan"
    },
    "min_harcama_tl": null,
-   "baslangic": "2026-11-01",
-   "bitis": "2026-11-30",
+   "baslangic": "2026-12-01",
+   "bitis": "2026-12-31",
    "katilim_gerekli": true,
    "katilim_kanali": "Juzdan / SMS",
    "dahil_kartlar": [],
    "haric_kartlar": [],
    "kaynak_url": "https://www.axess.com.tr/axess/kampanyalar/axesse-ozel-madame-cocoda-400-tl-chip-para",
    "durum": "aktif",
-   "detay_okundu": "2026-11-30"
-  },
-  {
-   "id": "axess-porlandda-500-tl-chip-para",
-   "program": "axess",
-   "bankalar": [
-    "Akbank"
-   ],
-   "tur": "puan",
-   "kategori": "diger",
-   "marka": "Porland",
-   "magazalar": [],
-   "baslik": "Porland'da 500 TL chip-para!",
-   "ozet": "Axess’e özel 1 – 30 Kasım 2026 tarihleri arasında Porland mağazaları ve...",
-   "kazanc": {
-    "deger": 500.0,
-    "birim": "TL_puan"
-   },
-   "min_harcama_tl": null,
-   "baslangic": "2026-11-01",
-   "bitis": "2026-11-30",
-   "katilim_gerekli": true,
-   "katilim_kanali": "Juzdan / SMS",
-   "dahil_kartlar": [],
-   "haric_kartlar": [],
-   "kaynak_url": "https://www.axess.com.tr/axess/kampanyalar/porlandda-500-tl-chip-para",
-   "durum": "aktif",
-   "detay_okundu": "2026-11-30"
+   "detay_okundu": "2026-12-01"
   },
   {
    "id": "axess-wwwbizimtoptancomtrde-500-tlye-varan-chip-para",
@@ -1183,48 +886,48 @@
    "marka": null,
    "magazalar": [],
    "baslik": "www.bizimtoptan.com.tr’de 500 TL'ye varan chip-para!",
-   "ozet": "Kampanyadan faydalanmak için, ilk harcamadan önce JUZDAN’dan butonunu...",
+   "ozet": "Axess’e özel 1 – 31 Aralık 2026 tarihleri arasında yapacağınız 3.000 TL...",
    "kazanc": {
     "deger": 500.0,
     "birim": "TL_puan"
    },
    "min_harcama_tl": null,
-   "baslangic": "2026-11-01",
-   "bitis": "2026-11-30",
+   "baslangic": "2026-12-01",
+   "bitis": "2026-12-31",
    "katilim_gerekli": true,
    "katilim_kanali": "Juzdan / SMS",
    "dahil_kartlar": [],
    "haric_kartlar": [],
    "kaynak_url": "https://www.axess.com.tr/axess/kampanyalar/wwwbizimtoptancomtrde-500-tlye-varan-chip-para",
    "durum": "aktif",
-   "detay_okundu": "2026-11-30"
+   "detay_okundu": "2026-12-01"
   },
   {
-   "id": "axess-axesse-ozel-tefal-wmf-magazalarinda-veya-tefalcomtr-wmfcomtrde-yapacaginiz-alisverislerinizde-pesin-fiyatina-6-tak",
+   "id": "axess-axesse-ozel-wwwsokmarketcomtr-cepte-sok-uygulamasinda-veya-iste-gelsinde-200-tl-chip-para",
    "program": "axess",
    "bankalar": [
     "Akbank"
    ],
-   "tur": "taksit",
-   "kategori": "diger",
-   "marka": null,
+   "tur": "puan",
+   "kategori": "market",
+   "marka": "ŞOK",
    "magazalar": [],
-   "baslik": "Axess’e özel Tefal, WMF mağazalarında veya tefal.com.tr, wmf.com.tr’de yapacağınız alışverişlerinizde peşin fiyatına 6 taksit fırsatı!",
-   "ozet": "Axess’e özel Tefal, WMF mağazalarında veya tefal.com.tr, wmf.com.tr’de 6...",
+   "baslik": "Axess’e özel www.sokmarket.com.tr, Cepte Şok uygulamasında veya İste Gelsin’de 200 TL chip-para!",
+   "ozet": "Axess’e özel 1 – 31 Aralık 2026 tarihleri arasında www.sokmarket.com.tr,...",
    "kazanc": {
-    "deger": 6,
-    "birim": "taksit"
+    "deger": 200.0,
+    "birim": "TL_puan"
    },
    "min_harcama_tl": null,
-   "baslangic": "2026-11-01",
-   "bitis": "2026-11-30",
+   "baslangic": "2026-12-01",
+   "bitis": "2026-12-31",
    "katilim_gerekli": true,
    "katilim_kanali": "Juzdan / SMS",
    "dahil_kartlar": [],
    "haric_kartlar": [],
-   "kaynak_url": "https://www.axess.com.tr/axess/kampanyalar/axesse-ozel-tefal-wmf-magazalarinda-veya-tefalcomtr-wmfcomtrde-yapacaginiz-alisverislerinizde-pesin-fiyatina-6-taksit-firsati",
+   "kaynak_url": "https://www.axess.com.tr/axess/kampanyalar/axesse-ozel-wwwsokmarketcomtr-cepte-sok-uygulamasinda-veya-iste-gelsinde-200-tl-chip-para",
    "durum": "aktif",
-   "detay_okundu": "2026-11-30"
+   "detay_okundu": "2026-12-01"
   },
   {
    "id": "axess-axesse-ozel-otopratikcomtrde-indirim-firsati",
@@ -1251,7 +954,7 @@
    "haric_kartlar": [],
    "kaynak_url": "https://www.axess.com.tr/axess/kampanyalar/axesse-ozel-otopratikcomtrde-indirim-firsati",
    "durum": "aktif",
-   "detay_okundu": "2026-11-30"
+   "detay_okundu": "2026-12-01"
   },
   {
    "id": "axess-axesse-ozel-pazaramada-pesin-fiyatina-3-ve-6-taksit",
@@ -1266,21 +969,21 @@
     "Pazarama"
    ],
    "baslik": "Axess’e Özel Pazarama’da Peşin Fiyatına 3 ve 6 Taksit!",
-   "ozet": "Axess’e özel, 1 – 30 Kasım 2026 tarihleri arasında Pazarama.com’da...",
+   "ozet": "Axess’e özel, 1 – 31 Aralık 2026 tarihleri arasında ve Pazarama mobil 3...",
    "kazanc": {
     "deger": 6,
     "birim": "taksit"
    },
    "min_harcama_tl": null,
-   "baslangic": "2026-11-01",
-   "bitis": "2026-11-30",
+   "baslangic": "2026-12-01",
+   "bitis": "2026-12-31",
    "katilim_gerekli": false,
    "katilim_kanali": "Juzdan / SMS",
    "dahil_kartlar": [],
    "haric_kartlar": [],
    "kaynak_url": "https://www.axess.com.tr/axess/kampanyalar/axesse-ozel-pazaramada-pesin-fiyatina-3-ve-6-taksit",
    "durum": "aktif",
-   "detay_okundu": "2026-11-30"
+   "detay_okundu": "2026-12-01"
   },
   {
    "id": "axess-bridgestoneda-7-aya-varan-taksit-firsati",
@@ -1293,21 +996,21 @@
    "marka": "Bridgestone",
    "magazalar": [],
    "baslik": "Bridgestone’da 7 aya varan taksit fırsatı!",
-   "ozet": "Axess’e özel 20 Ekim – 30 Kasım 2026 tarihleri arasında kampanyaya Axess...",
+   "ozet": "Axess’e özel 1 - 31 Aralık 2026 tarihleri arasında kampanyaya katılan Axess 7...",
    "kazanc": {
     "deger": 7,
     "birim": "taksit"
    },
    "min_harcama_tl": null,
-   "baslangic": "2026-10-20",
-   "bitis": "2026-11-30",
+   "baslangic": "2026-12-01",
+   "bitis": "2026-12-31",
    "katilim_gerekli": false,
    "katilim_kanali": "Juzdan / SMS",
    "dahil_kartlar": [],
    "haric_kartlar": [],
    "kaynak_url": "https://www.axess.com.tr/axess/kampanyalar/bridgestoneda-7-aya-varan-taksit-firsati",
    "durum": "aktif",
-   "detay_okundu": "2026-11-30"
+   "detay_okundu": "2026-12-01"
   },
   {
    "id": "axess-axessle-karacada-5-taksit",
@@ -1327,14 +1030,14 @@
    },
    "min_harcama_tl": null,
    "baslangic": null,
-   "bitis": "2026-11-30",
+   "bitis": "2026-12-31",
    "katilim_gerekli": false,
    "katilim_kanali": "Juzdan / SMS",
    "dahil_kartlar": [],
    "haric_kartlar": [],
    "kaynak_url": "https://www.axess.com.tr/axess/kampanyalar/axessle-karacada-5-taksit",
    "durum": "aktif",
-   "detay_okundu": "2026-11-30"
+   "detay_okundu": "2026-12-01"
   },
   {
    "id": "axess-axesse-ozel-pttavmde-pesin-fiyatina-2-taksit-firsati",
@@ -1349,21 +1052,21 @@
     "PttAVM"
    ],
    "baslik": "Axess'e özel PTTAVM'de Peşin Fiyatına 2 Taksit Fırsatı!",
-   "ozet": "Axess’e özel Pttavm.com’da ve Pttavm uygulamasında peşin fiyatına 2 aya...",
+   "ozet": "Axess'e özel PTTAVM'de Peşin Fiyatına 2 Taksit Fırsatı sizi bekliyor!",
    "kazanc": {
     "deger": 2,
     "birim": "taksit"
    },
    "min_harcama_tl": null,
-   "baslangic": "2026-11-01",
-   "bitis": "2026-11-30",
+   "baslangic": "2026-12-01",
+   "bitis": "2026-12-31",
    "katilim_gerekli": false,
    "katilim_kanali": "Juzdan / SMS",
    "dahil_kartlar": [],
    "haric_kartlar": [],
    "kaynak_url": "https://www.axess.com.tr/axess/kampanyalar/axesse-ozel-pttavmde-pesin-fiyatina-2-taksit-firsati",
    "durum": "aktif",
-   "detay_okundu": "2026-11-30"
+   "detay_okundu": "2026-12-01"
   },
   {
    "id": "axess-axesse-ozel-porlandda-9-aya-varan-taksit",
@@ -1376,21 +1079,21 @@
    "marka": null,
    "magazalar": [],
    "baslik": "Axess’e özel, Porland’da 9 aya varan taksit!",
-   "ozet": "Axess'e özel 1 – 30 Kasım 2026 tarihleri arasında kampanyaya dahil Porland ve...",
+   "ozet": "Axess'e özel 1 – 31 Aralık 2026 tarihleri arasında kampanyaya dahil Porland ve...",
    "kazanc": {
     "deger": 9,
     "birim": "taksit"
    },
    "min_harcama_tl": null,
-   "baslangic": "2026-11-01",
-   "bitis": "2026-11-30",
+   "baslangic": "2026-12-01",
+   "bitis": "2026-12-31",
    "katilim_gerekli": false,
    "katilim_kanali": "Juzdan / SMS",
    "dahil_kartlar": [],
    "haric_kartlar": [],
    "kaynak_url": "https://www.axess.com.tr/axess/kampanyalar/axesse-ozel-porlandda-9-aya-varan-taksit",
    "durum": "aktif",
-   "detay_okundu": "2026-11-30"
+   "detay_okundu": "2026-12-01"
   },
   {
    "id": "axess-konfor-mobilya-cetmen-mobilya-ve-konfor-yatakta-9-taksit",
@@ -1403,48 +1106,21 @@
    "marka": null,
    "magazalar": [],
    "baslik": "Konfor Mobilya, Çetmen Mobilya ve Konfor Yatak’ta 9 taksit!",
-   "ozet": "Axess'e özel 1 – 30 Kasım 2026 tarihleri arasında kampanyaya dahil Konfor ve 9...",
+   "ozet": "Axess'e özel 1 – 31 Aralık 2026 tarihleri arasında kampanyaya dahil Konfor ve...",
    "kazanc": {
     "deger": 9,
     "birim": "taksit"
    },
    "min_harcama_tl": null,
-   "baslangic": "2026-11-01",
-   "bitis": "2026-11-30",
+   "baslangic": "2026-12-01",
+   "bitis": "2026-12-31",
    "katilim_gerekli": false,
    "katilim_kanali": "Juzdan / SMS",
    "dahil_kartlar": [],
    "haric_kartlar": [],
    "kaynak_url": "https://www.axess.com.tr/axess/kampanyalar/konfor-mobilya-cetmen-mobilya-ve-konfor-yatakta-9-taksit",
    "durum": "aktif",
-   "detay_okundu": "2026-11-30"
-  },
-  {
-   "id": "axess-juzdan-ile-odeye-ozel-enuyguncomda-secili-otellerde-7500-tlye-varan-chip-para",
-   "program": "axess",
-   "bankalar": [
-    "Akbank"
-   ],
-   "tur": "diger",
-   "kategori": "seyahat",
-   "marka": "Enuygun",
-   "magazalar": [],
-   "baslik": "Juzdan ile öde'ye özel ENUYGUN.com’da seçili otellerde 7.500 TL'ye varan chip para!",
-   "ozet": "Juzdan ile öde’ye özel ENUYGUN'da kampanyaya dahil seçili ve 27 -...",
-   "kazanc": {
-    "deger": null,
-    "birim": null
-   },
-   "min_harcama_tl": null,
-   "baslangic": "2026-10-27",
-   "bitis": "2026-11-30",
-   "katilim_gerekli": false,
-   "katilim_kanali": "Juzdan / SMS",
-   "dahil_kartlar": [],
-   "haric_kartlar": [],
-   "kaynak_url": "https://www.axess.com.tr/axess/kampanyalar/juzdan-ile-odeye-ozel-enuyguncomda-secili-otellerde-7500-tlye-varan-chip-para",
-   "durum": "aktif",
-   "detay_okundu": "2026-11-30"
+   "detay_okundu": "2026-12-01"
   },
   {
    "id": "axess-axesse-ozel-isparkta-ucretsiz-park-hakki-hediye",
@@ -1457,50 +1133,21 @@
    "marka": null,
    "magazalar": [],
    "baslik": "Axess'e Özel İSPARK'ta Ücretsiz Park Hakkı Hediye!",
-   "ozet": "Axess'e özel, 6 – 30 Kasım 2026 tarihleri arasında Axess ve Wings ile ilk TL 1...",
+   "ozet": "Axess'e özel, 1-21 Aralık 2026 tarihleri arasında Axess ve Wings ile yapacağınız ilk...",
    "kazanc": {
     "deger": null,
     "birim": null
    },
    "min_harcama_tl": null,
-   "baslangic": "2026-11-06",
-   "bitis": "2026-11-30",
+   "baslangic": "2026-12-01",
+   "bitis": "2026-12-21",
    "katilim_gerekli": true,
    "katilim_kanali": "Juzdan / SMS",
    "dahil_kartlar": [],
    "haric_kartlar": [],
    "kaynak_url": "https://www.axess.com.tr/axess/kampanyalar/axesse-ozel-isparkta-ucretsiz-park-hakki-hediye",
    "durum": "aktif",
-   "detay_okundu": "2026-11-30"
-  },
-  {
-   "id": "axess-axess-ozel-teknosada-1500-tl-chip-para",
-   "program": "axess",
-   "bankalar": [
-    "Akbank"
-   ],
-   "tur": "puan",
-   "kategori": "elektronik",
-   "marka": "Teknosa",
-   "magazalar": [
-    "Teknosa"
-   ],
-   "baslik": "Axess özel Teknosa’da 1.500 TL chip-para!",
-   "ozet": "Axess’e özel Teknosa mağazaları ve Teknosa.com’da 25 – 30 Kasım TL...",
-   "kazanc": {
-    "deger": 1500.0,
-    "birim": "TL_puan"
-   },
-   "min_harcama_tl": null,
-   "baslangic": "2026-11-25",
-   "bitis": "2026-11-30",
-   "katilim_gerekli": true,
-   "katilim_kanali": "Juzdan / SMS",
-   "dahil_kartlar": [],
-   "haric_kartlar": [],
-   "kaynak_url": "https://www.axess.com.tr/axess/kampanyalar/axess-ozel-teknosada-1500-tl-chip-para",
-   "durum": "aktif",
-   "detay_okundu": "2026-11-30"
+   "detay_okundu": "2026-12-01"
   },
   {
    "id": "axess-axesse-ozel-nocturne-magazalarinda-6-aya-varan-taksit",
@@ -1527,10 +1174,10 @@
    "haric_kartlar": [],
    "kaynak_url": "https://www.axess.com.tr/axess/kampanyalar/axesse-ozel-nocturne-magazalarinda-6-aya-varan-taksit",
    "durum": "aktif",
-   "detay_okundu": "2026-11-30"
+   "detay_okundu": "2026-12-01"
   },
   {
-   "id": "axess-axesse-ozel-mavide-300-tl-chip-para",
+   "id": "axess-axesse-ozel-mavide-500-tlye-varan-chip-para",
    "program": "axess",
    "bankalar": [
     "Akbank"
@@ -1539,22 +1186,22 @@
    "kategori": "giyim",
    "marka": "Mavi",
    "magazalar": [],
-   "baslik": "Axess’e Özel Mavi’de 300 TL Chip-Para!",
-   "ozet": "Axess’e özel kampanyaya dahil Mavi mağazalarında ve mavi.com’da 1 30 tek...",
+   "baslik": "Axess’e Özel Mavi’de 500 TL’ye Varan Chip-Para!",
+   "ozet": "Axess’e özel kampanyaya dahil Mavi mağazalarında ve mavi.com’da 1 31 tek...",
    "kazanc": {
-    "deger": 300.0,
+    "deger": 500.0,
     "birim": "TL_puan"
    },
    "min_harcama_tl": null,
-   "baslangic": "2026-11-01",
-   "bitis": "2026-11-30",
+   "baslangic": "2026-12-01",
+   "bitis": "2026-12-31",
    "katilim_gerekli": true,
    "katilim_kanali": "Juzdan / SMS",
    "dahil_kartlar": [],
    "haric_kartlar": [],
-   "kaynak_url": "https://www.axess.com.tr/axess/kampanyalar/axesse-ozel-mavide-300-tl-chip-para",
+   "kaynak_url": "https://www.axess.com.tr/axess/kampanyalar/axesse-ozel-mavide-500-tlye-varan-chip-para",
    "durum": "aktif",
-   "detay_okundu": "2026-11-30"
+   "detay_okundu": "2026-12-01"
   },
   {
    "id": "axess-axesse-ozel-mavide-6-aya-varan-taksit",
@@ -1581,7 +1228,7 @@
    "haric_kartlar": [],
    "kaynak_url": "https://www.axess.com.tr/axess/kampanyalar/axesse-ozel-mavide-6-aya-varan-taksit",
    "durum": "aktif",
-   "detay_okundu": "2026-11-30"
+   "detay_okundu": "2026-12-01"
   },
   {
    "id": "axess-axesse-ozel-ayakkabi-dunyasinda-450-tl-chip-para",
@@ -1594,48 +1241,48 @@
    "marka": null,
    "magazalar": [],
    "baslik": "Axess'e özel Ayakkabı Dünyası’nda 450 TL Chip-Para!",
-   "ozet": "Axess’e özel 1 – 30 Kasım tarihleri arasında Ayakkabı Dünyası ve TL...",
+   "ozet": "Axess’e özel 1 – 31 Aralık tarihleri arasında Ayakkabı Dünyası ve...",
    "kazanc": {
     "deger": 450.0,
     "birim": "TL_puan"
    },
    "min_harcama_tl": null,
-   "baslangic": "2026-11-01",
-   "bitis": "2026-11-30",
+   "baslangic": "2026-12-01",
+   "bitis": "2026-12-31",
    "katilim_gerekli": true,
    "katilim_kanali": "Juzdan / SMS",
    "dahil_kartlar": [],
    "haric_kartlar": [],
    "kaynak_url": "https://www.axess.com.tr/axess/kampanyalar/axesse-ozel-ayakkabi-dunyasinda-450-tl-chip-para",
    "durum": "aktif",
-   "detay_okundu": "2026-11-30"
+   "detay_okundu": "2026-12-01"
   },
   {
-   "id": "axess-onur-market-magazalarinda-100-tl-chip-para",
+   "id": "axess-axesse-ozel-tac-ve-linenste-300-tl-chip-para",
    "program": "axess",
    "bankalar": [
     "Akbank"
    ],
    "tur": "puan",
-   "kategori": "market",
-   "marka": null,
+   "kategori": "mobilya",
+   "marka": "Taç",
    "magazalar": [],
-   "baslik": "Onur Market mağazalarında 100 TL chip-para!",
-   "ozet": "Axess’e özel 1-30 Kasım 2026 tarihleri arasında Onur Market mağazalarından tek...",
+   "baslik": "Axess'e özel Taç ve Linens'te 300 TL chip-para!",
+   "ozet": "Axess’e özel 1 – 31 Aralık 2026 tarihleri arasında Taç, Linens ve...",
    "kazanc": {
-    "deger": 100.0,
+    "deger": 300.0,
     "birim": "TL_puan"
    },
    "min_harcama_tl": null,
-   "baslangic": "2026-11-01",
-   "bitis": "2026-11-30",
+   "baslangic": "2026-12-01",
+   "bitis": "2026-12-31",
    "katilim_gerekli": true,
    "katilim_kanali": "Juzdan / SMS",
    "dahil_kartlar": [],
    "haric_kartlar": [],
-   "kaynak_url": "https://www.axess.com.tr/axess/kampanyalar/onur-market-magazalarinda-100-tl-chip-para",
+   "kaynak_url": "https://www.axess.com.tr/axess/kampanyalar/axesse-ozel-tac-ve-linenste-300-tl-chip-para",
    "durum": "aktif",
-   "detay_okundu": "2026-11-30"
+   "detay_okundu": "2026-12-01"
   },
   {
    "id": "axess-axesse-ozel-rotap-saatte-6-aya-varan-taksit",
@@ -1662,7 +1309,7 @@
    "haric_kartlar": [],
    "kaynak_url": "https://www.axess.com.tr/axess/kampanyalar/axesse-ozel-rotap-saatte-6-aya-varan-taksit",
    "durum": "aktif",
-   "detay_okundu": "2026-11-30"
+   "detay_okundu": "2026-12-01"
   },
   {
    "id": "axess-axesse-ozel-pomellatoda-3-aya-varan-taksit",
@@ -1689,7 +1336,7 @@
    "haric_kartlar": [],
    "kaynak_url": "https://www.axess.com.tr/axess/kampanyalar/axesse-ozel-pomellatoda-3-aya-varan-taksit",
    "durum": "aktif",
-   "detay_okundu": "2026-11-30"
+   "detay_okundu": "2026-12-01"
   },
   {
    "id": "axess-axesse-ozel-montblancte-6-aya-varan-taksit",
@@ -1716,7 +1363,7 @@
    "haric_kartlar": [],
    "kaynak_url": "https://www.axess.com.tr/axess/kampanyalar/axesse-ozel-montblancte-6-aya-varan-taksit",
    "durum": "aktif",
-   "detay_okundu": "2026-11-30"
+   "detay_okundu": "2026-12-01"
   },
   {
    "id": "axess-axesse-ozel-nisantasi-longines-boutiquete-6-aya-varan-taksit",
@@ -1743,7 +1390,7 @@
    "haric_kartlar": [],
    "kaynak_url": "https://www.axess.com.tr/axess/kampanyalar/axesse-ozel-nisantasi-longines-boutiquete-6-aya-varan-taksit",
    "durum": "aktif",
-   "detay_okundu": "2026-11-30"
+   "detay_okundu": "2026-12-01"
   },
   {
    "id": "axess-axesse-ozel-nisantasi-jaeger-lecoultre-boutiquete-6-aya-varan-taksit",
@@ -1770,34 +1417,7 @@
    "haric_kartlar": [],
    "kaynak_url": "https://www.axess.com.tr/axess/kampanyalar/axesse-ozel-nisantasi-jaeger-lecoultre-boutiquete-6-aya-varan-taksit",
    "durum": "aktif",
-   "detay_okundu": "2026-11-30"
-  },
-  {
-   "id": "axess-watsons-magazalarinda-150-tlye-varan-chip-para",
-   "program": "axess",
-   "bankalar": [
-    "Akbank"
-   ],
-   "tur": "puan",
-   "kategori": "kozmetik",
-   "marka": "Watsons",
-   "magazalar": [],
-   "baslik": "Watsons mağazalarında 150 TL'ye varan chip-para!",
-   "ozet": "21 - 30 Kasım 2026 tarihleri arasında Watsons mağazalarında 1.000 TL ve üzeri ilk QR...",
-   "kazanc": {
-    "deger": 150.0,
-    "birim": "TL_puan"
-   },
-   "min_harcama_tl": null,
-   "baslangic": "2026-11-21",
-   "bitis": "2026-11-30",
-   "katilim_gerekli": true,
-   "katilim_kanali": "Juzdan / SMS",
-   "dahil_kartlar": [],
-   "haric_kartlar": [],
-   "kaynak_url": "https://www.axess.com.tr/axess/kampanyalar/watsons-magazalarinda-150-tlye-varan-chip-para",
-   "durum": "aktif",
-   "detay_okundu": "2026-11-30"
+   "detay_okundu": "2026-12-01"
   },
   {
    "id": "axess-fakirde-9-taksit",
@@ -1810,21 +1430,21 @@
    "marka": "Fakir",
    "magazalar": [],
    "baslik": "Fakir'de 9 taksit!",
-   "ozet": "1-30 Kasım 2026 tarihleri arasında Fakir'den yapacağınız alışverişlerde 9 taksit fırsatı...",
+   "ozet": "1-31 Aralık 2026 tarihleri arasında Fakir'den yapacağınız alışverişlerde 9 taksit fırsatı...",
    "kazanc": {
     "deger": 9,
     "birim": "taksit"
    },
    "min_harcama_tl": null,
-   "baslangic": "2026-11-01",
-   "bitis": "2026-11-30",
+   "baslangic": "2026-12-01",
+   "bitis": "2026-12-31",
    "katilim_gerekli": false,
    "katilim_kanali": "Juzdan / SMS",
    "dahil_kartlar": [],
    "haric_kartlar": [],
    "kaynak_url": "https://www.axess.com.tr/axess/kampanyalar/fakirde-9-taksit",
    "durum": "aktif",
-   "detay_okundu": "2026-11-30"
+   "detay_okundu": "2026-12-01"
   },
   {
    "id": "axess-ozdilekte-3000-tl-ve-uzeri-ilk-alisverisinize-350-tl-chip-para-firsati",
@@ -1851,34 +1471,7 @@
    "haric_kartlar": [],
    "kaynak_url": "https://www.axess.com.tr/axess/kampanyalar/ozdilekte-3000-tl-ve-uzeri-ilk-alisverisinize-350-tl-chip-para-firsati",
    "durum": "aktif",
-   "detay_okundu": "2026-11-30"
-  },
-  {
-   "id": "axess-vitrada-9-aya-varan-taksit",
-   "program": "axess",
-   "bankalar": [
-    "Akbank"
-   ],
-   "tur": "taksit",
-   "kategori": "diger",
-   "marka": "VitrA",
-   "magazalar": [],
-   "baslik": "VitrA'da 9 aya varan taksit!",
-   "ozet": "7 Ocak-31 Aralık 2026 tarihleri arasında VitrA'dan yapacağınız alışverişlerde 9 aya varan...",
-   "kazanc": {
-    "deger": 9,
-    "birim": "taksit"
-   },
-   "min_harcama_tl": null,
-   "baslangic": "2026-01-07",
-   "bitis": "2026-12-31",
-   "katilim_gerekli": false,
-   "katilim_kanali": "Juzdan / SMS",
-   "dahil_kartlar": [],
-   "haric_kartlar": [],
-   "kaynak_url": "https://www.axess.com.tr/axess/kampanyalar/vitrada-9-aya-varan-taksit",
-   "durum": "aktif",
-   "detay_okundu": "2026-11-30"
+   "detay_okundu": "2026-12-01"
   },
   {
    "id": "axess-axesse-ozel-ayakkabi-dunyasinda-6-aya-varan-taksit",
@@ -1905,7 +1498,34 @@
    "haric_kartlar": [],
    "kaynak_url": "https://www.axess.com.tr/axess/kampanyalar/axesse-ozel-ayakkabi-dunyasinda-6-aya-varan-taksit",
    "durum": "aktif",
-   "detay_okundu": "2026-11-30"
+   "detay_okundu": "2026-12-01"
+  },
+  {
+   "id": "axess-vitrada-9-aya-varan-taksit",
+   "program": "axess",
+   "bankalar": [
+    "Akbank"
+   ],
+   "tur": "taksit",
+   "kategori": "diger",
+   "marka": "VitrA",
+   "magazalar": [],
+   "baslik": "VitrA'da 9 aya varan taksit!",
+   "ozet": "7 Ocak-31 Aralık 2026 tarihleri arasında VitrA'dan yapacağınız alışverişlerde 9 aya varan...",
+   "kazanc": {
+    "deger": 9,
+    "birim": "taksit"
+   },
+   "min_harcama_tl": null,
+   "baslangic": "2026-01-07",
+   "bitis": "2026-12-31",
+   "katilim_gerekli": false,
+   "katilim_kanali": "Juzdan / SMS",
+   "dahil_kartlar": [],
+   "haric_kartlar": [],
+   "kaynak_url": "https://www.axess.com.tr/axess/kampanyalar/vitrada-9-aya-varan-taksit",
+   "durum": "aktif",
+   "detay_okundu": "2026-12-01"
   },
   {
    "id": "axess-intemada-9-aya-varan-taksit",
@@ -1932,7 +1552,7 @@
    "haric_kartlar": [],
    "kaynak_url": "https://www.axess.com.tr/axess/kampanyalar/intemada-9-aya-varan-taksit",
    "durum": "aktif",
-   "detay_okundu": "2026-11-30"
+   "detay_okundu": "2026-12-01"
   },
   {
    "id": "axess-axesse-ozel-advde-1000-tl-chip-para",
@@ -1945,21 +1565,21 @@
    "marka": null,
    "magazalar": [],
    "baslik": "Axess’e özel ADV’de 1.000 TL Chip-Para!",
-   "ozet": "Axess’e özel kampanyaya dahil ADV mağazalarında 1 – 30 Kasım 2026 tek TL...",
+   "ozet": "Axess’e özel kampanyaya dahil ADV mağazalarında 1 – 31 Aralık 2026 tek 6...",
    "kazanc": {
     "deger": 1000.0,
     "birim": "TL_puan"
    },
    "min_harcama_tl": null,
-   "baslangic": "2026-11-01",
-   "bitis": "2026-11-30",
+   "baslangic": "2026-12-01",
+   "bitis": "2026-12-31",
    "katilim_gerekli": true,
    "katilim_kanali": "Juzdan / SMS",
    "dahil_kartlar": [],
    "haric_kartlar": [],
    "kaynak_url": "https://www.axess.com.tr/axess/kampanyalar/axesse-ozel-advde-1000-tl-chip-para",
    "durum": "aktif",
-   "detay_okundu": "2026-11-30"
+   "detay_okundu": "2026-12-01"
   },
   {
    "id": "axess-axesse-ozel-damat-tweende-2000-tl-chip-para",
@@ -1972,21 +1592,48 @@
    "marka": null,
    "magazalar": [],
    "baslik": "Axess’e özel Damat Tween’de 2.000 TL Chip-Para!",
-   "ozet": "Axess’e özel kampanyaya dahil Damat Tween mağazaları ve 1 – 30 Kasım tek...",
+   "ozet": "Axess’e özel kampanyaya dahil Damat Tween mağazaları ve 1 – 31 Aralık TL...",
    "kazanc": {
     "deger": 2000.0,
     "birim": "TL_puan"
    },
    "min_harcama_tl": null,
-   "baslangic": "2026-11-01",
-   "bitis": "2026-11-30",
+   "baslangic": "2026-12-01",
+   "bitis": "2026-12-31",
    "katilim_gerekli": true,
    "katilim_kanali": "Juzdan / SMS",
    "dahil_kartlar": [],
    "haric_kartlar": [],
    "kaynak_url": "https://www.axess.com.tr/axess/kampanyalar/axesse-ozel-damat-tweende-2000-tl-chip-para",
    "durum": "aktif",
-   "detay_okundu": "2026-11-30"
+   "detay_okundu": "2026-12-01"
+  },
+  {
+   "id": "axess-axesse-ozel-ds-damatta-1000-tl-chip-para",
+   "program": "axess",
+   "bankalar": [
+    "Akbank"
+   ],
+   "tur": "puan",
+   "kategori": "diger",
+   "marka": null,
+   "magazalar": [],
+   "baslik": "Axess’e özel D’S damat’ta 1.000 TL Chip-Para!",
+   "ozet": "Axess’e özel kampanyaya dahil D’S damat mağazalarında ve 1 – 31 TL...",
+   "kazanc": {
+    "deger": 1000.0,
+    "birim": "TL_puan"
+   },
+   "min_harcama_tl": null,
+   "baslangic": "2026-12-01",
+   "bitis": "2026-12-31",
+   "katilim_gerekli": true,
+   "katilim_kanali": "Juzdan / SMS",
+   "dahil_kartlar": [],
+   "haric_kartlar": [],
+   "kaynak_url": "https://www.axess.com.tr/axess/kampanyalar/axesse-ozel-ds-damatta-1000-tl-chip-para",
+   "durum": "aktif",
+   "detay_okundu": "2026-12-01"
   },
   {
    "id": "axess-axesse-ozel-ceptesok-istegelsin-uygulamasi-ve-wwwsokmarketcomtrekstrada-pesin-fiyatina-3-taksit",
@@ -1999,7 +1646,7 @@
    "marka": null,
    "magazalar": [],
    "baslik": "Axess'e özel Cepteşok İsteGelsin uygulaması ve www.sokmarket.com.tr/ekstra’da Peşin Fiyatına 3 Taksit!",
-   "ozet": "30 Kasım tarihine kadar, Cepteşok İsteGelsin uygulaması ve yapacağınız tüm tekstil 3...",
+   "ozet": "31 Aralık tarihine kadar, Cepteşok İsteGelsin uygulaması ve yapacağınız tüm tekstil...",
    "kazanc": {
     "deger": 3,
     "birim": "taksit"
@@ -2013,34 +1660,7 @@
    "haric_kartlar": [],
    "kaynak_url": "https://www.axess.com.tr/axess/kampanyalar/axesse-ozel-ceptesok-istegelsin-uygulamasi-ve-wwwsokmarketcomtrekstrada-pesin-fiyatina-3-taksit",
    "durum": "aktif",
-   "detay_okundu": "2026-11-30"
-  },
-  {
-   "id": "axess-axesse-ozel-ds-damatta-1000-tl-chip-para",
-   "program": "axess",
-   "bankalar": [
-    "Akbank"
-   ],
-   "tur": "puan",
-   "kategori": "diger",
-   "marka": null,
-   "magazalar": [],
-   "baslik": "Axess’e özel D’S damat’ta 1.000 TL Chip-Para!",
-   "ozet": "Axess’e özel kampanyaya dahil D’S damat mağazalarında ve 1 – 30 TL...",
-   "kazanc": {
-    "deger": 1000.0,
-    "birim": "TL_puan"
-   },
-   "min_harcama_tl": null,
-   "baslangic": "2026-11-01",
-   "bitis": "2026-11-30",
-   "katilim_gerekli": true,
-   "katilim_kanali": "Juzdan / SMS",
-   "dahil_kartlar": [],
-   "haric_kartlar": [],
-   "kaynak_url": "https://www.axess.com.tr/axess/kampanyalar/axesse-ozel-ds-damatta-1000-tl-chip-para",
-   "durum": "aktif",
-   "detay_okundu": "2026-11-30"
+   "detay_okundu": "2026-12-01"
   },
   {
    "id": "axess-axesse-ozel-advde-6-aya-varan-taksit",
@@ -2067,7 +1687,7 @@
    "haric_kartlar": [],
    "kaynak_url": "https://www.axess.com.tr/axess/kampanyalar/axesse-ozel-advde-6-aya-varan-taksit",
    "durum": "aktif",
-   "detay_okundu": "2026-11-30"
+   "detay_okundu": "2026-12-01"
   },
   {
    "id": "axess-axesse-ozel-damat-tweende-6-aya-varan-taksit",
@@ -2094,7 +1714,7 @@
    "haric_kartlar": [],
    "kaynak_url": "https://www.axess.com.tr/axess/kampanyalar/axesse-ozel-damat-tweende-6-aya-varan-taksit",
    "durum": "aktif",
-   "detay_okundu": "2026-11-30"
+   "detay_okundu": "2026-12-01"
   },
   {
    "id": "axess-axesse-ozel-ds-damatta-6-aya-varan-taksit",
@@ -2121,7 +1741,7 @@
    "haric_kartlar": [],
    "kaynak_url": "https://www.axess.com.tr/axess/kampanyalar/axesse-ozel-ds-damatta-6-aya-varan-taksit",
    "durum": "aktif",
-   "detay_okundu": "2026-11-30"
+   "detay_okundu": "2026-12-01"
   },
   {
    "id": "axess-axesse-ozel-brillantstorecomtrde-gecerli-40-indirim-ve-ucretsiz-kargo-firsati",
@@ -2134,21 +1754,21 @@
    "marka": null,
    "magazalar": [],
    "baslik": "Axess’e özel Brillantstore.com.tr’de geçerli %40 indirim ve ücretsiz kargo fırsatı!",
-   "ozet": "Axess’e özel Brillantstore.com.tr’de 1 – 30 Kasım 2026 tarihleri...",
+   "ozet": "Axess’e özel Brillantstore.com.tr’de 1 – 31 Aralık 2026 tarihleri...",
    "kazanc": {
     "deger": 40.0,
     "birim": "yuzde"
    },
    "min_harcama_tl": null,
-   "baslangic": "2026-11-01",
-   "bitis": "2026-11-30",
+   "baslangic": "2026-12-01",
+   "bitis": "2026-12-31",
    "katilim_gerekli": false,
    "katilim_kanali": "Juzdan / SMS",
    "dahil_kartlar": [],
    "haric_kartlar": [],
    "kaynak_url": "https://www.axess.com.tr/axess/kampanyalar/axesse-ozel-brillantstorecomtrde-gecerli-40-indirim-ve-ucretsiz-kargo-firsati",
    "durum": "aktif",
-   "detay_okundu": "2026-11-30"
+   "detay_okundu": "2026-12-01"
   },
   {
    "id": "axess-casper-bilgisayarda-pesin-fiyatina-6-aya-varan-taksit-firsati",
@@ -2161,24 +1781,24 @@
    "marka": "Casper Bilgisayar",
    "magazalar": [],
    "baslik": "Casper Bilgisayar'da peşin fiyatına 6 aya varan taksit fırsatı!",
-   "ozet": "Axess’e özel 1 – 30 Kasım 2026 tarihleri arasında Casper Bilgisayar ve 6...",
+   "ozet": "Axess’e özel 1 – 31 Aralık 2026 tarihleri arasında Casper Bilgisayar ve...",
    "kazanc": {
     "deger": 6,
     "birim": "taksit"
    },
    "min_harcama_tl": null,
-   "baslangic": "2026-11-01",
-   "bitis": "2026-11-30",
+   "baslangic": "2026-12-01",
+   "bitis": "2026-12-31",
    "katilim_gerekli": false,
    "katilim_kanali": "Juzdan / SMS",
    "dahil_kartlar": [],
    "haric_kartlar": [],
    "kaynak_url": "https://www.axess.com.tr/axess/kampanyalar/casper-bilgisayarda-pesin-fiyatina-6-aya-varan-taksit-firsati",
    "durum": "aktif",
-   "detay_okundu": "2026-11-30"
+   "detay_okundu": "2026-12-01"
   },
   {
-   "id": "axess-axess-ile-fg-europe-klimada-12-taksit",
+   "id": "axess-axess-ile-fg-europe-klimada-9-taksit",
    "program": "axess",
    "bankalar": [
     "Akbank"
@@ -2187,103 +1807,22 @@
    "kategori": "diger",
    "marka": "Axess ile FG Europe Klima",
    "magazalar": [],
-   "baslik": "Axess ile FG Europe Klima'da 12 taksit!",
-   "ozet": "1-30 Kasım 2026 tarihleri arasında FG Europe Klima yapacağınız alışverişlerde 12 taksit...",
-   "kazanc": {
-    "deger": 12,
-    "birim": "taksit"
-   },
-   "min_harcama_tl": null,
-   "baslangic": "2026-11-01",
-   "bitis": "2026-11-30",
-   "katilim_gerekli": false,
-   "katilim_kanali": "Juzdan / SMS",
-   "dahil_kartlar": [],
-   "haric_kartlar": [],
-   "kaynak_url": "https://www.axess.com.tr/axess/kampanyalar/axess-ile-fg-europe-klimada-12-taksit",
-   "durum": "aktif",
-   "detay_okundu": "2026-11-30"
-  },
-  {
-   "id": "axess-daikinde-pesin-fiyatina-9-taksit",
-   "program": "axess",
-   "bankalar": [
-    "Akbank"
-   ],
-   "tur": "taksit",
-   "kategori": "diger",
-   "marka": "Daikin",
-   "magazalar": [],
-   "baslik": "Daikin'de Peşin Fiyatına 9 Taksit!",
-   "ozet": "1 - 30 Kasım 2026 tarihleri arasında Daikin'den yapacağınız alışverişlerde peşin fiyatına...",
+   "baslik": "Axess ile FG Europe Klima'da 9 taksit!",
+   "ozet": "1-31 Aralık 2026 tarihleri arasında FG Europe Klima yapacağınız alışverişlerde 9 taksit...",
    "kazanc": {
     "deger": 9,
     "birim": "taksit"
    },
    "min_harcama_tl": null,
-   "baslangic": "2026-11-01",
-   "bitis": "2026-11-30",
+   "baslangic": "2026-12-01",
+   "bitis": "2026-12-31",
    "katilim_gerekli": false,
    "katilim_kanali": "Juzdan / SMS",
    "dahil_kartlar": [],
    "haric_kartlar": [],
-   "kaynak_url": "https://www.axess.com.tr/axess/kampanyalar/daikinde-pesin-fiyatina-9-taksit",
+   "kaynak_url": "https://www.axess.com.tr/axess/kampanyalar/axess-ile-fg-europe-klimada-9-taksit",
    "durum": "aktif",
-   "detay_okundu": "2026-11-30"
-  },
-  {
-   "id": "axess-axesse-ozel-lastikcomtrde-indirim-firsati",
-   "program": "axess",
-   "bankalar": [
-    "Akbank"
-   ],
-   "tur": "diger",
-   "kategori": "otomotiv",
-   "marka": null,
-   "magazalar": [],
-   "baslik": "Axess’e özel lastik.com.tr'de İndirim Fırsatı!",
-   "ozet": "Axess’te sadece size özel 30 Kasım 2026 tarihine kadar www.lastik.com.tr web...",
-   "kazanc": {
-    "deger": null,
-    "birim": null
-   },
-   "min_harcama_tl": null,
-   "baslangic": null,
-   "bitis": "2026-11-30",
-   "katilim_gerekli": false,
-   "katilim_kanali": "Juzdan / SMS",
-   "dahil_kartlar": [],
-   "haric_kartlar": [],
-   "kaynak_url": "https://www.axess.com.tr/axess/kampanyalar/axesse-ozel-lastikcomtrde-indirim-firsati",
-   "durum": "aktif",
-   "detay_okundu": "2026-11-30"
-  },
-  {
-   "id": "axess-prometeonda-6-aya-varan-taksit-imkani",
-   "program": "axess",
-   "bankalar": [
-    "Akbank"
-   ],
-   "tur": "taksit",
-   "kategori": "diger",
-   "marka": "Prometeon",
-   "magazalar": [],
-   "baslik": "Prometeon’da 6 aya varan taksit imkanı",
-   "ozet": "Axess’e özel 1 – 30 Kasım 2026 tarihleri arasında kampanyaya katılan 6...",
-   "kazanc": {
-    "deger": 6,
-    "birim": "taksit"
-   },
-   "min_harcama_tl": null,
-   "baslangic": "2026-11-01",
-   "bitis": "2026-11-30",
-   "katilim_gerekli": false,
-   "katilim_kanali": "Juzdan / SMS",
-   "dahil_kartlar": [],
-   "haric_kartlar": [],
-   "kaynak_url": "https://www.axess.com.tr/axess/kampanyalar/prometeonda-6-aya-varan-taksit-imkani",
-   "durum": "aktif",
-   "detay_okundu": "2026-11-30"
+   "detay_okundu": "2026-12-01"
   },
   {
    "id": "axess-dysonda-pesin-fiyatina-9-taksit",
@@ -2296,75 +1835,21 @@
    "marka": "Dyson",
    "magazalar": [],
    "baslik": "Dyson'da peşin fiyatına 9 taksit!",
-   "ozet": "30 Kasım 2026 tarihine kadar Dyson'dan yapılacak harcamalarda peşin fiyatına 9 taksit!",
+   "ozet": "31 Aralık 2026 tarihine kadar Dyson'dan yapılacak harcamalarda peşin fiyatına 9 taksit!",
    "kazanc": {
     "deger": 9,
     "birim": "taksit"
    },
    "min_harcama_tl": null,
    "baslangic": null,
-   "bitis": "2026-11-30",
+   "bitis": "2026-12-31",
    "katilim_gerekli": false,
    "katilim_kanali": "Juzdan / SMS",
    "dahil_kartlar": [],
    "haric_kartlar": [],
    "kaynak_url": "https://www.axess.com.tr/axess/kampanyalar/dysonda-pesin-fiyatina-9-taksit",
    "durum": "aktif",
-   "detay_okundu": "2026-11-30"
-  },
-  {
-   "id": "axess-axesse-ozel-pirellide-6-aya-varan-taksit-imkani",
-   "program": "axess",
-   "bankalar": [
-    "Akbank"
-   ],
-   "tur": "taksit",
-   "kategori": "diger",
-   "marka": null,
-   "magazalar": [],
-   "baslik": "Axess'e özel Pirelli’de 6 aya varan taksit imkanı",
-   "ozet": "Axess’e özel 2 Kasım - 31 Aralık 2026 tarihleri arasında kampanyaya katılan 6...",
-   "kazanc": {
-    "deger": 6,
-    "birim": "taksit"
-   },
-   "min_harcama_tl": null,
-   "baslangic": "2026-11-02",
-   "bitis": "2026-12-31",
-   "katilim_gerekli": false,
-   "katilim_kanali": "Juzdan / SMS",
-   "dahil_kartlar": [],
-   "haric_kartlar": [],
-   "kaynak_url": "https://www.axess.com.tr/axess/kampanyalar/axesse-ozel-pirellide-6-aya-varan-taksit-imkani",
-   "durum": "aktif",
-   "detay_okundu": "2026-11-30"
-  },
-  {
-   "id": "axess-axesse-ozel-obiletcomda-150-tlye-varan-chip-para",
-   "program": "axess",
-   "bankalar": [
-    "Akbank"
-   ],
-   "tur": "diger",
-   "kategori": "seyahat",
-   "marka": "Obilet",
-   "magazalar": [],
-   "baslik": "Axess’e özel obilet.com’da 150 TL’ye varan chip para!",
-   "ozet": "Axess’e özel 1-30 Kasım 2026 tarihleri arasında obilet.com veya obilet Mobil...",
-   "kazanc": {
-    "deger": null,
-    "birim": null
-   },
-   "min_harcama_tl": null,
-   "baslangic": "2026-11-01",
-   "bitis": "2026-11-30",
-   "katilim_gerekli": true,
-   "katilim_kanali": "Juzdan / SMS",
-   "dahil_kartlar": [],
-   "haric_kartlar": [],
-   "kaynak_url": "https://www.axess.com.tr/axess/kampanyalar/axesse-ozel-obiletcomda-150-tlye-varan-chip-para",
-   "durum": "aktif",
-   "detay_okundu": "2026-11-30"
+   "detay_okundu": "2026-12-01"
   },
   {
    "id": "axess-vestelde-pesin-fiyatina-9-taksit",
@@ -2391,7 +1876,7 @@
    "haric_kartlar": [],
    "kaynak_url": "https://www.axess.com.tr/axess/kampanyalar/vestelde-pesin-fiyatina-9-taksit",
    "durum": "aktif",
-   "detay_okundu": "2026-11-30"
+   "detay_okundu": "2026-12-01"
   },
   {
    "id": "axess-axesse-ozel-kotonda-300-tl-chip-para",
@@ -2404,21 +1889,21 @@
    "marka": "Koton",
    "magazalar": [],
    "baslik": "Axess'e özel Koton’da 300 TL Chip-Para!",
-   "ozet": "Axess’e özel Koton mağazaları ve koton.com’da 1 – 30 Kasım 2026 TL...",
+   "ozet": "Axess’e özel Koton mağazaları ve koton.com’da 1 – 31 Aralık 2026...",
    "kazanc": {
     "deger": 300.0,
     "birim": "TL_puan"
    },
    "min_harcama_tl": null,
-   "baslangic": "2026-11-01",
-   "bitis": "2026-11-30",
+   "baslangic": "2026-12-01",
+   "bitis": "2026-12-31",
    "katilim_gerekli": true,
    "katilim_kanali": "Juzdan / SMS",
    "dahil_kartlar": [],
    "haric_kartlar": [],
    "kaynak_url": "https://www.axess.com.tr/axess/kampanyalar/axesse-ozel-kotonda-300-tl-chip-para",
    "durum": "aktif",
-   "detay_okundu": "2026-11-30"
+   "detay_okundu": "2026-12-01"
   },
   {
    "id": "axess-axesse-ozel-tumide-3000-tl-chip-para",
@@ -2431,21 +1916,21 @@
    "marka": null,
    "magazalar": [],
    "baslik": "Axess'e özel Tumi’de 3.000 TL Chip-Para!",
-   "ozet": "Axess’e özel Tumi mağazalarında ve tumi.com.tr’den 1-30 Kasım 2026 tek 6...",
+   "ozet": "Axess’e özel Tumi mağazalarında ve tumi.com.tr’den 1-31 Aralık 2026 tek...",
    "kazanc": {
     "deger": 3000.0,
     "birim": "TL_puan"
    },
    "min_harcama_tl": null,
-   "baslangic": "2026-11-01",
-   "bitis": "2026-11-30",
+   "baslangic": "2026-12-01",
+   "bitis": "2026-12-31",
    "katilim_gerekli": true,
    "katilim_kanali": "Juzdan / SMS",
    "dahil_kartlar": [],
    "haric_kartlar": [],
    "kaynak_url": "https://www.axess.com.tr/axess/kampanyalar/axesse-ozel-tumide-3000-tl-chip-para",
    "durum": "aktif",
-   "detay_okundu": "2026-11-30"
+   "detay_okundu": "2026-12-01"
   },
   {
    "id": "axess-axesse-ozel-samsoniteta-2500-tl-chip-para",
@@ -2458,21 +1943,21 @@
    "marka": null,
    "magazalar": [],
    "baslik": "Axess'e özel Samsonite’ta 2.500 TL Chip-Para!",
-   "ozet": "Axess’e özel Samsonite mağazaları ve samsonite.com.tr’den 1-30 Kasım tek...",
+   "ozet": "Axess’e özel Samsonite mağazaları ve samsonite.com.tr’den 1-31 Aralık TL...",
    "kazanc": {
     "deger": 2500.0,
     "birim": "TL_puan"
    },
    "min_harcama_tl": null,
-   "baslangic": "2026-11-01",
-   "bitis": "2026-11-30",
+   "baslangic": "2026-12-01",
+   "bitis": "2026-12-31",
    "katilim_gerekli": true,
    "katilim_kanali": "Juzdan / SMS",
    "dahil_kartlar": [],
    "haric_kartlar": [],
    "kaynak_url": "https://www.axess.com.tr/axess/kampanyalar/axesse-ozel-samsoniteta-2500-tl-chip-para",
    "durum": "aktif",
-   "detay_okundu": "2026-11-30"
+   "detay_okundu": "2026-12-01"
   },
   {
    "id": "axess-axesse-ozel-desada-1500-tl-chip-para",
@@ -2485,21 +1970,21 @@
    "marka": null,
    "magazalar": [],
    "baslik": "Axess'e özel Desa’da 1.500 TL Chip-Para!",
-   "ozet": "Axess’e özel Desa mağazaları ve desa.com.tr’den 1-30 Kasım 2026 arasında...",
+   "ozet": "Axess’e özel Desa mağazaları ve desa.com.tr’den 1-31 Aralık 2026 tek TL...",
    "kazanc": {
     "deger": 1500.0,
     "birim": "TL_puan"
    },
    "min_harcama_tl": null,
-   "baslangic": "2026-11-01",
-   "bitis": "2026-11-30",
+   "baslangic": "2026-12-01",
+   "bitis": "2026-12-31",
    "katilim_gerekli": true,
    "katilim_kanali": "Juzdan / SMS",
    "dahil_kartlar": [],
    "haric_kartlar": [],
    "kaynak_url": "https://www.axess.com.tr/axess/kampanyalar/axesse-ozel-desada-1500-tl-chip-para",
    "durum": "aktif",
-   "detay_okundu": "2026-11-30"
+   "detay_okundu": "2026-12-01"
   },
   {
    "id": "axess-axesse-ozel-reebokta-350-tl-chip-para",
@@ -2512,21 +1997,21 @@
    "marka": null,
    "magazalar": [],
    "baslik": "Axess'e özel Reebok’ta 350 TL Chip-Para!",
-   "ozet": "Axess’e özel Reebok mağazalarından 1-30 Kasım 2026 tarihleri arasında tek TL 6...",
+   "ozet": "Axess’e özel Reebok mağazalarından 1-31 Aralık 2026 tarihleri arasında tek TL...",
    "kazanc": {
     "deger": 350.0,
     "birim": "TL_puan"
    },
    "min_harcama_tl": null,
-   "baslangic": "2026-11-01",
-   "bitis": "2026-11-30",
+   "baslangic": "2026-12-01",
+   "bitis": "2026-12-31",
    "katilim_gerekli": true,
    "katilim_kanali": "Juzdan / SMS",
    "dahil_kartlar": [],
    "haric_kartlar": [],
    "kaynak_url": "https://www.axess.com.tr/axess/kampanyalar/axesse-ozel-reebokta-350-tl-chip-para",
    "durum": "aktif",
-   "detay_okundu": "2026-11-30"
+   "detay_okundu": "2026-12-01"
   },
   {
    "id": "axess-axesse-ozel-lumberjackte-350-tl-chip-para",
@@ -2539,21 +2024,21 @@
    "marka": null,
    "magazalar": [],
    "baslik": "Axess'e özel Lumberjack’te 350 TL Chip-Para!",
-   "ozet": "Axess’e özel Lumberjack mağazalarından 1-30 Kasım 2026 tarihleri arasında tek...",
+   "ozet": "Axess’e özel Lumberjack mağazalarından 1-31 Aralık 2026 tarihleri arasında tek...",
    "kazanc": {
     "deger": 350.0,
     "birim": "TL_puan"
    },
    "min_harcama_tl": null,
-   "baslangic": "2026-11-01",
-   "bitis": "2026-11-30",
+   "baslangic": "2026-12-01",
+   "bitis": "2026-12-31",
    "katilim_gerekli": true,
    "katilim_kanali": "Juzdan / SMS",
    "dahil_kartlar": [],
    "haric_kartlar": [],
    "kaynak_url": "https://www.axess.com.tr/axess/kampanyalar/axesse-ozel-lumberjackte-350-tl-chip-para",
    "durum": "aktif",
-   "detay_okundu": "2026-11-30"
+   "detay_okundu": "2026-12-01"
   },
   {
    "id": "axess-axesse-ozel-nine-westte-300-tl-chip-para",
@@ -2566,21 +2051,21 @@
    "marka": null,
    "magazalar": [],
    "baslik": "Axess'e özel Nine West’te 300 TL Chip-Para!",
-   "ozet": "Axess’e özel Nine West mağazalarından 1 – 30 Kasım 2026 tarihleri tek TL...",
+   "ozet": "Axess’e özel Nine West mağazalarından 1 – 31 Aralık 2026 tarihleri tek 6...",
    "kazanc": {
     "deger": 300.0,
     "birim": "TL_puan"
    },
    "min_harcama_tl": null,
-   "baslangic": "2026-11-01",
-   "bitis": "2026-11-30",
+   "baslangic": "2026-12-01",
+   "bitis": "2026-12-31",
    "katilim_gerekli": true,
    "katilim_kanali": "Juzdan / SMS",
    "dahil_kartlar": [],
    "haric_kartlar": [],
    "kaynak_url": "https://www.axess.com.tr/axess/kampanyalar/axesse-ozel-nine-westte-300-tl-chip-para",
    "durum": "aktif",
-   "detay_okundu": "2026-11-30"
+   "detay_okundu": "2026-12-01"
   },
   {
    "id": "axess-axesse-ozel-in-streette-400-tl-chip-para",
@@ -2593,21 +2078,21 @@
    "marka": null,
    "magazalar": [],
    "baslik": "Axess'e özel IN Street'te 400 TL Chip-Para!",
-   "ozet": "Axess’e özel IN Street mağazalarından 1 – 30 Kasım 2026 tarihleri tek TL...",
+   "ozet": "Axess’e özel IN Street mağazalarından 1 – 31 Aralık 2026 tarihleri tek 6...",
    "kazanc": {
     "deger": 400.0,
     "birim": "TL_puan"
    },
    "min_harcama_tl": null,
-   "baslangic": "2026-11-01",
-   "bitis": "2026-11-30",
+   "baslangic": "2026-12-01",
+   "bitis": "2026-12-31",
    "katilim_gerekli": true,
    "katilim_kanali": "Juzdan / SMS",
    "dahil_kartlar": [],
    "haric_kartlar": [],
    "kaynak_url": "https://www.axess.com.tr/axess/kampanyalar/axesse-ozel-in-streette-400-tl-chip-para",
    "durum": "aktif",
-   "detay_okundu": "2026-11-30"
+   "detay_okundu": "2026-12-01"
   },
   {
    "id": "axess-axesse-ozel-floda-300-tl-chip-para",
@@ -2620,21 +2105,21 @@
    "marka": "FLO",
    "magazalar": [],
    "baslik": "Axess'e özel FLO’da 300 TL Chip-Para!",
-   "ozet": "Axess’e özel FLO mağazaları ve flo.com.tr’de 1-30 Kasım 2026 tarihleri...",
+   "ozet": "Axess’e özel FLO mağazaları ve flo.com.tr’de 1-31 Aralık 2026 tarihleri...",
    "kazanc": {
     "deger": 300.0,
     "birim": "TL_puan"
    },
    "min_harcama_tl": null,
-   "baslangic": "2026-11-01",
-   "bitis": "2026-11-30",
+   "baslangic": "2026-12-01",
+   "bitis": "2026-12-31",
    "katilim_gerekli": true,
    "katilim_kanali": "Juzdan / SMS",
    "dahil_kartlar": [],
    "haric_kartlar": [],
    "kaynak_url": "https://www.axess.com.tr/axess/kampanyalar/axesse-ozel-floda-300-tl-chip-para",
    "durum": "aktif",
-   "detay_okundu": "2026-11-30"
+   "detay_okundu": "2026-12-01"
   },
   {
    "id": "axess-eera-itopya-magazalarinda-ve-wwwitopyacomda-pesin-fiyatina-5-taksit-firsati",
@@ -2647,48 +2132,21 @@
    "marka": null,
    "magazalar": [],
    "baslik": "Eera-İtopya mağazalarında ve www.itopya.com’da peşin fiyatına 5 taksit fırsatı!",
-   "ozet": "Axess’e özel 1-30 Kasım 2026 tarihleri arasında kampanyaya dahil Eera-İtopya 5...",
+   "ozet": "Axess’e özel 1-31 Aralık 2026 tarihleri arasında kampanyaya dahil Eera-İtopya...",
    "kazanc": {
     "deger": 5,
     "birim": "taksit"
    },
    "min_harcama_tl": null,
-   "baslangic": "2026-11-01",
-   "bitis": "2026-11-30",
+   "baslangic": "2026-12-01",
+   "bitis": "2026-12-31",
    "katilim_gerekli": false,
    "katilim_kanali": "Juzdan / SMS",
    "dahil_kartlar": [],
    "haric_kartlar": [],
    "kaynak_url": "https://www.axess.com.tr/axess/kampanyalar/eera-itopya-magazalarinda-ve-wwwitopyacomda-pesin-fiyatina-5-taksit-firsati",
    "durum": "aktif",
-   "detay_okundu": "2026-11-30"
-  },
-  {
-   "id": "axess-axess-ile-konyali-saatte-7-aya-varan-taksit",
-   "program": "axess",
-   "bankalar": [
-    "Akbank"
-   ],
-   "tur": "taksit",
-   "kategori": "diger",
-   "marka": "Axess ile Konyalı Saat",
-   "magazalar": [],
-   "baslik": "Axess ile Konyalı Saat’te 7 aya varan taksit!",
-   "ozet": "Axess ile 1-30 Kasım 2026 tarihleri arasında Konyalı Saat ve konyalisaat.com.tr’de...",
-   "kazanc": {
-    "deger": 7,
-    "birim": "taksit"
-   },
-   "min_harcama_tl": null,
-   "baslangic": "2026-11-01",
-   "bitis": "2026-11-30",
-   "katilim_gerekli": false,
-   "katilim_kanali": "Juzdan / SMS",
-   "dahil_kartlar": [],
-   "haric_kartlar": [],
-   "kaynak_url": "https://www.axess.com.tr/axess/kampanyalar/axess-ile-konyali-saatte-7-aya-varan-taksit",
-   "durum": "aktif",
-   "detay_okundu": "2026-11-30"
+   "detay_okundu": "2026-12-01"
   },
   {
    "id": "axess-carrefoursalarda-pesin-fiyatina-4-taksit",
@@ -2709,15 +2167,15 @@
     "birim": "taksit"
    },
    "min_harcama_tl": null,
-   "baslangic": "2026-11-01",
-   "bitis": "2026-11-30",
+   "baslangic": "2026-12-01",
+   "bitis": "2026-12-31",
    "katilim_gerekli": false,
    "katilim_kanali": "Juzdan / SMS",
    "dahil_kartlar": [],
    "haric_kartlar": [],
    "kaynak_url": "https://www.axess.com.tr/axess/kampanyalar/carrefoursalarda-pesin-fiyatina-4-taksit",
    "durum": "aktif",
-   "detay_okundu": "2026-11-30"
+   "detay_okundu": "2026-12-01"
   },
   {
    "id": "axess-axesse-ozel-columbiada-9-aya-varan-taksit",
@@ -2744,7 +2202,7 @@
    "haric_kartlar": [],
    "kaynak_url": "https://www.axess.com.tr/axess/kampanyalar/axesse-ozel-columbiada-9-aya-varan-taksit",
    "durum": "aktif",
-   "detay_okundu": "2026-11-30"
+   "detay_okundu": "2026-12-01"
   },
   {
    "id": "axess-axesse-ozel-the-moose-bayde-9-aya-varan-taksit",
@@ -2771,61 +2229,7 @@
    "haric_kartlar": [],
    "kaynak_url": "https://www.axess.com.tr/axess/kampanyalar/axesse-ozel-the-moose-bayde-9-aya-varan-taksit",
    "durum": "aktif",
-   "detay_okundu": "2026-11-30"
-  },
-  {
-   "id": "axess-axesse-ozel-flocomtrde-500-tl-indirim",
-   "program": "axess",
-   "bankalar": [
-    "Akbank"
-   ],
-   "tur": "diger",
-   "kategori": "giyim",
-   "marka": "FLO",
-   "magazalar": [],
-   "baslik": "Axess’e özel Flo.com.tr’de 500 TL İndirim!",
-   "ozet": "Axess’e özel Flo.com.tr’den yapacağınız 3.000 TL ve üzeri ilk 500 6...",
-   "kazanc": {
-    "deger": null,
-    "birim": null
-   },
-   "min_harcama_tl": null,
-   "baslangic": "2026-11-01",
-   "bitis": "2026-11-30",
-   "katilim_gerekli": false,
-   "katilim_kanali": "Juzdan / SMS",
-   "dahil_kartlar": [],
-   "haric_kartlar": [],
-   "kaynak_url": "https://www.axess.com.tr/axess/kampanyalar/axesse-ozel-flocomtrde-500-tl-indirim",
-   "durum": "aktif",
-   "detay_okundu": "2026-11-30"
-  },
-  {
-   "id": "axess-axesse-ozel-lumberjackcomtrde-500-tl-indirim",
-   "program": "axess",
-   "bankalar": [
-    "Akbank"
-   ],
-   "tur": "diger",
-   "kategori": "diger",
-   "marka": null,
-   "magazalar": [],
-   "baslik": "Axess’e özel lumberjack.com.tr’de 500 TL İndirim!",
-   "ozet": "Axess’e özel lumberjack.com.tr’den yapacağınız 3.000 TL ve üzeri TL...",
-   "kazanc": {
-    "deger": null,
-    "birim": null
-   },
-   "min_harcama_tl": null,
-   "baslangic": "2026-11-01",
-   "bitis": "2026-11-30",
-   "katilim_gerekli": false,
-   "katilim_kanali": "Juzdan / SMS",
-   "dahil_kartlar": [],
-   "haric_kartlar": [],
-   "kaynak_url": "https://www.axess.com.tr/axess/kampanyalar/axesse-ozel-lumberjackcomtrde-500-tl-indirim",
-   "durum": "aktif",
-   "detay_okundu": "2026-11-30"
+   "detay_okundu": "2026-12-01"
   },
   {
    "id": "axess-axesse-ozel-flo-magazalarinda-15-indirim",
@@ -2852,88 +2256,7 @@
    "haric_kartlar": [],
    "kaynak_url": "https://www.axess.com.tr/axess/kampanyalar/axesse-ozel-flo-magazalarinda-15-indirim",
    "durum": "aktif",
-   "detay_okundu": "2026-11-30"
-  },
-  {
-   "id": "axess-axesse-ozel-instreetcomtrde-700-tl-indirim",
-   "program": "axess",
-   "bankalar": [
-    "Akbank"
-   ],
-   "tur": "indirim",
-   "kategori": "giyim",
-   "marka": "Instreet",
-   "magazalar": [],
-   "baslik": "Axess’e özel instreet.com.tr’de 700 TL indirim!",
-   "ozet": "Axess’e özel instreet.com.tr’den yapacağınız 4.500 TL ve üzeri 700...",
-   "kazanc": {
-    "deger": 700.0,
-    "birim": "TL"
-   },
-   "min_harcama_tl": null,
-   "baslangic": "2026-11-01",
-   "bitis": "2026-11-30",
-   "katilim_gerekli": false,
-   "katilim_kanali": "Juzdan / SMS",
-   "dahil_kartlar": [],
-   "haric_kartlar": [],
-   "kaynak_url": "https://www.axess.com.tr/axess/kampanyalar/axesse-ozel-instreetcomtrde-700-tl-indirim",
-   "durum": "aktif",
-   "detay_okundu": "2026-11-30"
-  },
-  {
-   "id": "axess-axesse-ozel-ninewestcomtrde-800-tl-indirim",
-   "program": "axess",
-   "bankalar": [
-    "Akbank"
-   ],
-   "tur": "diger",
-   "kategori": "diger",
-   "marka": null,
-   "magazalar": [],
-   "baslik": "Axess’e özel ninewest.com.tr’de 800 TL İndirim!",
-   "ozet": "Axess’e özel ninewest.com.tr’den yapacağınız 5.000 TL ve üzeri 800...",
-   "kazanc": {
-    "deger": null,
-    "birim": null
-   },
-   "min_harcama_tl": null,
-   "baslangic": "2026-11-01",
-   "bitis": "2026-11-30",
-   "katilim_gerekli": false,
-   "katilim_kanali": "Juzdan / SMS",
-   "dahil_kartlar": [],
-   "haric_kartlar": [],
-   "kaynak_url": "https://www.axess.com.tr/axess/kampanyalar/axesse-ozel-ninewestcomtrde-800-tl-indirim",
-   "durum": "aktif",
-   "detay_okundu": "2026-11-30"
-  },
-  {
-   "id": "axess-axesse-ozel-reebokcomtrde-700-tl-indirim",
-   "program": "axess",
-   "bankalar": [
-    "Akbank"
-   ],
-   "tur": "diger",
-   "kategori": "diger",
-   "marka": null,
-   "magazalar": [],
-   "baslik": "Axess’e özel reebok.com.tr’de 700 TL İndirim!",
-   "ozet": "Axess’e özel reebok.com.tr’den yapacağınız 4.500 TL ve üzeri 700 TL...",
-   "kazanc": {
-    "deger": null,
-    "birim": null
-   },
-   "min_harcama_tl": null,
-   "baslangic": "2026-11-01",
-   "bitis": "2026-11-30",
-   "katilim_gerekli": false,
-   "katilim_kanali": "Juzdan / SMS",
-   "dahil_kartlar": [],
-   "haric_kartlar": [],
-   "kaynak_url": "https://www.axess.com.tr/axess/kampanyalar/axesse-ozel-reebokcomtrde-700-tl-indirim",
-   "durum": "aktif",
-   "detay_okundu": "2026-11-30"
+   "detay_okundu": "2026-12-01"
   },
   {
    "id": "axess-axesse-ozel-ozdilekte-pesin-fiyatina-9-taksit",
@@ -2960,7 +2283,7 @@
    "haric_kartlar": [],
    "kaynak_url": "https://www.axess.com.tr/axess/kampanyalar/axesse-ozel-ozdilekte-pesin-fiyatina-9-taksit",
    "durum": "aktif",
-   "detay_okundu": "2026-11-30"
+   "detay_okundu": "2026-12-01"
   },
   {
    "id": "axess-a101de-pesin-fiyatina-6-aya-varan-taksit",
@@ -2981,15 +2304,15 @@
     "birim": "taksit"
    },
    "min_harcama_tl": null,
-   "baslangic": "2026-11-01",
-   "bitis": "2026-11-30",
+   "baslangic": "2026-12-01",
+   "bitis": "2026-12-31",
    "katilim_gerekli": false,
    "katilim_kanali": "Juzdan / SMS",
    "dahil_kartlar": [],
    "haric_kartlar": [],
    "kaynak_url": "https://www.axess.com.tr/axess/kampanyalar/a101de-pesin-fiyatina-6-aya-varan-taksit",
    "durum": "aktif",
-   "detay_okundu": "2026-11-30"
+   "detay_okundu": "2026-12-01"
   },
   {
    "id": "axess-mielede-pesin-fiyatina-8-aya-varan-taksit",
@@ -3016,7 +2339,7 @@
    "haric_kartlar": [],
    "kaynak_url": "https://www.axess.com.tr/axess/kampanyalar/mielede-pesin-fiyatina-8-aya-varan-taksit",
    "durum": "aktif",
-   "detay_okundu": "2026-11-30"
+   "detay_okundu": "2026-12-01"
   },
   {
    "id": "axess-ilk-kez-akbank-kredi-kartina-basvuracaklara-egitim-kurumlarina-ozel-pesin-harcamalariniza-7-taksit-firsati",
@@ -3029,48 +2352,21 @@
    "marka": null,
    "magazalar": [],
    "baslik": "İlk Kez Akbank Kredi Kartına Başvuracaklara Eğitim Kurumlarına Özel Peşin Harcamalarınıza 7 Taksit Fırsatı!",
-   "ozet": "İlk kez Akbank kredi kartı sahibi olarak 30 Kasım tarihine kadar eğitim kurumlarında TL 7...",
+   "ozet": "İlk kez Akbank kredi kartı sahibi olarak 31 Aralık tarihine kadar eğitim kurumlarında TL...",
    "kazanc": {
     "deger": 7,
     "birim": "taksit"
    },
    "min_harcama_tl": null,
-   "baslangic": "2026-11-01",
-   "bitis": "2026-11-30",
+   "baslangic": "2026-12-01",
+   "bitis": "2026-12-31",
    "katilim_gerekli": false,
    "katilim_kanali": "Juzdan / SMS",
    "dahil_kartlar": [],
    "haric_kartlar": [],
    "kaynak_url": "https://www.axess.com.tr/axess/kampanyalar/ilk-kez-akbank-kredi-kartina-basvuracaklara-egitim-kurumlarina-ozel-pesin-harcamalariniza-7-taksit-firsati",
    "durum": "aktif",
-   "detay_okundu": "2026-11-30"
-  },
-  {
-   "id": "axess-axesse-ozel-nespresso-turkiye-magazalarinda-pesin-fiyatina-6-taksit",
-   "program": "axess",
-   "bankalar": [
-    "Akbank"
-   ],
-   "tur": "taksit",
-   "kategori": "restoran",
-   "marka": null,
-   "magazalar": [],
-   "baslik": "Axess’e özel Nespresso Türkiye mağazalarında peşin fiyatına 6 Taksit!",
-   "ozet": "30 Kasım 2026 tarihine kadar Nespresso Türkiye mağazalarından yapacağınız kahve 6...",
-   "kazanc": {
-    "deger": 6,
-    "birim": "taksit"
-   },
-   "min_harcama_tl": null,
-   "baslangic": null,
-   "bitis": "2026-11-30",
-   "katilim_gerekli": false,
-   "katilim_kanali": "Juzdan / SMS",
-   "dahil_kartlar": [],
-   "haric_kartlar": [],
-   "kaynak_url": "https://www.axess.com.tr/axess/kampanyalar/axesse-ozel-nespresso-turkiye-magazalarinda-pesin-fiyatina-6-taksit",
-   "durum": "aktif",
-   "detay_okundu": "2026-11-30"
+   "detay_okundu": "2026-12-01"
   },
   {
    "id": "axess-axesse-ozel-idas-mobilyada-pesin-fiyatina-9-taksit-firsati-",
@@ -3083,21 +2379,21 @@
    "marka": null,
    "magazalar": [],
    "baslik": "Axess'e özel İdaş Mobilya’da peşin fiyatına 9 Taksit Fırsatı!",
-   "ozet": "1– 30 Kasım 2026 tarihleri arasında, www.idas.com.tr’de ve kampanyaya dahil 9...",
+   "ozet": "1– 31 Aralık 2026 tarihleri arasında, www.idas.com.tr’de ve kampanyaya dahil...",
    "kazanc": {
     "deger": 9,
     "birim": "taksit"
    },
    "min_harcama_tl": null,
-   "baslangic": "2026-11-01",
-   "bitis": "2026-11-30",
+   "baslangic": "2026-12-01",
+   "bitis": "2026-12-31",
    "katilim_gerekli": false,
    "katilim_kanali": "Juzdan / SMS",
    "dahil_kartlar": [],
    "haric_kartlar": [],
    "kaynak_url": "https://www.axess.com.tr/axess/kampanyalar/axesse-ozel-idas-mobilyada-pesin-fiyatina-9-taksit-firsati-",
    "durum": "aktif",
-   "detay_okundu": "2026-11-30"
+   "detay_okundu": "2026-12-01"
   },
   {
    "id": "axess-koctasta-5-taksit",
@@ -3110,21 +2406,21 @@
    "marka": "Koçtaş",
    "magazalar": [],
    "baslik": "Koçtaş'ta 5 taksit!",
-   "ozet": "1 - 30 Kasım 2026 tarihleri arasında Koçtaş'tan yapacağınız alışverişlerde 5...",
+   "ozet": "1 – 31 Aralık 2026 tarihleri arasında Koçtaş'tan yapacağınız alışverişlerde...",
    "kazanc": {
     "deger": 5,
     "birim": "taksit"
    },
    "min_harcama_tl": null,
-   "baslangic": "2026-11-01",
-   "bitis": "2026-11-30",
+   "baslangic": "2026-12-01",
+   "bitis": "2026-12-31",
    "katilim_gerekli": false,
    "katilim_kanali": "Juzdan / SMS",
    "dahil_kartlar": [],
    "haric_kartlar": [],
    "kaynak_url": "https://www.axess.com.tr/axess/kampanyalar/koctasta-5-taksit",
    "durum": "aktif",
-   "detay_okundu": "2026-11-30"
+   "detay_okundu": "2026-12-01"
   },
   {
    "id": "axess-axesse-ozel-hmde-6-taksit",
@@ -3151,34 +2447,7 @@
    "haric_kartlar": [],
    "kaynak_url": "https://www.axess.com.tr/axess/kampanyalar/axesse-ozel-hmde-6-taksit",
    "durum": "aktif",
-   "detay_okundu": "2026-11-30"
-  },
-  {
-   "id": "axess-axesse-ozel-alfemoda-pesin-fiyatina-9-taksit",
-   "program": "axess",
-   "bankalar": [
-    "Akbank"
-   ],
-   "tur": "taksit",
-   "kategori": "diger",
-   "marka": null,
-   "magazalar": [],
-   "baslik": "Axess'e özel Alfemo'da peşin fiyatına 9 Taksit!",
-   "ozet": "Axess ile kampanyaya dahil Alfemo mağazalarında peşin fiyatına 9 Taksit!",
-   "kazanc": {
-    "deger": 9,
-    "birim": "taksit"
-   },
-   "min_harcama_tl": null,
-   "baslangic": "2026-11-01",
-   "bitis": "2026-11-30",
-   "katilim_gerekli": false,
-   "katilim_kanali": "Juzdan / SMS",
-   "dahil_kartlar": [],
-   "haric_kartlar": [],
-   "kaynak_url": "https://www.axess.com.tr/axess/kampanyalar/axesse-ozel-alfemoda-pesin-fiyatina-9-taksit",
-   "durum": "aktif",
-   "detay_okundu": "2026-11-30"
+   "detay_okundu": "2026-12-01"
   },
   {
    "id": "axess-axesse-ozel-sahibindencom-yepyde-pesin-fiyatina-9-aya-varan-taksit",
@@ -3197,15 +2466,15 @@
     "birim": "taksit"
    },
    "min_harcama_tl": null,
-   "baslangic": "2026-11-01",
-   "bitis": "2026-11-30",
+   "baslangic": "2026-12-01",
+   "bitis": "2026-12-31",
    "katilim_gerekli": false,
    "katilim_kanali": "Juzdan / SMS",
    "dahil_kartlar": [],
    "haric_kartlar": [],
    "kaynak_url": "https://www.axess.com.tr/axess/kampanyalar/axesse-ozel-sahibindencom-yepyde-pesin-fiyatina-9-aya-varan-taksit",
    "durum": "aktif",
-   "detay_okundu": "2026-11-30"
+   "detay_okundu": "2026-12-01"
   },
   {
    "id": "axess-axessle-wwwmonsternotebookcomtr-ve-monster-notebook-magazalarinda-pesin-fiyatina-12-taksit-firsati",
@@ -3218,21 +2487,21 @@
    "marka": null,
    "magazalar": [],
    "baslik": "Axess’le www.monsternotebook.com.tr ve Monster Notebook mağazalarında peşin fiyatına 12 taksit fırsatı!",
-   "ozet": "Axess’le 1 – 30 Kasım 2026 tarihleri arasında www.monsternotebook.com.tr ve...",
+   "ozet": "Axess’le 1 – 31 Aralık 2026 tarihleri arasında www.monsternotebook.com.tr ve...",
    "kazanc": {
     "deger": 12,
     "birim": "taksit"
    },
    "min_harcama_tl": null,
-   "baslangic": "2026-11-01",
-   "bitis": "2026-11-30",
+   "baslangic": "2026-12-01",
+   "bitis": "2026-12-31",
    "katilim_gerekli": false,
    "katilim_kanali": "Juzdan / SMS",
    "dahil_kartlar": [],
    "haric_kartlar": [],
    "kaynak_url": "https://www.axess.com.tr/axess/kampanyalar/axessle-wwwmonsternotebookcomtr-ve-monster-notebook-magazalarinda-pesin-fiyatina-12-taksit-firsati",
    "durum": "aktif",
-   "detay_okundu": "2026-11-30"
+   "detay_okundu": "2026-12-01"
   },
   {
    "id": "axess-axesse-ozel-isbir-yatakta-pesin-fiyatina-9-taksit-",
@@ -3245,21 +2514,21 @@
    "marka": null,
    "magazalar": [],
    "baslik": "Axess'e özel İşbir Yatak'ta Peşin Fiyatına 9 Taksit!",
-   "ozet": "30 Kasım 2026’a kadar, kampanyaya dahil İşbir Yatak mağazalarından yapacağınız vade...",
+   "ozet": "31 Aralık 2026’a kadar, kampanyaya dahil İşbir Yatak mağazalarından yapacağınız 9...",
    "kazanc": {
     "deger": 9,
     "birim": "taksit"
    },
    "min_harcama_tl": null,
-   "baslangic": "2026-11-01",
-   "bitis": "2026-11-30",
+   "baslangic": "2026-12-01",
+   "bitis": "2026-12-31",
    "katilim_gerekli": false,
    "katilim_kanali": "Juzdan / SMS",
    "dahil_kartlar": [],
    "haric_kartlar": [],
    "kaynak_url": "https://www.axess.com.tr/axess/kampanyalar/axesse-ozel-isbir-yatakta-pesin-fiyatina-9-taksit-",
    "durum": "aktif",
-   "detay_okundu": "2026-11-30"
+   "detay_okundu": "2026-12-01"
   },
   {
    "id": "axess-axess-ogrenci-kartina-simdi-basvuran-akbanklilar-1200-tlye-varan-chip-para-kazaniyor",
@@ -3272,21 +2541,21 @@
    "marka": null,
    "magazalar": [],
    "baslik": "Axess Öğrenci kartına şimdi başvuran Akbanklılar, 1.200 TL’ye varan chip-para kazanıyor!",
-   "ozet": "Sen de 30 Kasım’a kadar Axess Öğrenci kartına başvurabilir ve Juzdan’dan...",
+   "ozet": "Sen de 31 Aralık’a kadar Axess Öğrenci kartına başvurabilir ve kampanyaya 15...",
    "kazanc": {
     "deger": 1200.0,
     "birim": "TL_puan"
    },
    "min_harcama_tl": null,
-   "baslangic": "2026-11-01",
-   "bitis": "2026-11-30",
+   "baslangic": "2026-12-01",
+   "bitis": "2026-12-31",
    "katilim_gerekli": true,
    "katilim_kanali": "Juzdan / SMS",
    "dahil_kartlar": [],
    "haric_kartlar": [],
    "kaynak_url": "https://www.axess.com.tr/axess/kampanyalar/axess-ogrenci-kartina-simdi-basvuran-akbanklilar-1200-tlye-varan-chip-para-kazaniyor",
    "durum": "aktif",
-   "detay_okundu": "2026-11-30"
+   "detay_okundu": "2026-12-01"
   },
   {
    "id": "axess-axesse-ozel-ider-mobilyada-9-taksit-firsati-",
@@ -3299,21 +2568,21 @@
    "marka": null,
    "magazalar": [],
    "baslik": "Axess'e özel İder Mobilya’da 9 Taksit Fırsatı!",
-   "ozet": "1 – 30 Kasım 2026 tarihleri arasında İder Mobilya mağazalarında yapacağınız varan...",
+   "ozet": "1 – 31 Aralık 2026 tarihleri arasında İder Mobilya mağazalarında yapacağınız varan...",
    "kazanc": {
     "deger": 9,
     "birim": "taksit"
    },
    "min_harcama_tl": null,
-   "baslangic": "2026-11-01",
-   "bitis": "2026-11-30",
+   "baslangic": "2026-12-01",
+   "bitis": "2026-12-31",
    "katilim_gerekli": false,
    "katilim_kanali": "Juzdan / SMS",
    "dahil_kartlar": [],
    "haric_kartlar": [],
    "kaynak_url": "https://www.axess.com.tr/axess/kampanyalar/axesse-ozel-ider-mobilyada-9-taksit-firsati-",
    "durum": "aktif",
-   "detay_okundu": "2026-11-30"
+   "detay_okundu": "2026-12-01"
   },
   {
    "id": "axess-pazarama-tatilde-7500-tlye-varan-indirim",
@@ -3328,21 +2597,21 @@
     "Pazarama"
    ],
    "baslik": "Pazarama Tatil'de 7.500 TL'ye Varan İndirim!",
-   "ozet": "Axess’e Özel, 1 – 30 Kasım 2026 tarihlerinde Pazarama Tatil yurtdışı ve...",
+   "ozet": "Axess’e özel, 1 – 31 Aralık 2026 tarihleri arasında Pazarama Tatil ve -...",
    "kazanc": {
     "deger": null,
     "birim": null
    },
    "min_harcama_tl": null,
-   "baslangic": "2026-11-01",
-   "bitis": "2026-11-30",
+   "baslangic": "2026-12-01",
+   "bitis": "2026-12-31",
    "katilim_gerekli": false,
    "katilim_kanali": "Juzdan / SMS",
    "dahil_kartlar": [],
    "haric_kartlar": [],
    "kaynak_url": "https://www.axess.com.tr/axess/kampanyalar/pazarama-tatilde-7500-tlye-varan-indirim",
    "durum": "aktif",
-   "detay_okundu": "2026-11-30"
+   "detay_okundu": "2026-12-01"
   },
   {
    "id": "axess-axesse-ozel-ecrouda-pesin-fiyatina-6-aya-varan-taksit",
@@ -3369,34 +2638,7 @@
    "haric_kartlar": [],
    "kaynak_url": "https://www.axess.com.tr/axess/kampanyalar/axesse-ozel-ecrouda-pesin-fiyatina-6-aya-varan-taksit",
    "durum": "aktif",
-   "detay_okundu": "2026-11-30"
-  },
-  {
-   "id": "axess-axesse-ozel-korkmazda-pesin-fiyatina-8-taksit-",
-   "program": "axess",
-   "bankalar": [
-    "Akbank"
-   ],
-   "tur": "taksit",
-   "kategori": "mobilya",
-   "marka": "Korkmaz",
-   "magazalar": [],
-   "baslik": "Axess’e özel Korkmaz’da Peşin Fiyatına 8 Taksit!",
-   "ozet": "Axess’e özel 1-30 Kasım tarihleri arasında, kampanyaya dahil Korkmaz ve 8 aya...",
-   "kazanc": {
-    "deger": 8,
-    "birim": "taksit"
-   },
-   "min_harcama_tl": null,
-   "baslangic": null,
-   "bitis": null,
-   "katilim_gerekli": false,
-   "katilim_kanali": "Juzdan / SMS",
-   "dahil_kartlar": [],
-   "haric_kartlar": [],
-   "kaynak_url": "https://www.axess.com.tr/axess/kampanyalar/axesse-ozel-korkmazda-pesin-fiyatina-8-taksit-",
-   "durum": "aktif",
-   "detay_okundu": "2026-11-30"
+   "detay_okundu": "2026-12-01"
   },
   {
    "id": "axess-axesse-ozel-evideada-6ya-varan-taksit-",
@@ -3409,21 +2651,21 @@
    "marka": null,
    "magazalar": [],
    "baslik": "Axess'e Özel Evidea'da 6’ya varan Taksit!",
-   "ozet": "Axess'e özel 1 – 30 Kasım 2026 tarihleri arasında, Evidea mağazalarında ve...",
+   "ozet": "Axess'e özel 1 – 31 Aralık 2026 tarihleri arasında, Evidea mağazalarında ve...",
    "kazanc": {
     "deger": null,
     "birim": null
    },
    "min_harcama_tl": null,
-   "baslangic": "2026-11-01",
-   "bitis": "2026-11-30",
+   "baslangic": "2026-12-01",
+   "bitis": "2026-12-31",
    "katilim_gerekli": false,
    "katilim_kanali": "Juzdan / SMS",
    "dahil_kartlar": [],
    "haric_kartlar": [],
    "kaynak_url": "https://www.axess.com.tr/axess/kampanyalar/axesse-ozel-evideada-6ya-varan-taksit-",
    "durum": "aktif",
-   "detay_okundu": "2026-11-30"
+   "detay_okundu": "2026-12-01"
   },
   {
    "id": "axess-axesse-ozel-vivensede-pesin-fiyatina-9-taksit-firsati",
@@ -3443,14 +2685,14 @@
    },
    "min_harcama_tl": null,
    "baslangic": null,
-   "bitis": "2026-11-30",
+   "bitis": "2026-12-31",
    "katilim_gerekli": false,
    "katilim_kanali": "Juzdan / SMS",
    "dahil_kartlar": [],
    "haric_kartlar": [],
    "kaynak_url": "https://www.axess.com.tr/axess/kampanyalar/axesse-ozel-vivensede-pesin-fiyatina-9-taksit-firsati",
    "durum": "aktif",
-   "detay_okundu": "2026-11-30"
+   "detay_okundu": "2026-12-01"
   },
   {
    "id": "axess-axesse-ozel-schafer-magazalarinda-pesin-fiyatina-9-taksit-firsati",
@@ -3469,69 +2711,15 @@
     "birim": "taksit"
    },
    "min_harcama_tl": null,
-   "baslangic": "2026-11-01",
-   "bitis": "2026-11-30",
+   "baslangic": "2026-12-01",
+   "bitis": "2026-12-31",
    "katilim_gerekli": false,
    "katilim_kanali": "Juzdan / SMS",
    "dahil_kartlar": [],
    "haric_kartlar": [],
    "kaynak_url": "https://www.axess.com.tr/axess/kampanyalar/axesse-ozel-schafer-magazalarinda-pesin-fiyatina-9-taksit-firsati",
    "durum": "aktif",
-   "detay_okundu": "2026-11-30"
-  },
-  {
-   "id": "axess-theatreclixcomda-yillik-sinirsiz-tiyatro-izleme-paketi-1499-tl",
-   "program": "axess",
-   "bankalar": [
-    "Akbank"
-   ],
-   "tur": "diger",
-   "kategori": "eglence",
-   "marka": "TheatreClix.com",
-   "magazalar": [],
-   "baslik": "TheatreClix.com'da yıllık sınırsız tiyatro izleme paketi 1.499 TL!",
-   "ozet": "30 Kasım 2026'a kadar www.TheatreClix.com'da yıllık sınırsız tiyatro izleme paketi 1.499...",
-   "kazanc": {
-    "deger": null,
-    "birim": null
-   },
-   "min_harcama_tl": null,
-   "baslangic": "2026-11-01",
-   "bitis": "2026-11-30",
-   "katilim_gerekli": false,
-   "katilim_kanali": "Juzdan / SMS",
-   "dahil_kartlar": [],
-   "haric_kartlar": [],
-   "kaynak_url": "https://www.axess.com.tr/axess/kampanyalar/theatreclixcomda-yillik-sinirsiz-tiyatro-izleme-paketi-1499-tl",
-   "durum": "aktif",
-   "detay_okundu": "2026-11-30"
-  },
-  {
-   "id": "axess-theatreclixcomda-yerli-ve-yabanci-tiyatrolari-aylik-sinirsiz-izleme-paketi-ilk-ay-139-tl",
-   "program": "axess",
-   "bankalar": [
-    "Akbank"
-   ],
-   "tur": "diger",
-   "kategori": "eglence",
-   "marka": "TheatreClix.com",
-   "magazalar": [],
-   "baslik": "TheatreClix.com'da yerli ve yabancı tiyatroları aylık sınırsız izleme paketi ilk ay 139 TL!",
-   "ozet": "30 Kasım 2026'a kadar www.TheatreClix.com'da yerli ve yabancı tiyatroları aylık sınırsız...",
-   "kazanc": {
-    "deger": null,
-    "birim": null
-   },
-   "min_harcama_tl": null,
-   "baslangic": "2026-11-01",
-   "bitis": "2026-11-30",
-   "katilim_gerekli": false,
-   "katilim_kanali": "Juzdan / SMS",
-   "dahil_kartlar": [],
-   "haric_kartlar": [],
-   "kaynak_url": "https://www.axess.com.tr/axess/kampanyalar/theatreclixcomda-yerli-ve-yabanci-tiyatrolari-aylik-sinirsiz-izleme-paketi-ilk-ay-139-tl",
-   "durum": "aktif",
-   "detay_okundu": "2026-11-30"
+   "detay_okundu": "2026-12-01"
   },
   {
    "id": "axess-axesse-ozel-floda-pesin-fiyatina-6-aya-varan-taksit",
@@ -3558,7 +2746,7 @@
    "haric_kartlar": [],
    "kaynak_url": "https://www.axess.com.tr/axess/kampanyalar/axesse-ozel-floda-pesin-fiyatina-6-aya-varan-taksit",
    "durum": "aktif",
-   "detay_okundu": "2026-11-30"
+   "detay_okundu": "2026-12-01"
   },
   {
    "id": "axess-axesse-ozel-desada-6-aya-varan-taksit-firsati",
@@ -3585,7 +2773,7 @@
    "haric_kartlar": [],
    "kaynak_url": "https://www.axess.com.tr/axess/kampanyalar/axesse-ozel-desada-6-aya-varan-taksit-firsati",
    "durum": "aktif",
-   "detay_okundu": "2026-11-30"
+   "detay_okundu": "2026-12-01"
   },
   {
    "id": "axess-axesse-ozel-tumide-6-aya-varan-taksit-firsati",
@@ -3612,7 +2800,7 @@
    "haric_kartlar": [],
    "kaynak_url": "https://www.axess.com.tr/axess/kampanyalar/axesse-ozel-tumide-6-aya-varan-taksit-firsati",
    "durum": "aktif",
-   "detay_okundu": "2026-11-30"
+   "detay_okundu": "2026-12-01"
   },
   {
    "id": "axess-axesse-ozel-in-street-te-pesin-fiyatina-6-aya-varan-taksit",
@@ -3639,34 +2827,7 @@
    "haric_kartlar": [],
    "kaynak_url": "https://www.axess.com.tr/axess/kampanyalar/axesse-ozel-in-street-te-pesin-fiyatina-6-aya-varan-taksit",
    "durum": "aktif",
-   "detay_okundu": "2026-11-30"
-  },
-  {
-   "id": "axess-axesse-ozel-lumberjackte-pesin-fiyatina-6-aya-varan-taksit",
-   "program": "axess",
-   "bankalar": [
-    "Akbank"
-   ],
-   "tur": "taksit",
-   "kategori": "diger",
-   "marka": null,
-   "magazalar": [],
-   "baslik": "Axess’e özel Lumberjack'te peşin fiyatına 6 aya varan taksit!",
-   "ozet": "Axess’e özel Lumberjack’de 1 Temmuz-31 Aralık 2026 tarihleri arasında 6...",
-   "kazanc": {
-    "deger": 6,
-    "birim": "taksit"
-   },
-   "min_harcama_tl": null,
-   "baslangic": "2026-07-01",
-   "bitis": "2026-12-31",
-   "katilim_gerekli": false,
-   "katilim_kanali": "Juzdan / SMS",
-   "dahil_kartlar": [],
-   "haric_kartlar": [],
-   "kaynak_url": "https://www.axess.com.tr/axess/kampanyalar/axesse-ozel-lumberjackte-pesin-fiyatina-6-aya-varan-taksit",
-   "durum": "aktif",
-   "detay_okundu": "2026-11-30"
+   "detay_okundu": "2026-12-01"
   },
   {
    "id": "axess-axesse-ozel-reebokta-pesin-fiyatina-6-aya-varan-taksit",
@@ -3693,7 +2854,34 @@
    "haric_kartlar": [],
    "kaynak_url": "https://www.axess.com.tr/axess/kampanyalar/axesse-ozel-reebokta-pesin-fiyatina-6-aya-varan-taksit",
    "durum": "aktif",
-   "detay_okundu": "2026-11-30"
+   "detay_okundu": "2026-12-01"
+  },
+  {
+   "id": "axess-axesse-ozel-lumberjackte-pesin-fiyatina-6-aya-varan-taksit",
+   "program": "axess",
+   "bankalar": [
+    "Akbank"
+   ],
+   "tur": "taksit",
+   "kategori": "diger",
+   "marka": null,
+   "magazalar": [],
+   "baslik": "Axess’e özel Lumberjack'te peşin fiyatına 6 aya varan taksit!",
+   "ozet": "Axess’e özel Lumberjack’de 1 Temmuz-31 Aralık 2026 tarihleri arasında 6...",
+   "kazanc": {
+    "deger": 6,
+    "birim": "taksit"
+   },
+   "min_harcama_tl": null,
+   "baslangic": "2026-07-01",
+   "bitis": "2026-12-31",
+   "katilim_gerekli": false,
+   "katilim_kanali": "Juzdan / SMS",
+   "dahil_kartlar": [],
+   "haric_kartlar": [],
+   "kaynak_url": "https://www.axess.com.tr/axess/kampanyalar/axesse-ozel-lumberjackte-pesin-fiyatina-6-aya-varan-taksit",
+   "durum": "aktif",
+   "detay_okundu": "2026-12-01"
   },
   {
    "id": "axess-axesse-ozel-nine-westte-pesin-fiyatina-6-aya-varan-taksit",
@@ -3720,7 +2908,7 @@
    "haric_kartlar": [],
    "kaynak_url": "https://www.axess.com.tr/axess/kampanyalar/axesse-ozel-nine-westte-pesin-fiyatina-6-aya-varan-taksit",
    "durum": "aktif",
-   "detay_okundu": "2026-11-30"
+   "detay_okundu": "2026-12-01"
   },
   {
    "id": "axess-axesse-ozel-polariste-pesin-fiyatina-6-aya-varan-taksit",
@@ -3747,7 +2935,7 @@
    "haric_kartlar": [],
    "kaynak_url": "https://www.axess.com.tr/axess/kampanyalar/axesse-ozel-polariste-pesin-fiyatina-6-aya-varan-taksit",
    "durum": "aktif",
-   "detay_okundu": "2026-11-30"
+   "detay_okundu": "2026-12-01"
   },
   {
    "id": "axess-axesse-ozel-amazoncomtrde-pesin-fiyatina-9-taksit-firsati",
@@ -3776,7 +2964,7 @@
    "haric_kartlar": [],
    "kaynak_url": "https://www.axess.com.tr/axess/kampanyalar/axesse-ozel-amazoncomtrde-pesin-fiyatina-9-taksit-firsati",
    "durum": "aktif",
-   "detay_okundu": "2026-11-30"
+   "detay_okundu": "2026-12-01"
   },
   {
    "id": "axess-egitim-sektoru-kapsaminda-okul-odemelerinde-2-8-taksitli-islemlerde-4-taksit",
@@ -3789,7 +2977,7 @@
    "marka": null,
    "magazalar": [],
    "baslik": "Eğitim Sektörü kapsamında okul ödemelerinde 2 - 8 taksitli işlemlerde + 4 taksit!",
-   "ozet": "Axess‘le 30 Kasım 2026'a kadar, eğitim sektöründe kampanyaya dahil Axess...",
+   "ozet": "Axess‘le 31 Aralık 2026'a kadar, eğitim sektöründe kampanyaya dahil Axess...",
    "kazanc": {
     "deger": 8,
     "birim": "taksit"
@@ -3803,61 +2991,7 @@
    "haric_kartlar": [],
    "kaynak_url": "https://www.axess.com.tr/axess/kampanyalar/egitim-sektoru-kapsaminda-okul-odemelerinde-2-8-taksitli-islemlerde-4-taksit",
    "durum": "aktif",
-   "detay_okundu": "2026-11-30"
-  },
-  {
-   "id": "axess-enuygunda-tum-yurt-ici-seyahatlerinizde-3-aya-varan-taksit-firsati",
-   "program": "axess",
-   "bankalar": [
-    "Akbank"
-   ],
-   "tur": "taksit",
-   "kategori": "seyahat",
-   "marka": "Enuygun",
-   "magazalar": [],
-   "baslik": "ENUYGUN’da tüm yurt içi seyahatlerinizde 3 aya varan taksit fırsatı!",
-   "ozet": "Axess’e özel Enuygun.com ve ENUYGUN mobil uygulaması üzerinden yapılan ve...",
-   "kazanc": {
-    "deger": 3,
-    "birim": "taksit"
-   },
-   "min_harcama_tl": null,
-   "baslangic": null,
-   "bitis": "2026-11-30",
-   "katilim_gerekli": false,
-   "katilim_kanali": "Juzdan / SMS",
-   "dahil_kartlar": [],
-   "haric_kartlar": [],
-   "kaynak_url": "https://www.axess.com.tr/axess/kampanyalar/enuygunda-tum-yurt-ici-seyahatlerinizde-3-aya-varan-taksit-firsati",
-   "durum": "aktif",
-   "detay_okundu": "2026-11-30"
-  },
-  {
-   "id": "axess-igdas-dogalgaz-faturalariniza-3-taksit-firsati",
-   "program": "axess",
-   "bankalar": [
-    "Akbank"
-   ],
-   "tur": "taksit",
-   "kategori": "fatura",
-   "marka": null,
-   "magazalar": [],
-   "baslik": "İGDAŞ Doğalgaz Faturalarınıza 3 Taksit Fırsatı!",
-   "ozet": "İGDAŞ veznelerinden ve igdas.com.tr adresinden yapılan peşin doğalgaz ödemelerinizi...",
-   "kazanc": {
-    "deger": 3,
-    "birim": "taksit"
-   },
-   "min_harcama_tl": null,
-   "baslangic": null,
-   "bitis": null,
-   "katilim_gerekli": true,
-   "katilim_kanali": "Juzdan / SMS",
-   "dahil_kartlar": [],
-   "haric_kartlar": [],
-   "kaynak_url": "https://www.axess.com.tr/axess/kampanyalar/igdas-dogalgaz-faturalariniza-3-taksit-firsati",
-   "durum": "aktif",
-   "detay_okundu": "2026-11-30"
+   "detay_okundu": "2026-12-01"
   },
   {
    "id": "axess-axesse-ozel-trendyolda-pesin-fiyatina-9-aya-varan-taksit",
@@ -3886,7 +3020,7 @@
    "haric_kartlar": [],
    "kaynak_url": "https://www.axess.com.tr/axess/kampanyalar/axesse-ozel-trendyolda-pesin-fiyatina-9-aya-varan-taksit",
    "durum": "aktif",
-   "detay_okundu": "2026-11-30"
+   "detay_okundu": "2026-12-01"
   },
   {
    "id": "axess-axesse-ozel-kotonda-pesin-fiyatina-6-aya-varan-taksit",
@@ -3913,36 +3047,7 @@
    "haric_kartlar": [],
    "kaynak_url": "https://www.axess.com.tr/axess/kampanyalar/axesse-ozel-kotonda-pesin-fiyatina-6-aya-varan-taksit",
    "durum": "aktif",
-   "detay_okundu": "2026-11-30"
-  },
-  {
-   "id": "axess-axesse-ozel-hepsiburadacomda-pesin-fiyatina-12-aya-varan-taksit-firsati",
-   "program": "axess",
-   "bankalar": [
-    "Akbank"
-   ],
-   "tur": "taksit",
-   "kategori": "e-ticaret",
-   "marka": "Hepsiburada",
-   "magazalar": [
-    "Hepsiburada"
-   ],
-   "baslik": "Axess’e Özel Hepsiburada.com’da Peşin Fiyatına 12 Aya Varan Taksit Fırsatı!",
-   "ozet": "Axess’e özel, www.hepsiburada.com'da peşin fiyatına 12 aya varan taksit...",
-   "kazanc": {
-    "deger": 12,
-    "birim": "taksit"
-   },
-   "min_harcama_tl": null,
-   "baslangic": "2026-10-26",
-   "bitis": "2026-11-30",
-   "katilim_gerekli": false,
-   "katilim_kanali": "Juzdan / SMS",
-   "dahil_kartlar": [],
-   "haric_kartlar": [],
-   "kaynak_url": "https://www.axess.com.tr/axess/kampanyalar/axesse-ozel-hepsiburadacomda-pesin-fiyatina-12-aya-varan-taksit-firsati",
-   "durum": "aktif",
-   "detay_okundu": "2026-11-30"
+   "detay_okundu": "2026-12-01"
   },
   {
    "id": "axess-axesse-ozel-iklimsada-1500-tl-chip-para",
@@ -3955,21 +3060,21 @@
    "marka": null,
    "magazalar": [],
    "baslik": "Axess’e özel İklimsa’da 1.500 TL chip-para!",
-   "ozet": "Axess’e özel 1-30 Kasım 2026 tarihlerinde kampanya katılan Axess üye tek...",
+   "ozet": "Axess’e özel 1-31 Aralık 2026 tarihlerinde kampanya katılan Axess üye tek...",
    "kazanc": {
     "deger": 1500.0,
     "birim": "TL_puan"
    },
    "min_harcama_tl": null,
-   "baslangic": "2026-11-01",
-   "bitis": "2026-11-30",
+   "baslangic": "2026-12-01",
+   "bitis": "2026-12-31",
    "katilim_gerekli": true,
    "katilim_kanali": "Juzdan / SMS",
    "dahil_kartlar": [],
    "haric_kartlar": [],
    "kaynak_url": "https://www.axess.com.tr/axess/kampanyalar/axesse-ozel-iklimsada-1500-tl-chip-para",
    "durum": "aktif",
-   "detay_okundu": "2026-11-30"
+   "detay_okundu": "2026-12-01"
   },
   {
    "id": "axess-teknosada-6-aya-varan-taksit-firsati",
@@ -3998,7 +3103,7 @@
    "haric_kartlar": [],
    "kaynak_url": "https://www.axess.com.tr/axess/kampanyalar/teknosada-6-aya-varan-taksit-firsati",
    "durum": "aktif",
-   "detay_okundu": "2026-11-30"
+   "detay_okundu": "2026-12-01"
   },
   {
    "id": "axess-axesse-ozel-n11de-vade-farksiz-6-taksit",
@@ -4010,7 +3115,6 @@
    "kategori": "e-ticaret",
    "marka": "n11",
    "magazalar": [
-    "Pazarama",
     "n11"
    ],
    "baslik": "Axess'e Özel n11’de Vade Farksız 6 Taksit",
@@ -4020,15 +3124,15 @@
     "birim": "taksit"
    },
    "min_harcama_tl": null,
-   "baslangic": "2026-11-01",
-   "bitis": "2026-11-30",
+   "baslangic": "2026-12-01",
+   "bitis": "2026-12-31",
    "katilim_gerekli": false,
    "katilim_kanali": "Juzdan / SMS",
    "dahil_kartlar": [],
    "haric_kartlar": [],
    "kaynak_url": "https://www.axess.com.tr/axess/kampanyalar/axesse-ozel-n11de-vade-farksiz-6-taksit",
    "durum": "aktif",
-   "detay_okundu": "2026-11-30"
+   "detay_okundu": "2026-12-01"
   }
  ]
 }
