@@ -1,5 +1,5 @@
 {
- "guncellenme": "2026-12-01",
+ "guncellenme": "2026-12-02",
  "kampanyalar": [
   {
    "id": "wings-mavide-chip-para-firsati",
@@ -323,6 +323,36 @@
    "banka_kategori": "Turizm/Seyahat"
   },
   {
+   "id": "wings-sigorta-harcamalariniza-2-taksit-",
+   "program": "wings",
+   "bankalar": [
+    "Akbank"
+   ],
+   "tur": "taksit",
+   "kategori": "sigorta",
+   "marka": null,
+   "magazalar": [],
+   "baslik": "Sigorta Harcamalarınıza Özel Peşin 2 Taksit!",
+   "ozet": "Sigorta Harcamalarınıza Özel Peşin 2 Taksit!",
+   "kazanc": {
+    "deger": 2,
+    "birim": "taksit"
+   },
+   "min_harcama_tl": null,
+   "baslangic": "2026-12-01",
+   "bitis": "2026-12-31",
+   "katilim_gerekli": null,
+   "katilim_kanali": "Juzdan / Akbank Mobil",
+   "dahil_kartlar": [
+    "wings",
+    "wings-black"
+   ],
+   "haric_kartlar": [],
+   "kaynak_url": "https://www.wingscard.com.tr/kampanyalar/sigorta-harcamalariniza-2-taksit-",
+   "durum": "aktif",
+   "banka_kategori": "Sigorta/Sağlık"
+  },
+  {
    "id": "wings-koton-chippara24",
    "program": "wings",
    "bankalar": [
@@ -445,6 +475,36 @@
    "kaynak_url": "https://www.wingscard.com.tr/kampanyalar/wings-ile-giyim-alisverislerine-mil-puan-firsati-1",
    "durum": "aktif",
    "banka_kategori": "Giyim/Kozmetik/Aksesuar"
+  },
+  {
+   "id": "wings-wings-e-ticaret-harcamalari",
+   "program": "wings",
+   "bankalar": [
+    "Akbank"
+   ],
+   "tur": "mil",
+   "kategori": "e-ticaret",
+   "marka": null,
+   "magazalar": [],
+   "baslik": "Wings ile E-ticaret Harcamalarında 45.000 Mil Puan",
+   "ozet": "Wings ile E-ticaret Harcamalarında 45.000 Mil Puan",
+   "kazanc": {
+    "deger": 45000.0,
+    "birim": "mil"
+   },
+   "min_harcama_tl": null,
+   "baslangic": "2026-12-01",
+   "bitis": "2026-12-31",
+   "katilim_gerekli": null,
+   "katilim_kanali": "Juzdan / Akbank Mobil",
+   "dahil_kartlar": [
+    "wings",
+    "wings-black"
+   ],
+   "haric_kartlar": [],
+   "kaynak_url": "https://www.wingscard.com.tr/kampanyalar/wings-e-ticaret-harcamalari",
+   "durum": "aktif",
+   "banka_kategori": "Online Alışveriş/Eğlence"
   },
   {
    "id": "wings-carrefoursa-elektroni-kategorisinde-chip-para-firsati",
@@ -1061,12 +1121,12 @@
    "kategori": "diger",
    "marka": "Tefal ve WMF",
    "magazalar": [],
-   "baslik": "Tefal ve WMF'de 1.000 TL Chip-Para, Üstelik 9 Taksit Fırsatı!",
-   "ozet": "Tefal ve WMF'de 1.000 TL Chip-Para, Üstelik 9 Taksit Fırsatı!",
+   "baslik": "Tefal ve WMF'de 1.000 TL Chip-Para, Üstelik 6 Taksit Fırsatı!",
+   "ozet": "Tefal ve WMF'de 1.000 TL Chip-Para, Üstelik 6 Taksit Fırsatı!",
    "kazanc": {
     "deger": 1000.0,
     "birim": "TL_puan",
-    "ek_taksit": 9
+    "ek_taksit": 6
    },
    "min_harcama_tl": null,
    "baslangic": "2026-12-01",
@@ -1579,6 +1639,37 @@
    "banka_kategori": "Akaryakıt/Otomotiv"
   },
   {
+   "id": "wings-lastik-indirim-2026",
+   "program": "wings",
+   "bankalar": [
+    "Akbank"
+   ],
+   "tur": "diger",
+   "kategori": "otomotiv",
+   "marka": null,
+   "magazalar": [],
+   "baslik": "<div>Wings’e Özel lastik.com.tr’de İndirim Fırsatı!</div>",
+   "ozet": "<div>Wings’e Özel lastik.com.tr’de İndirim Fırsatı!</div>",
+   "kazanc": {
+    "deger": null,
+    "birim": null
+   },
+   "min_harcama_tl": null,
+   "baslangic": "2026-12-01",
+   "bitis": "2026-12-31",
+   "katilim_gerekli": null,
+   "katilim_kanali": "Juzdan / Akbank Mobil",
+   "dahil_kartlar": [
+    "wings",
+    "wings-black",
+    "wings-private"
+   ],
+   "haric_kartlar": [],
+   "kaynak_url": "https://www.wingscard.com.tr/kampanyalar/lastik-indirim-2026",
+   "durum": "aktif",
+   "banka_kategori": ""
+  },
+  {
    "id": "wings-damat-tweende-taksit-firsatlari",
    "program": "wings",
    "bankalar": [
@@ -1888,6 +1979,37 @@
    "kaynak_url": "https://www.wingscard.com.tr/kampanyalar/wings-business-sahibi-olanlar-1000000-mil-puan-kazaniyor",
    "durum": "aktif",
    "banka_kategori": "Diğer"
+  },
+  {
+   "id": "wings-egitim-4-taksit",
+   "program": "wings",
+   "bankalar": [
+    "Akbank"
+   ],
+   "tur": "taksit",
+   "kategori": "egitim",
+   "marka": null,
+   "magazalar": [],
+   "baslik": "Eğitim Kurumlarına Özel Peşin Harcamalarınıza 4 Taksit!",
+   "ozet": "Eğitim Kurumlarına Özel Peşin Harcamalarınıza 4 Taksit!",
+   "kazanc": {
+    "deger": 4,
+    "birim": "taksit"
+   },
+   "min_harcama_tl": null,
+   "baslangic": "2026-12-01",
+   "bitis": "2026-12-31",
+   "katilim_gerekli": null,
+   "katilim_kanali": "Juzdan / Akbank Mobil",
+   "dahil_kartlar": [
+    "wings",
+    "wings-black",
+    "wings-private"
+   ],
+   "haric_kartlar": [],
+   "kaynak_url": "https://www.wingscard.com.tr/kampanyalar/egitim-4-taksit",
+   "durum": "aktif",
+   "banka_kategori": "Eğitim"
   },
   {
    "id": "wings-gree-klimada-pesin-fiyatina-taksit-firsati",
@@ -3021,6 +3143,39 @@
    "kaynak_url": "https://www.wingscard.com.tr/kampanyalar/carrefoursada-300-tl-chip-para-06",
    "durum": "aktif",
    "banka_kategori": "Gıda/Market"
+  },
+  {
+   "id": "wings-wings-ile-vergi-odemelerinizde-ayricaliklisiniz-1123",
+   "program": "wings",
+   "bankalar": [
+    "Akbank"
+   ],
+   "tur": "taksit",
+   "kategori": "vergi",
+   "marka": null,
+   "magazalar": [],
+   "baslik": "Vergi Kurumlarına Özel Peşin Harcamalarınıza 3 Taksit!",
+   "ozet": "Vergi Kurumlarına Özel Peşin Harcamalarınıza 3 Taksit!",
+   "kazanc": {
+    "deger": 3,
+    "birim": "taksit"
+   },
+   "min_harcama_tl": null,
+   "baslangic": "2026-12-01",
+   "bitis": "2026-12-31",
+   "katilim_gerekli": null,
+   "katilim_kanali": "Juzdan / Akbank Mobil",
+   "dahil_kartlar": [
+    "wings",
+    "wings-black",
+    "wings-private",
+    "wings-ek-kart",
+    "wings-elite"
+   ],
+   "haric_kartlar": [],
+   "kaynak_url": "https://www.wingscard.com.tr/kampanyalar/wings-ile-vergi-odemelerinizde-ayricaliklisiniz-1123",
+   "durum": "aktif",
+   "banka_kategori": "Diğer"
   },
   {
    "id": "wings-pazaramada-pesin-fiyatina-taksit-firsati",

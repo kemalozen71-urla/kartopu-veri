@@ -1,32 +1,6 @@
 {
- "guncellenme": "2026-12-01",
+ "guncellenme": "2026-12-02",
  "kampanyalar": [
-  {
-   "id": "cardfinans-bershkada-pesin-fiyatina-6-taksit-42609",
-   "program": "cardfinans",
-   "bankalar": [
-    "QNB"
-   ],
-   "tur": "taksit",
-   "kategori": "giyim",
-   "marka": "Bershka",
-   "magazalar": [],
-   "baslik": "Bershka’da Peşin Fiyatına 6 Taksit!",
-   "ozet": "QNB Kredi Kartı’nızla Bershka mağazalarından 31 Ocak 2027’ye kadar yapacağınız alışverişlerinizde peşin fiyatına 6 taksit fırsatı!",
-   "kazanc": {
-    "deger": 6,
-    "birim": "taksit"
-   },
-   "min_harcama_tl": null,
-   "baslangic": null,
-   "bitis": null,
-   "katilim_gerekli": false,
-   "katilim_kanali": "SMS / QNB Mobil",
-   "dahil_kartlar": [],
-   "haric_kartlar": [],
-   "kaynak_url": "https://www.qnbcard.com.tr/kampanyalar/bershkada-pesin-fiyatina-6-taksit-42609",
-   "durum": "aktif"
-  },
   {
    "id": "cardfinans-dysonda-pesin-fiyatina-9-taksit-43241",
    "program": "cardfinans",
@@ -136,20 +110,20 @@
    "durum": "aktif"
   },
   {
-   "id": "cardfinans-leftiesde-pesin-fiyatina-6-taksit-42613",
+   "id": "cardfinans-mobilette-indirim-ayricaligi-40772",
    "program": "cardfinans",
    "bankalar": [
     "QNB"
    ],
-   "tur": "taksit",
-   "kategori": "e-ticaret",
-   "marka": "Lefties",
+   "tur": "indirim",
+   "kategori": "seyahat",
+   "marka": "Mobilet",
    "magazalar": [],
-   "baslik": "Lefties’de Peşin Fiyatına 6 Taksit!",
-   "ozet": "QNB Kredi Kartı’nızla Lefties mağazalarından 31 Ocak 2027’ye kadar yapacağınız alışverişlerinizde peşin fiyatına 6 taksit fırsatı!",
+   "baslik": "Mobilet'te seçili etkinliklerde %25'e varan indirim!",
+   "ozet": "QNB Kredi Kartı'nızla 31 Aralık 2026’ya kadar Mobilet web sitesinde ve uygulamasında seçili etkinlik biletlerinde indirim ayrıcalığı!",
    "kazanc": {
-    "deger": 6,
-    "birim": "taksit"
+    "deger": 25.0,
+    "birim": "yuzde"
    },
    "min_harcama_tl": null,
    "baslangic": null,
@@ -158,33 +132,7 @@
    "katilim_kanali": "SMS / QNB Mobil",
    "dahil_kartlar": [],
    "haric_kartlar": [],
-   "kaynak_url": "https://www.qnbcard.com.tr/kampanyalar/leftiesde-pesin-fiyatina-6-taksit-42613",
-   "durum": "aktif"
-  },
-  {
-   "id": "cardfinans-massimo-duttide-pesin-fiyatina-6-taksit-42617",
-   "program": "cardfinans",
-   "bankalar": [
-    "QNB"
-   ],
-   "tur": "taksit",
-   "kategori": "e-ticaret",
-   "marka": "Massimo Dutti",
-   "magazalar": [],
-   "baslik": "Massimo Dutti’de Peşin Fiyatına 6 Taksit!",
-   "ozet": "QNB Kredi Kartı’nızla Massimo Dutti mağazalarından 31 Ocak 2027’ye kadar yapacağınız alışverişlerinizde peşin fiyatına 6 taksit fırsatı!",
-   "kazanc": {
-    "deger": 6,
-    "birim": "taksit"
-   },
-   "min_harcama_tl": null,
-   "baslangic": null,
-   "bitis": null,
-   "katilim_gerekli": false,
-   "katilim_kanali": "SMS / QNB Mobil",
-   "dahil_kartlar": [],
-   "haric_kartlar": [],
-   "kaynak_url": "https://www.qnbcard.com.tr/kampanyalar/massimo-duttide-pesin-fiyatina-6-taksit-42617",
+   "kaynak_url": "https://www.qnbcard.com.tr/kampanyalar/mobilette-indirim-ayricaligi-40772",
    "durum": "aktif"
   },
   {
@@ -215,6 +163,32 @@
    "durum": "aktif"
   },
   {
+   "id": "cardfinans-qnb-kredi-karti-otomatik-fatura-odeme-talimati-kampanyasi-43727",
+   "program": "cardfinans",
+   "bankalar": [
+    "QNB"
+   ],
+   "tur": "diger",
+   "kategori": "fatura",
+   "marka": null,
+   "magazalar": [],
+   "baslik": "QNB Kredi Kartı Otomatik Fatura Ödeme Talimatı Kampanyası",
+   "ozet": "QNB bireysel kredi kartınız veya QNB vadesiz hesabınızdan 1- 31 Aralık 2026 tarihleri arasında vereceğiniz her yeni otomatik fatura ödeme talimatı için 300 TL, toplamda 1.500 TL’ye varan 25 gün geçerli ParaPuan kazanma fırsatı!",
+   "kazanc": {
+    "deger": null,
+    "birim": null
+   },
+   "min_harcama_tl": null,
+   "baslangic": "2026-12-01",
+   "bitis": "2026-12-31",
+   "katilim_gerekli": false,
+   "katilim_kanali": "SMS / QNB Mobil",
+   "dahil_kartlar": [],
+   "haric_kartlar": [],
+   "kaynak_url": "https://www.qnbcard.com.tr/kampanyalar/qnb-kredi-karti-otomatik-fatura-odeme-talimati-kampanyasi-43727",
+   "durum": "aktif"
+  },
+  {
    "id": "cardfinans-qnb-terminal-kadikoy-restoran-harcamalarinda-10dan-baslayan-indirim-42833",
    "program": "cardfinans",
    "bankalar": [
@@ -241,29 +215,29 @@
    "durum": "aktif"
   },
   {
-   "id": "cardfinans-stradivariusda-pesin-fiyatina-6-taksit-42611",
+   "id": "cardfinans-secili-yapay-zeka-platformlarinda-300-tlye-varan-parapuan-43765",
    "program": "cardfinans",
    "bankalar": [
     "QNB"
    ],
-   "tur": "taksit",
-   "kategori": "e-ticaret",
-   "marka": "Stradivarius",
+   "tur": "puan",
+   "kategori": "diger",
+   "marka": null,
    "magazalar": [],
-   "baslik": "Stradivarius’da Peşin Fiyatına 6 Taksit!",
-   "ozet": "QNB Kredi Kartı’nızla Stradivarius mağazalarından 31 Ocak 2027’ye kadar yapacağınız alışverişlerinizde peşin fiyatına 6 taksit fırsatı!",
+   "baslik": "Seçili Yapay Zekâ Platformlarında 300 TL’ye Varan ParaPuan!",
+   "ozet": "QNB Bireysel Kredi Kartı'nızla 1-31 Aralık 2026 tarihleri arasında harcama yapmadan önce QNB Mobil/Kampanyalar menüsünden, bankamızda kayıtlı olan cep telefonunuzdan YZEKA yazıp 2273'e SMS göndererek veya 0850 222 09 00 numaralı Çağrı Merkezimizden kayıt olarak, seçili yapay zekâ platformlarından te",
    "kazanc": {
-    "deger": 6,
-    "birim": "taksit"
+    "deger": 300.0,
+    "birim": "TL_puan"
    },
-   "min_harcama_tl": null,
-   "baslangic": null,
-   "bitis": null,
-   "katilim_gerekli": false,
+   "min_harcama_tl": 750.0,
+   "baslangic": "2026-12-01",
+   "bitis": "2026-12-31",
+   "katilim_gerekli": true,
    "katilim_kanali": "SMS / QNB Mobil",
    "dahil_kartlar": [],
    "haric_kartlar": [],
-   "kaynak_url": "https://www.qnbcard.com.tr/kampanyalar/stradivariusda-pesin-fiyatina-6-taksit-42611",
+   "kaynak_url": "https://www.qnbcard.com.tr/kampanyalar/secili-yapay-zeka-platformlarinda-300-tlye-varan-parapuan-43765",
    "durum": "aktif"
   },
   {
@@ -292,6 +266,35 @@
    "dahil_kartlar": [],
    "haric_kartlar": [],
    "kaynak_url": "https://www.qnbcard.com.tr/kampanyalar/trendyolda-pesin-fiyatina-6-taksit-43579",
+   "durum": "aktif"
+  },
+  {
+   "id": "cardfinans-yilbasi-kampanyalarimiz-ile-10000-tlye-varan-parapuan-kazanin-43715",
+   "program": "cardfinans",
+   "bankalar": [
+    "QNB"
+   ],
+   "tur": "puan",
+   "kategori": "egitim",
+   "marka": null,
+   "magazalar": [
+    "Trendyol",
+    "n11"
+   ],
+   "baslik": "Yılbaşı kampanyalarımız ile 10.000 TL’ye varan ParaPuan kazanın!",
+   "ozet": "Aralık ayı boyunca QNB bireysel kredi kartlarınızla giyim ve kozmetik sektörü harcamalarınızda 4.000 TL’ye, market ve restoran harcamalarınızda 2.000 TL’ye, elektronik, kırtasiye ve kitap sektörü harcamalarınızda 4.000 TL’ye; toplamda 10.000 TL’ye varan ParaPuan hediye!",
+   "kazanc": {
+    "deger": 10000.0,
+    "birim": "TL_puan"
+   },
+   "min_harcama_tl": 2500.0,
+   "baslangic": null,
+   "bitis": null,
+   "katilim_gerekli": true,
+   "katilim_kanali": "SMS / QNB Mobil",
+   "dahil_kartlar": [],
+   "haric_kartlar": [],
+   "kaynak_url": "https://www.qnbcard.com.tr/kampanyalar/yilbasi-kampanyalarimiz-ile-10000-tlye-varan-parapuan-kazanin-43715",
    "durum": "aktif"
   },
   {
