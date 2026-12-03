@@ -1,5 +1,5 @@
 {
- "guncellenme": "2026-12-02",
+ "guncellenme": "2026-12-03",
  "kampanyalar": [
   {
    "id": "wings-mavide-chip-para-firsati",
@@ -30,39 +30,6 @@
    "kaynak_url": "https://www.wingscard.com.tr/kampanyalar/mavide-chip-para-firsati",
    "durum": "aktif",
    "banka_kategori": "Giyim/Kozmetik/Aksesuar"
-  },
-  {
-   "id": "wings-trendyol-da-pesin-fiyatina-taksit-firsati",
-   "program": "wings",
-   "bankalar": [
-    "Akbank"
-   ],
-   "tur": "taksit",
-   "kategori": "e-ticaret",
-   "marka": "Trendyol",
-   "magazalar": [
-    "Trendyol"
-   ],
-   "baslik": "Wings'e Özel Trendyol’da Peşin Fiyatına 9 Aya Varan Taksit!",
-   "ozet": "Wings'e Özel Trendyol’da Peşin Fiyatına 9 Aya Varan Taksit!",
-   "kazanc": {
-    "deger": 9,
-    "birim": "taksit"
-   },
-   "min_harcama_tl": null,
-   "baslangic": "2026-11-02",
-   "bitis": "2026-12-02",
-   "katilim_gerekli": null,
-   "katilim_kanali": "Juzdan / Akbank Mobil",
-   "dahil_kartlar": [
-    "wings",
-    "wings-black",
-    "wings-elite"
-   ],
-   "haric_kartlar": [],
-   "kaynak_url": "https://www.wingscard.com.tr/kampanyalar/trendyol-da-pesin-fiyatina-taksit-firsati",
-   "durum": "aktif",
-   "banka_kategori": "E-Ticaret, Online Alışveriş/Eğlence"
   },
   {
    "id": "wings-n11-de-vade-farksiz-taksit-firsati",
@@ -2012,6 +1979,39 @@
    "banka_kategori": "Eğitim"
   },
   {
+   "id": "wings-saglik-sektorune-ozel-pesin-harcamalarina-3-taksit",
+   "program": "wings",
+   "bankalar": [
+    "Akbank"
+   ],
+   "tur": "taksit",
+   "kategori": "saglik",
+   "marka": null,
+   "magazalar": [],
+   "baslik": "Sağlık Sektörüne Özel Peşin Harcamalarına 3 Taksit!",
+   "ozet": "Sağlık Sektörüne Özel Peşin Harcamalarına 3 Taksit!",
+   "kazanc": {
+    "deger": 3,
+    "birim": "taksit"
+   },
+   "min_harcama_tl": null,
+   "baslangic": "2026-12-01",
+   "bitis": "2026-12-31",
+   "katilim_gerekli": null,
+   "katilim_kanali": "Juzdan / Akbank Mobil",
+   "dahil_kartlar": [
+    "wings",
+    "wings-black",
+    "wings-private",
+    "wings-business",
+    "wings-elite"
+   ],
+   "haric_kartlar": [],
+   "kaynak_url": "https://www.wingscard.com.tr/kampanyalar/saglik-sektorune-ozel-pesin-harcamalarina-3-taksit",
+   "durum": "aktif",
+   "banka_kategori": "Sigorta/Sağlık"
+  },
+  {
    "id": "wings-gree-klimada-pesin-fiyatina-taksit-firsati",
    "program": "wings",
    "bankalar": [
@@ -2143,6 +2143,39 @@
    "banka_kategori": "Ev/Mobilya/Beyaz Eşya"
   },
   {
+   "id": "wings-daniel-wellingtonda-7-aya-varan-taksit",
+   "program": "wings",
+   "bankalar": [
+    "Akbank"
+   ],
+   "tur": "taksit",
+   "kategori": "kozmetik",
+   "marka": "Daniel Wellington",
+   "magazalar": [],
+   "baslik": "Daniel Wellington’da 7 Aya Varan Taksit!",
+   "ozet": "Daniel Wellington’da 7 Aya Varan Taksit!",
+   "kazanc": {
+    "deger": 7,
+    "birim": "taksit"
+   },
+   "min_harcama_tl": null,
+   "baslangic": "2026-06-01",
+   "bitis": "2026-12-31",
+   "katilim_gerekli": null,
+   "katilim_kanali": "Juzdan / Akbank Mobil",
+   "dahil_kartlar": [
+    "wings",
+    "wings-black",
+    "wings-ek-kart",
+    "wings-sanalkart",
+    "wings-elite"
+   ],
+   "haric_kartlar": [],
+   "kaynak_url": "https://www.wingscard.com.tr/kampanyalar/daniel-wellingtonda-7-aya-varan-taksit",
+   "durum": "aktif",
+   "banka_kategori": "Giyim/Kozmetik/Aksesuar"
+  },
+  {
    "id": "wings-isparkta-ucretsiz-parklanma",
    "program": "wings",
    "bankalar": [
@@ -2207,6 +2240,39 @@
    "kaynak_url": "https://www.wingscard.com.tr/kampanyalar/itopya-magazalarinda-pesin-fiyatina-5-taksit-firsati",
    "durum": "aktif",
    "banka_kategori": "Elektronik/İletişim"
+  },
+  {
+   "id": "wings-konyali-saatte-7-aya-varan-taksit",
+   "program": "wings",
+   "bankalar": [
+    "Akbank"
+   ],
+   "tur": "taksit",
+   "kategori": "kozmetik",
+   "marka": "Konyalı Saat",
+   "magazalar": [],
+   "baslik": "Konyalı Saat'te 7 Aya Varan Taksit!",
+   "ozet": "Konyalı Saat'te 7 Aya Varan Taksit!",
+   "kazanc": {
+    "deger": 7,
+    "birim": "taksit"
+   },
+   "min_harcama_tl": null,
+   "baslangic": "2026-06-01",
+   "bitis": "2026-12-31",
+   "katilim_gerekli": null,
+   "katilim_kanali": "Juzdan / Akbank Mobil",
+   "dahil_kartlar": [
+    "wings",
+    "wings-black",
+    "wings-private",
+    "wings-sanalkart",
+    "wings-elite"
+   ],
+   "haric_kartlar": [],
+   "kaynak_url": "https://www.wingscard.com.tr/kampanyalar/konyali-saatte-7-aya-varan-taksit",
+   "durum": "aktif",
+   "banka_kategori": "Giyim/Kozmetik/Aksesuar"
   },
   {
    "id": "wings-the-moose-bayda-9-aya-varan-taksit",
@@ -3365,6 +3431,43 @@
    "kaynak_url": "https://www.wingscard.com.tr/kampanyalar/carrefoursacomda-200-tl-chip-para-243",
    "durum": "aktif",
    "banka_kategori": "Gıda/Market"
+  },
+  {
+   "id": "wings-payfoura-ozel-150-tl-chip-para-ayricaligi",
+   "program": "wings",
+   "bankalar": [
+    "Akbank"
+   ],
+   "tur": "puan",
+   "kategori": "market",
+   "marka": "CarrefourSA",
+   "magazalar": [
+    "CarrefourSA"
+   ],
+   "baslik": "CarrefourSA’nın Dijital Cüzdanı Payfour’da 150 TL Chip-Para!",
+   "ozet": "CarrefourSA’nın Dijital Cüzdanı Payfour’da 150 TL Chip-Para!",
+   "kazanc": {
+    "deger": 150.0,
+    "birim": "TL_puan"
+   },
+   "min_harcama_tl": null,
+   "baslangic": "2026-12-01",
+   "bitis": "2026-12-31",
+   "katilim_gerekli": null,
+   "katilim_kanali": "Juzdan / Akbank Mobil",
+   "dahil_kartlar": [
+    "wings",
+    "wings-black",
+    "wings-private",
+    "wings-business",
+    "wings-ek-kart",
+    "wings-sanalkart",
+    "wings-business-sanalkart"
+   ],
+   "haric_kartlar": [],
+   "kaynak_url": "https://www.wingscard.com.tr/kampanyalar/payfoura-ozel-150-tl-chip-para-ayricaligi",
+   "durum": "aktif",
+   "banka_kategori": "Online Alışveriş/Eğlence, Restoran"
   },
   {
    "id": "wings-bizimtoptan-chip-para-firsati-2026",
