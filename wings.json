@@ -1,5 +1,5 @@
 {
- "guncellenme": "2026-12-03",
+ "guncellenme": "2026-12-04",
  "kampanyalar": [
   {
    "id": "wings-mavide-chip-para-firsati",
@@ -30,6 +30,73 @@
    "kaynak_url": "https://www.wingscard.com.tr/kampanyalar/mavide-chip-para-firsati",
    "durum": "aktif",
    "banka_kategori": "Giyim/Kozmetik/Aksesuar"
+  },
+  {
+   "id": "wings-amazonda-pesin-fiyatina-taksit-firsati",
+   "program": "wings",
+   "bankalar": [
+    "Akbank"
+   ],
+   "tur": "taksit",
+   "kategori": "e-ticaret",
+   "marka": "Amazon",
+   "magazalar": [
+    "Amazon"
+   ],
+   "baslik": "Wings'e Özel Amazon.com.tr’de Peşin Fiyatına 9 Taksit Fırsatı!",
+   "ozet": "Wings'e Özel Amazon.com.tr’de Peşin Fiyatına 9 Taksit Fırsatı!",
+   "kazanc": {
+    "deger": 9,
+    "birim": "taksit"
+   },
+   "min_harcama_tl": null,
+   "baslangic": "2026-12-01",
+   "bitis": "2026-12-31",
+   "katilim_gerekli": null,
+   "katilim_kanali": "Juzdan / Akbank Mobil",
+   "dahil_kartlar": [
+    "wings",
+    "wings-black",
+    "wings-private",
+    "wings-elite"
+   ],
+   "haric_kartlar": [],
+   "kaynak_url": "https://www.wingscard.com.tr/kampanyalar/amazonda-pesin-fiyatina-taksit-firsati",
+   "durum": "aktif",
+   "banka_kategori": "E-Ticaret, Online Alışveriş/Eğlence"
+  },
+  {
+   "id": "wings-trendyol-da-pesin-fiyatina-taksit-firsati",
+   "program": "wings",
+   "bankalar": [
+    "Akbank"
+   ],
+   "tur": "taksit",
+   "kategori": "e-ticaret",
+   "marka": "Trendyol",
+   "magazalar": [
+    "Trendyol"
+   ],
+   "baslik": "Wings'e Özel Trendyol’da Peşin Fiyatına 3 ve 6 Taksit!",
+   "ozet": "Wings'e Özel Trendyol’da Peşin Fiyatına 3 ve 6 Taksit!",
+   "kazanc": {
+    "deger": 6,
+    "birim": "taksit"
+   },
+   "min_harcama_tl": null,
+   "baslangic": "2026-12-01",
+   "bitis": "2026-12-31",
+   "katilim_gerekli": null,
+   "katilim_kanali": "Juzdan / Akbank Mobil",
+   "dahil_kartlar": [
+    "wings",
+    "wings-black",
+    "wings-elite"
+   ],
+   "haric_kartlar": [],
+   "kaynak_url": "https://www.wingscard.com.tr/kampanyalar/trendyol-da-pesin-fiyatina-taksit-firsati",
+   "durum": "aktif",
+   "banka_kategori": "E-Ticaret, Online Alışveriş/Eğlence"
   },
   {
    "id": "wings-n11-de-vade-farksiz-taksit-firsati",
@@ -897,6 +964,36 @@
    "kaynak_url": "https://www.wingscard.com.tr/kampanyalar/letgoda-ilanlarin-icin-vitamin-alimlarinda-25-indirim",
    "durum": "aktif",
    "banka_kategori": "Online Alışveriş/Eğlence"
+  },
+  {
+   "id": "wings-wings-ile-otellerde-mil-puan",
+   "program": "wings",
+   "bankalar": [
+    "Akbank"
+   ],
+   "tur": "mil",
+   "kategori": "seyahat",
+   "marka": null,
+   "magazalar": [],
+   "baslik": "Wings ile Otellerde QR ile Ödemelere 20.000 Mil Puan!",
+   "ozet": "Wings ile Otellerde QR ile Ödemelere 20.000 Mil Puan!",
+   "kazanc": {
+    "deger": 20000.0,
+    "birim": "mil"
+   },
+   "min_harcama_tl": null,
+   "baslangic": "2026-12-02",
+   "bitis": "2026-12-31",
+   "katilim_gerekli": null,
+   "katilim_kanali": "Juzdan / Akbank Mobil",
+   "dahil_kartlar": [
+    "wings",
+    "wings-black"
+   ],
+   "haric_kartlar": [],
+   "kaynak_url": "https://www.wingscard.com.tr/kampanyalar/wings-ile-otellerde-mil-puan",
+   "durum": "aktif",
+   "banka_kategori": "Turizm/Seyahat"
   },
   {
    "id": "wings-korkmazda-chip-para-firsati",
@@ -3433,6 +3530,39 @@
    "banka_kategori": "Gıda/Market"
   },
   {
+   "id": "wings-ruya-sehirler",
+   "program": "wings",
+   "bankalar": [
+    "Akbank"
+   ],
+   "tur": "diger",
+   "kategori": "seyahat",
+   "marka": null,
+   "magazalar": [],
+   "baslik": "Wings Rüya Şehirler",
+   "ozet": "Wings Rüya Şehirler",
+   "kazanc": {
+    "deger": null,
+    "birim": null
+   },
+   "min_harcama_tl": null,
+   "baslangic": "2026-12-03",
+   "bitis": "2026-12-31",
+   "katilim_gerekli": null,
+   "katilim_kanali": "Juzdan / Akbank Mobil",
+   "dahil_kartlar": [
+    "wings",
+    "wings-black",
+    "wings-private",
+    "wings-business",
+    "wings-elite"
+   ],
+   "haric_kartlar": [],
+   "kaynak_url": "https://www.wingscard.com.tr/kampanyalar/ruya-sehirler",
+   "durum": "aktif",
+   "banka_kategori": "Turizm/Seyahat"
+  },
+  {
    "id": "wings-payfoura-ozel-150-tl-chip-para-ayricaligi",
    "program": "wings",
    "bankalar": [
@@ -4092,6 +4222,37 @@
    "kaynak_url": "https://www.wingscard.com.tr/kampanyalar/wings-ile-schafer-da-9-taksit",
    "durum": "aktif",
    "banka_kategori": "Ev/Mobilya/Beyaz Eşya"
+  },
+  {
+   "id": "wings-wings-ten-restoran-qr-2026",
+   "program": "wings",
+   "bankalar": [
+    "Akbank"
+   ],
+   "tur": "mil",
+   "kategori": "restoran",
+   "marka": null,
+   "magazalar": [],
+   "baslik": "Wings ile Restoranlarda QR ile Ödemelere 20.000 Mil Puan!",
+   "ozet": "Wings ile Restoranlarda QR ile Ödemelere 20.000 Mil Puan!",
+   "kazanc": {
+    "deger": 20000.0,
+    "birim": "mil"
+   },
+   "min_harcama_tl": null,
+   "baslangic": "2026-12-02",
+   "bitis": "2026-12-31",
+   "katilim_gerekli": null,
+   "katilim_kanali": "Juzdan / Akbank Mobil",
+   "dahil_kartlar": [
+    "wings",
+    "wings-black",
+    "wings-private"
+   ],
+   "haric_kartlar": [],
+   "kaynak_url": "https://www.wingscard.com.tr/kampanyalar/wings-ten-restoran-qr-2026",
+   "durum": "aktif",
+   "banka_kategori": ""
   },
   {
    "id": "wings-wingsten-ucuran-ayricaliklar",
