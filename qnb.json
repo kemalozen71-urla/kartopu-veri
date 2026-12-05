@@ -1,5 +1,5 @@
 {
- "guncellenme": "2026-12-04",
+ "guncellenme": "2026-12-05",
  "kampanyalar": [
   {
    "id": "cardfinans-dysonda-pesin-fiyatina-9-taksit-43241",
@@ -25,6 +25,35 @@
    "dahil_kartlar": [],
    "haric_kartlar": [],
    "kaynak_url": "https://www.qnbcard.com.tr/kampanyalar/dysonda-pesin-fiyatina-9-taksit-43241",
+   "durum": "aktif"
+  },
+  {
+   "id": "cardfinans-elektrikli-arac-sarj-istasyonlarinda-500-tlye-varan-parapuan-kazanin-43761",
+   "program": "cardfinans",
+   "bankalar": [
+    "QNB"
+   ],
+   "tur": "puan",
+   "kategori": "fatura",
+   "marka": null,
+   "magazalar": [
+    "Trendyol",
+    "n11"
+   ],
+   "baslik": "Elektrikli Araç Şarj İstasyonlarında 500 TL'ye Varan ParaPuan Kazanın!",
+   "ozet": "QNB bireysel kredi kartlarınızla 1 - 31 Aralık 2026 tarihleri arasında yurt içi elektrikli araç şarj istasyonlarında her 750 TL ve üzeri harcamanızda 50 TL değerinde, toplamda 500 TL'ye varan ParaPuan hediye!",
+   "kazanc": {
+    "deger": 500.0,
+    "birim": "TL_puan"
+   },
+   "min_harcama_tl": 750.0,
+   "baslangic": "2026-12-01",
+   "bitis": "2026-12-31",
+   "katilim_gerekli": true,
+   "katilim_kanali": "SMS / QNB Mobil",
+   "dahil_kartlar": [],
+   "haric_kartlar": [],
+   "kaynak_url": "https://www.qnbcard.com.tr/kampanyalar/elektrikli-arac-sarj-istasyonlarinda-500-tlye-varan-parapuan-kazanin-43761",
    "durum": "aktif"
   },
   {
@@ -81,32 +110,6 @@
    "dahil_kartlar": [],
    "haric_kartlar": [],
    "kaynak_url": "https://www.qnbcard.com.tr/kampanyalar/kahve-keyfinizin-200-tlsi-qnbden-43139",
-   "durum": "aktif"
-  },
-  {
-   "id": "cardfinans-kotonda-pesin-fiyatina-6-taksit-43075",
-   "program": "cardfinans",
-   "bankalar": [
-    "QNB"
-   ],
-   "tur": "taksit",
-   "kategori": "giyim",
-   "marka": "Koton",
-   "magazalar": [],
-   "baslik": "Koton’da Peşin Fiyatına 6 Taksit!",
-   "ozet": "QNB Kredi Kartı’nızla Koton’dan 01 Temmuz - 31 Aralık 2026 tarihlerinde yapacağınız alışverişlerinizde peşin fiyatına 6 taksit fırsatı!",
-   "kazanc": {
-    "deger": 6,
-    "birim": "taksit"
-   },
-   "min_harcama_tl": null,
-   "baslangic": "2026-07-01",
-   "bitis": "2026-12-31",
-   "katilim_gerekli": false,
-   "katilim_kanali": "SMS / QNB Mobil",
-   "dahil_kartlar": [],
-   "haric_kartlar": [],
-   "kaynak_url": "https://www.qnbcard.com.tr/kampanyalar/kotonda-pesin-fiyatina-6-taksit-43075",
    "durum": "aktif"
   },
   {
@@ -278,8 +281,7 @@
    "kategori": "egitim",
    "marka": null,
    "magazalar": [
-    "Trendyol",
-    "n11"
+    "Trendyol"
    ],
    "baslik": "Yılbaşı kampanyalarımız ile 10.000 TL’ye varan ParaPuan kazanın!",
    "ozet": "Aralık ayı boyunca QNB bireysel kredi kartlarınızla giyim ve kozmetik sektörü harcamalarınızda 4.000 TL’ye, market ve restoran harcamalarınızda 2.000 TL’ye, elektronik, kırtasiye ve kitap sektörü harcamalarınızda 4.000 TL’ye; toplamda 10.000 TL’ye varan ParaPuan hediye!",

@@ -1,5 +1,5 @@
 {
- "guncellenme": "2026-12-04",
+ "guncellenme": "2026-12-05",
  "kampanyalar": [
   {
    "id": "wings-mavide-chip-para-firsati",
@@ -511,6 +511,36 @@
    "banka_kategori": "Giyim/Kozmetik/Aksesuar"
   },
   {
+   "id": "wings-ilk-kez-kredi-karti-olanlara-egitimde-firsat",
+   "program": "wings",
+   "bankalar": [
+    "Akbank"
+   ],
+   "tur": "taksit",
+   "kategori": "egitim",
+   "marka": null,
+   "magazalar": [],
+   "baslik": "İlk Kez Akbank Kredi Kartına Başvuracaklara Eğitim Kurumlarına Özel Peşin Harcamalarınıza 7 Taksit Fırsatı!",
+   "ozet": "İlk Kez Akbank Kredi Kartına Başvuracaklara Eğitim Kurumlarına Özel Peşin Harcamalarınıza 7 Taksit Fırsatı!",
+   "kazanc": {
+    "deger": 7,
+    "birim": "taksit"
+   },
+   "min_harcama_tl": null,
+   "baslangic": "2026-12-01",
+   "bitis": "2026-12-31",
+   "katilim_gerekli": null,
+   "katilim_kanali": "Juzdan / Akbank Mobil",
+   "dahil_kartlar": [
+    "wings",
+    "wings-black"
+   ],
+   "haric_kartlar": [],
+   "kaynak_url": "https://www.wingscard.com.tr/kampanyalar/ilk-kez-kredi-karti-olanlara-egitimde-firsat",
+   "durum": "aktif",
+   "banka_kategori": "Eğitim"
+  },
+  {
    "id": "wings-wings-e-ticaret-harcamalari",
    "program": "wings",
    "bankalar": [
@@ -571,6 +601,36 @@
    "kaynak_url": "https://www.wingscard.com.tr/kampanyalar/carrefoursa-elektroni-kategorisinde-chip-para-firsati",
    "durum": "aktif",
    "banka_kategori": "Elektronik/İletişim, Gıda/Market"
+  },
+  {
+   "id": "wings-igdas-odemelerinde-taksit-firsati",
+   "program": "wings",
+   "bankalar": [
+    "Akbank"
+   ],
+   "tur": "taksit",
+   "kategori": "fatura",
+   "marka": null,
+   "magazalar": [],
+   "baslik": "İGDAŞ Doğalgaz Faturalarına 3 Taksit Fırsatı!",
+   "ozet": "İGDAŞ Doğalgaz Faturalarına 3 Taksit Fırsatı!",
+   "kazanc": {
+    "deger": 3,
+    "birim": "taksit"
+   },
+   "min_harcama_tl": null,
+   "baslangic": "2026-12-01",
+   "bitis": "2026-12-31",
+   "katilim_gerekli": null,
+   "katilim_kanali": "Juzdan / Akbank Mobil",
+   "dahil_kartlar": [
+    "wings",
+    "wings-black"
+   ],
+   "haric_kartlar": [],
+   "kaynak_url": "https://www.wingscard.com.tr/kampanyalar/igdas-odemelerinde-taksit-firsati",
+   "durum": "aktif",
+   "banka_kategori": "Diğer"
   },
   {
    "id": "wings-passo-dukkanda-taksit-firsati",
@@ -2599,6 +2659,99 @@
    "banka_kategori": "Diğer"
   },
   {
+   "id": "wings-reebokcomtrde-indirim-firsati-yeni",
+   "program": "wings",
+   "bankalar": [
+    "Akbank"
+   ],
+   "tur": "diger",
+   "kategori": "kozmetik",
+   "marka": null,
+   "magazalar": [],
+   "baslik": "reebok.com.tr’de 700 TL İndirim!",
+   "ozet": "reebok.com.tr’de 700 TL İndirim!",
+   "kazanc": {
+    "deger": null,
+    "birim": null
+   },
+   "min_harcama_tl": null,
+   "baslangic": "2026-12-04",
+   "bitis": "2026-12-31",
+   "katilim_gerekli": null,
+   "katilim_kanali": "Juzdan / Akbank Mobil",
+   "dahil_kartlar": [
+    "wings",
+    "wings-black",
+    "wings-elite"
+   ],
+   "haric_kartlar": [],
+   "kaynak_url": "https://www.wingscard.com.tr/kampanyalar/reebokcomtrde-indirim-firsati-yeni",
+   "durum": "aktif",
+   "banka_kategori": "Giyim/Kozmetik/Aksesuar"
+  },
+  {
+   "id": "wings-ninewestcomtrde-indirim-firsati",
+   "program": "wings",
+   "bankalar": [
+    "Akbank"
+   ],
+   "tur": "diger",
+   "kategori": "kozmetik",
+   "marka": null,
+   "magazalar": [],
+   "baslik": "ninewest.com.tr’de 800 TL İndirim!",
+   "ozet": "ninewest.com.tr’de 800 TL İndirim!",
+   "kazanc": {
+    "deger": null,
+    "birim": null
+   },
+   "min_harcama_tl": null,
+   "baslangic": "2026-12-04",
+   "bitis": "2026-12-31",
+   "katilim_gerekli": null,
+   "katilim_kanali": "Juzdan / Akbank Mobil",
+   "dahil_kartlar": [
+    "wings",
+    "wings-black",
+    "wings-elite"
+   ],
+   "haric_kartlar": [],
+   "kaynak_url": "https://www.wingscard.com.tr/kampanyalar/ninewestcomtrde-indirim-firsati",
+   "durum": "aktif",
+   "banka_kategori": "Giyim/Kozmetik/Aksesuar"
+  },
+  {
+   "id": "wings-instreetcomtrde-indirim-firsati",
+   "program": "wings",
+   "bankalar": [
+    "Akbank"
+   ],
+   "tur": "diger",
+   "kategori": "giyim",
+   "marka": "Instreet",
+   "magazalar": [],
+   "baslik": "instreet.com.tr’de 700 TL İndirim!",
+   "ozet": "instreet.com.tr’de 700 TL İndirim!",
+   "kazanc": {
+    "deger": null,
+    "birim": null
+   },
+   "min_harcama_tl": null,
+   "baslangic": "2026-12-04",
+   "bitis": "2026-12-31",
+   "katilim_gerekli": null,
+   "katilim_kanali": "Juzdan / Akbank Mobil",
+   "dahil_kartlar": [
+    "wings",
+    "wings-black",
+    "wings-elite"
+   ],
+   "haric_kartlar": [],
+   "kaynak_url": "https://www.wingscard.com.tr/kampanyalar/instreetcomtrde-indirim-firsati",
+   "durum": "aktif",
+   "banka_kategori": "Giyim/Kozmetik/Aksesuar"
+  },
+  {
    "id": "wings-hmde-taksit",
    "program": "wings",
    "bankalar": [
@@ -2625,6 +2778,37 @@
    ],
    "haric_kartlar": [],
    "kaynak_url": "https://www.wingscard.com.tr/kampanyalar/hmde-taksit",
+   "durum": "aktif",
+   "banka_kategori": "Giyim/Kozmetik/Aksesuar"
+  },
+  {
+   "id": "wings-wings-ile-lumberjackcomtrde-indirim-firsati",
+   "program": "wings",
+   "bankalar": [
+    "Akbank"
+   ],
+   "tur": "diger",
+   "kategori": "kozmetik",
+   "marka": "Wings ile lumberjack.com.tr",
+   "magazalar": [],
+   "baslik": "Wings ile lumberjack.com.tr’de 500 TL İndirim!",
+   "ozet": "Wings ile lumberjack.com.tr’de 500 TL İndirim!",
+   "kazanc": {
+    "deger": null,
+    "birim": null
+   },
+   "min_harcama_tl": null,
+   "baslangic": "2026-12-04",
+   "bitis": "2026-12-31",
+   "katilim_gerekli": null,
+   "katilim_kanali": "Juzdan / Akbank Mobil",
+   "dahil_kartlar": [
+    "wings",
+    "wings-black",
+    "wings-elite"
+   ],
+   "haric_kartlar": [],
+   "kaynak_url": "https://www.wingscard.com.tr/kampanyalar/wings-ile-lumberjackcomtrde-indirim-firsati",
    "durum": "aktif",
    "banka_kategori": "Giyim/Kozmetik/Aksesuar"
   },
@@ -2656,6 +2840,37 @@
    ],
    "haric_kartlar": [],
    "kaynak_url": "https://www.wingscard.com.tr/kampanyalar/flo-magazada-15-indirim",
+   "durum": "aktif",
+   "banka_kategori": "Giyim/Kozmetik/Aksesuar"
+  },
+  {
+   "id": "wings-flocomtrde-indirim-firsati",
+   "program": "wings",
+   "bankalar": [
+    "Akbank"
+   ],
+   "tur": "diger",
+   "kategori": "giyim",
+   "marka": "FLO",
+   "magazalar": [],
+   "baslik": "Flo.com.tr’de 500 TL İndirim!",
+   "ozet": "Flo.com.tr’de 500 TL İndirim!",
+   "kazanc": {
+    "deger": null,
+    "birim": null
+   },
+   "min_harcama_tl": null,
+   "baslangic": "2026-12-04",
+   "bitis": "2026-12-31",
+   "katilim_gerekli": null,
+   "katilim_kanali": "Juzdan / Akbank Mobil",
+   "dahil_kartlar": [
+    "wings",
+    "wings-black",
+    "wings-elite"
+   ],
+   "haric_kartlar": [],
+   "kaynak_url": "https://www.wingscard.com.tr/kampanyalar/flocomtrde-indirim-firsati",
    "durum": "aktif",
    "banka_kategori": "Giyim/Kozmetik/Aksesuar"
   },
