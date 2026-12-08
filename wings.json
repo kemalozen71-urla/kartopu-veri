@@ -1,5 +1,5 @@
 {
- "guncellenme": "2026-12-07",
+ "guncellenme": "2026-12-08",
  "kampanyalar": [
   {
    "id": "wings-mavide-chip-para-firsati",
@@ -619,7 +619,7 @@
     "birim": "taksit"
    },
    "min_harcama_tl": null,
-   "baslangic": "2026-12-01",
+   "baslangic": "2026-12-03",
    "bitis": "2026-12-31",
    "katilim_gerekli": null,
    "katilim_kanali": "Juzdan / Akbank Mobil",
@@ -1791,7 +1791,7 @@
    "haric_kartlar": [],
    "kaynak_url": "https://www.wingscard.com.tr/kampanyalar/lastik-indirim-2026",
    "durum": "aktif",
-   "banka_kategori": ""
+   "banka_kategori": "Akaryakıt/Otomotiv"
   },
   {
    "id": "wings-damat-tweende-taksit-firsatlari",
@@ -3743,6 +3743,37 @@
    "kaynak_url": "https://www.wingscard.com.tr/kampanyalar/carrefoursacomda-200-tl-chip-para-243",
    "durum": "aktif",
    "banka_kategori": "Gıda/Market"
+  },
+  {
+   "id": "wings-enuygunda-3-aya-varan-taksit-",
+   "program": "wings",
+   "bankalar": [
+    "Akbank"
+   ],
+   "tur": "taksit",
+   "kategori": "seyahat",
+   "marka": "Enuygun",
+   "magazalar": [],
+   "baslik": "ENUYGUN'da Yurt İçi Seyahatlerinizde 3 Taksit Fırsatı!",
+   "ozet": "ENUYGUN'da Yurt İçi Seyahatlerinizde 3 Taksit Fırsatı!",
+   "kazanc": {
+    "deger": 3,
+    "birim": "taksit"
+   },
+   "min_harcama_tl": null,
+   "baslangic": "2026-02-01",
+   "bitis": "2026-12-31",
+   "katilim_gerekli": null,
+   "katilim_kanali": "Juzdan / Akbank Mobil",
+   "dahil_kartlar": [
+    "wings",
+    "wings-black",
+    "wings-elite"
+   ],
+   "haric_kartlar": [],
+   "kaynak_url": "https://www.wingscard.com.tr/kampanyalar/enuygunda-3-aya-varan-taksit-",
+   "durum": "aktif",
+   "banka_kategori": "Online Alışveriş/Eğlence, Turizm/Seyahat"
   },
   {
    "id": "wings-ruya-sehirler",

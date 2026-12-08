@@ -1,5 +1,5 @@
 {
- "guncellenme": "2026-12-07",
+ "guncellenme": "2026-12-08",
  "kampanyalar": [
   {
    "id": "cardfinans-dysonda-pesin-fiyatina-9-taksit-43241",
@@ -139,33 +139,6 @@
    "durum": "aktif"
   },
   {
-   "id": "cardfinans-oxxoda-500-tl-degerinde-parapuan-ve-5-taksit-43627",
-   "program": "cardfinans",
-   "bankalar": [
-    "QNB"
-   ],
-   "tur": "puan",
-   "kategori": "diger",
-   "marka": "OXXO",
-   "magazalar": [],
-   "baslik": "OXXO’da 500 TL değerinde ParaPuan ve 5 taksit!",
-   "ozet": "QNB Kredi Kartı'nızla QNB POS'larından 05 Kasım-31 Aralık 2026 tarihleri arasında OXXO mağazalarından veya oxxo.com.tr’den tek seferde yapacağınız 3.000 TL ve üzeri alışverişinize OXXO mağazalarında geçerli 500 TL değerinde ParaPuan hediye!",
-   "kazanc": {
-    "deger": 500.0,
-    "birim": "TL_puan",
-    "ek_taksit": 5
-   },
-   "min_harcama_tl": 3000.0,
-   "baslangic": "2026-11-05",
-   "bitis": "2026-12-31",
-   "katilim_gerekli": true,
-   "katilim_kanali": "SMS / QNB Mobil",
-   "dahil_kartlar": [],
-   "haric_kartlar": [],
-   "kaynak_url": "https://www.qnbcard.com.tr/kampanyalar/oxxoda-500-tl-degerinde-parapuan-ve-5-taksit-43627",
-   "durum": "aktif"
-  },
-  {
    "id": "cardfinans-qnb-kredi-karti-otomatik-fatura-odeme-talimati-kampanyasi-43727",
    "program": "cardfinans",
    "bankalar": [
@@ -189,6 +162,34 @@
    "dahil_kartlar": [],
    "haric_kartlar": [],
    "kaynak_url": "https://www.qnbcard.com.tr/kampanyalar/qnb-kredi-karti-otomatik-fatura-odeme-talimati-kampanyasi-43727",
+   "durum": "aktif"
+  },
+  {
+   "id": "cardfinans-qnb-kredi-kartinizla-dijital-platform-harcamalarina-20-indirim-firsati-43807",
+   "program": "cardfinans",
+   "bankalar": [
+    "QNB"
+   ],
+   "tur": "diger",
+   "kategori": "diger",
+   "marka": null,
+   "magazalar": [
+    "Amazon"
+   ],
+   "baslik": "QNB Kredi Kartı'nızla Dijital Platform Harcamalarına %20 İndirim Fırsatı!",
+   "ozet": "31 Aralık 2026’ya kadar QNB bireysel kredi kartınızla kampanyaya katıldıktan sonra yapacağınız seçili Dijital Platform harcamalarınızdan %20, toplamda 200 TL’ye varan indirim kazanabilirsiniz.",
+   "kazanc": {
+    "deger": null,
+    "birim": null
+   },
+   "min_harcama_tl": null,
+   "baslangic": null,
+   "bitis": "2026-12-31",
+   "katilim_gerekli": true,
+   "katilim_kanali": "SMS / QNB Mobil",
+   "dahil_kartlar": [],
+   "haric_kartlar": [],
+   "kaynak_url": "https://www.qnbcard.com.tr/kampanyalar/qnb-kredi-kartinizla-dijital-platform-harcamalarina-20-indirim-firsati-43807",
    "durum": "aktif"
   },
   {
