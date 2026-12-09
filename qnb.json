@@ -1,5 +1,5 @@
 {
- "guncellenme": "2026-12-08",
+ "guncellenme": "2026-12-09",
  "kampanyalar": [
   {
    "id": "cardfinans-dysonda-pesin-fiyatina-9-taksit-43241",
@@ -113,29 +113,29 @@
    "durum": "aktif"
   },
   {
-   "id": "cardfinans-mobilette-indirim-ayricaligi-40772",
+   "id": "cardfinans-qnb-dijital-odeme-cozumleriyle-750-tl-indirim-firsati-43781",
    "program": "cardfinans",
    "bankalar": [
     "QNB"
    ],
-   "tur": "indirim",
-   "kategori": "seyahat",
-   "marka": "Mobilet",
+   "tur": "diger",
+   "kategori": "diger",
+   "marka": null,
    "magazalar": [],
-   "baslik": "Mobilet'te seçili etkinliklerde %25'e varan indirim!",
-   "ozet": "QNB Kredi Kartı'nızla 31 Aralık 2026’ya kadar Mobilet web sitesinde ve uygulamasında seçili etkinlik biletlerinde indirim ayrıcalığı!",
+   "baslik": "QNB Dijital Ödeme Çözümleriyle 750 TL İndirim Fırsatı!",
+   "ozet": "QNB Kredi Kartı ve QNB First bireysel kredi kartlarınızla 31 Aralık'a kadar Karekod ile Ödeme veya Mobil Temassız Ödeme (NFC) ile tek seferde yapacağınız her 1.500 TL ve üzeri harcamanıza 50 TL, toplamda 750 TL indirim fırsatı!",
    "kazanc": {
-    "deger": 25.0,
-    "birim": "yuzde"
+    "deger": null,
+    "birim": null
    },
-   "min_harcama_tl": null,
+   "min_harcama_tl": 1500.0,
    "baslangic": null,
-   "bitis": null,
-   "katilim_gerekli": false,
+   "bitis": "2026-12-31",
+   "katilim_gerekli": true,
    "katilim_kanali": "SMS / QNB Mobil",
    "dahil_kartlar": [],
    "haric_kartlar": [],
-   "kaynak_url": "https://www.qnbcard.com.tr/kampanyalar/mobilette-indirim-ayricaligi-40772",
+   "kaynak_url": "https://www.qnbcard.com.tr/kampanyalar/qnb-dijital-odeme-cozumleriyle-750-tl-indirim-firsati-43781",
    "durum": "aktif"
   },
   {

@@ -1,5 +1,5 @@
 {
- "guncellenme": "2026-12-08",
+ "guncellenme": "2026-12-09",
  "kampanyalar": [
   {
    "id": "wings-mavide-chip-para-firsati",
@@ -3906,37 +3906,6 @@
    "kaynak_url": "https://www.wingscard.com.tr/kampanyalar/tac-ve-linens-te-300-tl-cp",
    "durum": "aktif",
    "banka_kategori": "Ev/Mobilya/Beyaz Eşya"
-  },
-  {
-   "id": "wings-saglikli-yasam-harcamalarinizda-1000-tl-indirim-ayricaligi",
-   "program": "wings",
-   "bankalar": [
-    "Akbank"
-   ],
-   "tur": "diger",
-   "kategori": "saglik",
-   "marka": null,
-   "magazalar": [],
-   "baslik": "Sağlıklı Yaşam Harcamalarınızda Ayda 1.000 TL’ye Varan İndirim!",
-   "ozet": "Sağlıklı Yaşam Harcamalarınızda Ayda 1.000 TL’ye Varan İndirim!",
-   "kazanc": {
-    "deger": null,
-    "birim": null
-   },
-   "min_harcama_tl": null,
-   "baslangic": "2026-01-01",
-   "bitis": "2026-12-31",
-   "katilim_gerekli": null,
-   "katilim_kanali": "Juzdan / Akbank Mobil",
-   "dahil_kartlar": [
-    "wings",
-    "wings-black",
-    "wings-elite"
-   ],
-   "haric_kartlar": [],
-   "kaynak_url": "https://www.wingscard.com.tr/kampanyalar/saglikli-yasam-harcamalarinizda-1000-tl-indirim-ayricaligi",
-   "durum": "aktif",
-   "banka_kategori": ""
   },
   {
    "id": "wings-daikinde-taksit-firsati",
