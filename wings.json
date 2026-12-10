@@ -1,5 +1,5 @@
 {
- "guncellenme": "2026-12-09",
+ "guncellenme": "2026-12-10",
  "kampanyalar": [
   {
    "id": "wings-mavide-chip-para-firsati",
@@ -1144,36 +1144,6 @@
    "kaynak_url": "https://www.wingscard.com.tr/kampanyalar/wings-ile-taksitli-alisverise-mil-puan",
    "durum": "aktif",
    "banka_kategori": ""
-  },
-  {
-   "id": "wings-atu-mil-puan-firsati",
-   "program": "wings",
-   "bankalar": [
-    "Akbank"
-   ],
-   "tur": "diger",
-   "kategori": "seyahat",
-   "marka": null,
-   "magazalar": [],
-   "baslik": "ATÜ Duty Free Mağazalarında 300.000'e varan Mil Puan!",
-   "ozet": "ATÜ Duty Free Mağazalarında 300.000'e varan Mil Puan!",
-   "kazanc": {
-    "deger": null,
-    "birim": null
-   },
-   "min_harcama_tl": null,
-   "baslangic": "2026-11-09",
-   "bitis": "2026-12-09",
-   "katilim_gerekli": null,
-   "katilim_kanali": "Juzdan / Akbank Mobil",
-   "dahil_kartlar": [
-    "wings",
-    "wings-black"
-   ],
-   "haric_kartlar": [],
-   "kaynak_url": "https://www.wingscard.com.tr/kampanyalar/atu-mil-puan-firsati",
-   "durum": "aktif",
-   "banka_kategori": "Giyim/Kozmetik/Aksesuar, Yurtdışı Kampanyaları"
   },
   {
    "id": "wings-letgoda-indirim-firsati",
