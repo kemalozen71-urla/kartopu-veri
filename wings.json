@@ -1,5 +1,5 @@
 {
- "guncellenme": "2026-12-10",
+ "guncellenme": "2026-12-11",
  "kampanyalar": [
   {
    "id": "wings-mavide-chip-para-firsati",
@@ -1182,7 +1182,7 @@
     "Akbank"
    ],
    "tur": "taksit",
-   "kategori": "diger",
+   "kategori": "akaryakit",
    "marka": "Dacia",
    "magazalar": [],
    "baslik": "Dacia'da Vade Farksız 6 Aya Varan Taksit İmkanı!",
@@ -1203,7 +1203,7 @@
    "haric_kartlar": [],
    "kaynak_url": "https://www.wingscard.com.tr/kampanyalar/daciada-taksit-imkani",
    "durum": "aktif",
-   "banka_kategori": ""
+   "banka_kategori": "Akaryakıt/Otomotiv"
   },
   {
    "id": "wings-tefal-ve-wmfte-firsatlar2026",
