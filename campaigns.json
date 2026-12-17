@@ -4,7 +4,7 @@
   "bonus": 236,
   "maximum": 219,
   "world": 98,
-  "paraf": "HATA: ConnectTimeout(MaxRetryError(\"HTTPSConnectionPool(host='www.paraf.com.tr', port=443): Max retries exceeded with url: /content/parafcard/tr/kampanyalar/_jcr_content/root/responsivegrid/filter.filtercampaigns.all.json (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.paraf.com.tr', port=443) at 0x79287558fb30>, 'Connection to www.paraf.com.tr timed out. (connect timeout=40)'))\"))",
+  "paraf": "HATA: ConnectTimeout(MaxRetryError(\"HTTPSConnectionPool(host='www.paraf.com.tr', port=443): Max retries exceeded with url: /content/parafcard/tr/kampanyalar/_jcr_content/root/responsivegrid/filter.filtercampaigns.all.json (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.paraf.com.tr', port=443) at 0x72346d46f530>, 'Connection to www.paraf.com.tr timed out. (connect timeout=40)'))\"))",
   "axess": 143,
   "migros": 27,
   "bankkart": 199,
@@ -14,10 +14,10 @@
   "advantage": 6,
   "wings": 147,
   "cardfinans": 12,
-  "detay_okunan": 12,
-  "kirik_baglanti": 0,
-  "kontrol_edilemeyen": 150,
-  "kontrol_suresi_sn": 533
+  "detay_okunan": 0,
+  "kirik_baglanti": 2,
+  "kontrol_edilemeyen": 115,
+  "kontrol_suresi_sn": 387
  },
  "kategoriler": {
   "egitim": "Eğitim & Okul",
@@ -2482,18 +2482,18 @@
    "kaynak_url": "https://www.bonus.com.tr/kampanyalar/yatas-bedding-bonus-kampanyasi",
    "durum": "aktif",
    "eklenme": "2026-12-17",
+   "saglik_tarihi": "2026-12-17",
    "guncellenme": "2026-12-17",
-   "banka_kategori": "Mobilya",
    "detay_okundu": "2026-12-17",
    "detay_surum": 6,
+   "banka_kategori": "Mobilya",
    "butce": "ev",
    "yurtdisi": false,
    "kitle": "genel",
    "kazanc_orani": 18.8,
    "raf": "akis",
    "marka_anahtari": "yataşbedding",
-   "skor": 56.4,
-   "saglik_tarihi": "2026-12-17"
+   "skor": 56.4
   },
   {
    "id": "bonus-bonus-troy-vergi-kampanyasi",
@@ -9463,9 +9463,9 @@
    "durum": "bitti",
    "eklenme": "2026-12-17",
    "guncellenme": "2026-12-17",
-   "banka_kategori": "Online Alışveriş",
    "detay_okundu": "2026-12-17",
    "detay_surum": 6,
+   "banka_kategori": "Online Alışveriş",
    "butce": null,
    "yurtdisi": false,
    "kitle": "genel",
@@ -10245,7 +10245,7 @@
    "kaynak_url": "https://www.maximum.com.tr/kampanyalar/mobil-temassiz-ve-tr-karekod-odemelerinize-maxipuan-firsati",
    "durum": "aktif",
    "eklenme": "2026-12-04",
-   "saglik_tarihi": "2026-12-10",
+   "saglik_tarihi": "2026-12-17",
    "guncellenme": "2026-12-17",
    "detay_okundu": "2026-12-04",
    "detay_surum": 6,
@@ -10325,7 +10325,7 @@
    "kaynak_url": "https://www.maximum.com.tr/kampanyalar/is-bankasi-troy-kartinla-turkcell-pasajda-indirim-firsati",
    "durum": "aktif",
    "eklenme": "2026-12-09",
-   "saglik_tarihi": "2026-12-13",
+   "saglik_tarihi": "2026-12-17",
    "guncellenme": "2026-12-17",
    "detay_okundu": "2026-12-09",
    "detay_surum": 6,
@@ -10366,7 +10366,7 @@
    "kaynak_url": "https://www.maximum.com.tr/kampanyalar/petrol-ofisinde-maxipuan-firsati",
    "durum": "aktif",
    "eklenme": "2026-11-17",
-   "saglik_tarihi": "2026-12-14",
+   "saglik_tarihi": "2026-12-17",
    "guncellenme": "2026-12-17",
    "detay_okundu": "2026-11-23",
    "detay_surum": 6,
@@ -11412,16 +11412,17 @@
    "durum": "aktif",
    "eklenme": "2026-12-17",
    "guncellenme": "2026-12-17",
-   "banka_kategori": "Mobilya-Dekorasyon",
    "detay_okundu": "2026-12-17",
    "detay_surum": 6,
+   "banka_kategori": "Mobilya-Dekorasyon",
    "butce": "ev",
    "yurtdisi": false,
    "kitle": "genel",
    "kazanc_orani": null,
    "raf": "akis",
    "marka_anahtari": "ikea",
-   "skor": 40
+   "skor": 40,
+   "saglik_tarihi": "2026-12-17"
   },
   {
    "id": "maximum-maximum-tema-kart-basvurunuz-bir-fidan-olsun",
@@ -13583,7 +13584,7 @@
    "kaynak_url": "https://www.maximum.com.tr/kampanyalar/porland-da-pesin-fiyatina-taksit-firsati",
    "durum": "aktif",
    "eklenme": "2026-12-05",
-   "saglik_tarihi": "2026-12-14",
+   "saglik_tarihi": "2026-12-17",
    "guncellenme": "2026-12-17",
    "detay_okundu": "2026-12-05",
    "detay_surum": 6,
@@ -13895,7 +13896,7 @@
    "kaynak_url": "https://www.maximum.com.tr/kampanyalar/korkmazda-taksit-firsati",
    "durum": "aktif",
    "eklenme": "2026-12-05",
-   "saglik_tarihi": "2026-12-14",
+   "saglik_tarihi": "2026-12-17",
    "guncellenme": "2026-12-17",
    "detay_okundu": "2026-12-05",
    "detay_surum": 6,
@@ -15459,7 +15460,7 @@
    "kaynak_url": "https://www.maximum.com.tr/kampanyalar/samsung-comda-secili-klimalarda-indirim",
    "durum": "aktif",
    "eklenme": "2026-12-05",
-   "saglik_tarihi": "2026-12-14",
+   "saglik_tarihi": "2026-12-17",
    "guncellenme": "2026-12-17",
    "detay_okundu": "2026-12-05",
    "detay_surum": 6,
@@ -15773,7 +15774,7 @@
    "kaynak_url": "https://www.maximum.com.tr/kampanyalar/gap-maxipuan-kampanyasi",
    "durum": "aktif",
    "eklenme": "2026-12-04",
-   "saglik_tarihi": "2026-12-14",
+   "saglik_tarihi": "2026-12-17",
    "guncellenme": "2026-12-17",
    "detay_okundu": "2026-12-04",
    "detay_surum": 6,
@@ -15812,7 +15813,7 @@
    "kaynak_url": "https://www.maximum.com.tr/kampanyalar/yurt-disi-alisverisinize-maxipuan-firsati",
    "durum": "aktif",
    "eklenme": "2026-12-05",
-   "saglik_tarihi": "2026-12-14",
+   "saglik_tarihi": "2026-12-17",
    "guncellenme": "2026-12-17",
    "detay_okundu": "2026-12-05",
    "detay_surum": 6,
@@ -15851,7 +15852,7 @@
    "kaynak_url": "https://www.maximum.com.tr/kampanyalar/lastikcimcomda-pesin-fiyatina-taksit-firsati",
    "durum": "aktif",
    "eklenme": "2026-12-05",
-   "saglik_tarihi": "2026-12-14",
+   "saglik_tarihi": "2026-12-17",
    "guncellenme": "2026-12-17",
    "detay_okundu": "2026-12-05",
    "detay_surum": 6,
@@ -15929,7 +15930,7 @@
    "kaynak_url": "https://www.maximum.com.tr/kampanyalar/elektrikli-sarj-istasyonlari-harcamalariniza-maxipuan-kampanyasi",
    "durum": "aktif",
    "eklenme": "2026-12-05",
-   "saglik_tarihi": "2026-12-14",
+   "saglik_tarihi": "2026-12-17",
    "guncellenme": "2026-12-17",
    "detay_okundu": "2026-12-05",
    "detay_surum": 6,
@@ -15968,7 +15969,7 @@
    "kaynak_url": "https://www.maximum.com.tr/kampanyalar/pirellide-taksit-firsati",
    "durum": "aktif",
    "eklenme": "2026-12-08",
-   "saglik_tarihi": "2026-12-14",
+   "saglik_tarihi": "2026-12-17",
    "guncellenme": "2026-12-17",
    "detay_okundu": "2026-12-08",
    "detay_surum": 6,
@@ -16007,7 +16008,7 @@
    "kaynak_url": "https://www.maximum.com.tr/kampanyalar/vaillantta-taksit-firsati",
    "durum": "aktif",
    "eklenme": "2026-12-08",
-   "saglik_tarihi": "2026-12-14",
+   "saglik_tarihi": "2026-12-17",
    "guncellenme": "2026-12-17",
    "detay_okundu": "2026-12-08",
    "detay_surum": 6,
@@ -16046,7 +16047,7 @@
    "kaynak_url": "https://www.maximum.com.tr/kampanyalar/mielede-ilave-taksit-ayricaligi",
    "durum": "aktif",
    "eklenme": "2026-12-08",
-   "saglik_tarihi": "2026-12-14",
+   "saglik_tarihi": "2026-12-17",
    "guncellenme": "2026-12-17",
    "detay_okundu": "2026-12-08",
    "detay_surum": 6,
@@ -16085,7 +16086,7 @@
    "kaynak_url": "https://www.maximum.com.tr/kampanyalar/europcardan-arac-kiralamada-indirim-ve-taksit-firsati",
    "durum": "aktif",
    "eklenme": "2026-12-08",
-   "saglik_tarihi": "2026-12-14",
+   "saglik_tarihi": "2026-12-17",
    "guncellenme": "2026-12-17",
    "detay_okundu": "2026-12-08",
    "detay_surum": 6,
@@ -16163,7 +16164,7 @@
    "kaynak_url": "https://www.maximum.com.tr/kampanyalar/mac-oneda-maxipuan",
    "durum": "aktif",
    "eklenme": "2026-12-08",
-   "saglik_tarihi": "2026-12-14",
+   "saglik_tarihi": "2026-12-17",
    "guncellenme": "2026-12-17",
    "detay_okundu": "2026-12-08",
    "detay_surum": 6,
@@ -16202,7 +16203,7 @@
    "kaynak_url": "https://www.maximum.com.tr/kampanyalar/samsungcomda-secili-beyaz-esyalarda-indirim-firsati",
    "durum": "aktif",
    "eklenme": "2026-12-08",
-   "saglik_tarihi": "2026-12-14",
+   "saglik_tarihi": "2026-12-17",
    "guncellenme": "2026-12-17",
    "detay_okundu": "2026-12-08",
    "detay_surum": 6,
@@ -16242,9 +16243,9 @@
    "dahil_kartlar": [],
    "haric_kartlar": [],
    "kaynak_url": "https://www.maximum.com.tr/kampanyalar/macfitte-maxipuan",
-   "durum": "aktif",
+   "durum": "kaldirildi",
    "eklenme": "2026-12-08",
-   "saglik_tarihi": "2026-12-14",
+   "saglik_tarihi": "2026-12-17",
    "guncellenme": "2026-12-17",
    "detay_okundu": "2026-12-08",
    "detay_surum": 6,
@@ -16283,16 +16284,17 @@
    "durum": "aktif",
    "eklenme": "2026-12-17",
    "guncellenme": "2026-12-17",
-   "banka_kategori": "Mobilya-Dekorasyon",
    "detay_okundu": "2026-12-17",
    "detay_surum": 6,
+   "banka_kategori": "Mobilya-Dekorasyon",
    "butce": "ev",
    "yurtdisi": false,
    "kitle": "genel",
    "kazanc_orani": null,
    "raf": "akis",
    "marka_anahtari": "bellamaison",
-   "skor": 12.0
+   "skor": 12.0,
+   "saglik_tarihi": "2026-12-17"
   },
   {
    "id": "maximum-euroleague-mac-biletlerine-bubilette-indirim-firsati",
@@ -16320,7 +16322,7 @@
    "kaynak_url": "https://www.maximum.com.tr/kampanyalar/euroleague-mac-biletlerine-bubilette-indirim-firsati",
    "durum": "aktif",
    "eklenme": "2026-11-17",
-   "saglik_tarihi": "2026-12-14",
+   "saglik_tarihi": "2026-12-17",
    "guncellenme": "2026-12-17",
    "detay_okundu": "2026-11-23",
    "detay_surum": 6,
@@ -16357,9 +16359,9 @@
    "dahil_kartlar": [],
    "haric_kartlar": [],
    "kaynak_url": "https://www.maximum.com.tr/kampanyalar/penguen-kitabevinde-taksit-firsati ",
-   "durum": "aktif",
+   "durum": "kaldirildi",
    "eklenme": "2026-11-17",
-   "saglik_tarihi": "2026-12-14",
+   "saglik_tarihi": "2026-12-17",
    "guncellenme": "2026-12-17",
    "butce": "okul",
    "yurtdisi": false,
@@ -16395,7 +16397,7 @@
    "kaynak_url": "https://www.maximum.com.tr/kampanyalar/alive-sports-areada-10-indirim-ayricaligi",
    "durum": "aktif",
    "eklenme": "2026-11-17",
-   "saglik_tarihi": "2026-12-14",
+   "saglik_tarihi": "2026-12-17",
    "guncellenme": "2026-12-17",
    "detay_okundu": "2026-11-23",
    "detay_surum": 6,
@@ -16434,7 +16436,7 @@
    "kaynak_url": "https://www.maximum.com.tr/kampanyalar/in-street-magazalarinda-pesin-fiyatina-taksit-firsati",
    "durum": "aktif",
    "eklenme": "2026-11-17",
-   "saglik_tarihi": "2026-12-14",
+   "saglik_tarihi": "2026-12-17",
    "guncellenme": "2026-12-17",
    "detay_okundu": "2026-11-23",
    "detay_surum": 6,
@@ -16473,7 +16475,7 @@
    "kaynak_url": "https://www.maximum.com.tr/kampanyalar/decathlonda-taksit-firsati",
    "durum": "aktif",
    "eklenme": "2026-11-17",
-   "saglik_tarihi": "2026-12-14",
+   "saglik_tarihi": "2026-12-17",
    "guncellenme": "2026-12-17",
    "detay_okundu": "2026-11-23",
    "detay_surum": 6,
@@ -16512,7 +16514,7 @@
    "kaynak_url": "https://www.maximum.com.tr/kampanyalar/desada-pesin-fiyatina-taksit-firsati",
    "durum": "aktif",
    "eklenme": "2026-11-17",
-   "saglik_tarihi": "2026-12-14",
+   "saglik_tarihi": "2026-12-17",
    "guncellenme": "2026-12-17",
    "detay_okundu": "2026-11-23",
    "detay_surum": 6,
@@ -16551,7 +16553,7 @@
    "kaynak_url": "https://www.maximum.com.tr/kampanyalar/jimmy-key-de-taksit-firsati",
    "durum": "aktif",
    "eklenme": "2026-11-17",
-   "saglik_tarihi": "2026-12-14",
+   "saglik_tarihi": "2026-12-17",
    "guncellenme": "2026-12-17",
    "detay_okundu": "2026-11-23",
    "detay_surum": 6,
@@ -17645,7 +17647,7 @@
    "kaynak_url": "https://www.maximum.com.tr/kampanyalar/shark-ninja-da-maxipuan",
    "durum": "aktif",
    "eklenme": "2026-12-04",
-   "saglik_tarihi": "2026-12-13",
+   "saglik_tarihi": "2026-12-17",
    "guncellenme": "2026-12-17",
    "detay_okundu": "2026-12-04",
    "detay_surum": 6,
@@ -17723,7 +17725,7 @@
    "kaynak_url": "https://www.maximum.com.tr/kampanyalar/sandroda-indirim-firsati",
    "durum": "aktif",
    "eklenme": "2026-12-11",
-   "saglik_tarihi": "2026-12-13",
+   "saglik_tarihi": "2026-12-17",
    "guncellenme": "2026-12-17",
    "detay_okundu": "2026-12-11",
    "detay_surum": 6,
@@ -17801,7 +17803,7 @@
    "kaynak_url": "https://www.maximum.com.tr/kampanyalar/under-armourda-maxipuan-firsati",
    "durum": "aktif",
    "eklenme": "2026-12-03",
-   "saglik_tarihi": "2026-12-13",
+   "saglik_tarihi": "2026-12-17",
    "guncellenme": "2026-12-17",
    "detay_okundu": "2026-12-03",
    "detay_surum": 6,
@@ -17840,7 +17842,7 @@
    "kaynak_url": "https://www.maximum.com.tr/kampanyalar/flying-tiger-da-maxipuan-firsati",
    "durum": "aktif",
    "eklenme": "2026-12-05",
-   "saglik_tarihi": "2026-12-13",
+   "saglik_tarihi": "2026-12-17",
    "guncellenme": "2026-12-17",
    "detay_okundu": "2026-12-05",
    "detay_surum": 6,
@@ -17879,7 +17881,7 @@
    "kaynak_url": "https://www.maximum.com.tr/kampanyalar/adana-01-burda-avmde-maxipuan-kazanma-firsati",
    "durum": "aktif",
    "eklenme": "2026-11-17",
-   "saglik_tarihi": "2026-12-13",
+   "saglik_tarihi": "2026-12-17",
    "guncellenme": "2026-12-17",
    "detay_okundu": "2026-11-23",
    "detay_surum": 6,
@@ -17918,7 +17920,7 @@
    "kaynak_url": "https://www.maximum.com.tr/kampanyalar/euroleague-mac-biletlerine-passoda-indirim-firsati",
    "durum": "aktif",
    "eklenme": "2026-11-17",
-   "saglik_tarihi": "2026-12-13",
+   "saglik_tarihi": "2026-12-17",
    "guncellenme": "2026-12-17",
    "detay_okundu": "2026-11-23",
    "detay_surum": 6,
@@ -17957,7 +17959,7 @@
    "kaynak_url": "https://www.maximum.com.tr/kampanyalar/pull-bearde-taksit-firsati",
    "durum": "aktif",
    "eklenme": "2026-11-17",
-   "saglik_tarihi": "2026-12-13",
+   "saglik_tarihi": "2026-12-17",
    "guncellenme": "2026-12-17",
    "detay_okundu": "2026-11-23",
    "detay_surum": 6,
@@ -17996,7 +17998,7 @@
    "kaynak_url": "https://www.maximum.com.tr/kampanyalar/bershka-magazalarinda-vade-farksiz-taksit-firsati",
    "durum": "aktif",
    "eklenme": "2026-11-17",
-   "saglik_tarihi": "2026-12-13",
+   "saglik_tarihi": "2026-12-17",
    "guncellenme": "2026-12-17",
    "detay_okundu": "2026-11-23",
    "detay_surum": 6,
@@ -18035,7 +18037,7 @@
    "kaynak_url": "https://www.maximum.com.tr/kampanyalar/oysho-magazalarinda-vade-farksiz-taksit-firsati",
    "durum": "aktif",
    "eklenme": "2026-11-17",
-   "saglik_tarihi": "2026-12-10",
+   "saglik_tarihi": "2026-12-17",
    "guncellenme": "2026-12-17",
    "detay_okundu": "2026-11-23",
    "detay_surum": 6,
@@ -20357,8 +20359,8 @@
    "kaynak_url": "https://www.worldcard.com.tr/kampanyalar/chippin-arcelik-islemlerinde-750-tl-ye-varan-worldpuan-firsati-aralik",
    "durum": "aktif",
    "eklenme": "2026-12-17",
+   "saglik_tarihi": "2026-12-17",
    "guncellenme": "2026-12-17",
-   "banka_kategori": null,
    "detay_okundu": "2026-12-17",
    "detay_surum": 6,
    "butce": "ev",
@@ -20367,8 +20369,7 @@
    "kazanc_orani": null,
    "raf": "akis",
    "marka_anahtari": "arçelik",
-   "skor": 15.0,
-   "saglik_tarihi": "2026-12-17"
+   "skor": 15.0
   },
   {
    "id": "world-kasko-sigortasinda-50ye-varan-ozel-indirimlere-ek-kasko-tutarinin-10u-kadar-worldpuan-hediye-aralik",
@@ -21315,8 +21316,8 @@
    "kaynak_url": "https://www.worldcard.com.tr/kampanyalar/chippin-beko-islemlerinde-750-tl-ye-varan-worldpuan-firsati-aralik-2026",
    "durum": "aktif",
    "eklenme": "2026-12-17",
+   "saglik_tarihi": "2026-12-17",
    "guncellenme": "2026-12-17",
-   "banka_kategori": null,
    "detay_okundu": "2026-12-17",
    "detay_surum": 6,
    "butce": "ev",
@@ -21325,8 +21326,7 @@
    "kazanc_orani": null,
    "raf": "akis",
    "marka_anahtari": "beko",
-   "skor": 15.0,
-   "saglik_tarihi": "2026-12-17"
+   "skor": 15.0
   },
   {
    "id": "world-worldun-35-yilina-ozel-cift-geyik-karaca-1035-tl-worldpuan-ustelik-4-taksit-aralik",
@@ -34534,8 +34534,8 @@
     "Migros"
    ],
    "baslik": "Money ile %60'a varan indirim",
-   "ozet": "Migros Sanal Market'te şu an 2.380 üründe Money'e özel indirimli fiyat var.",
-   "detay_metni": "Migros Sanal Market'te şu an 2.380 üründe Money'e özel indirimli fiyat var. 482 üründe indirim %40 ve üzeri. Ürünler ve fiyatlar Migros'un sayfasında; liste her gün değişir.",
+   "ozet": "Migros Sanal Market'te şu an 2.399 üründe Money'e özel indirimli fiyat var.",
+   "detay_metni": "Migros Sanal Market'te şu an 2.399 üründe Money'e özel indirimli fiyat var. 488 üründe indirim %40 ve üzeri. Ürünler ve fiyatlar Migros'un sayfasında; liste her gün değişir.",
    "kazanc": {
     "deger": 60.0,
     "birim": "yuzde"
@@ -34570,9 +34570,9 @@
    "magazalar": [
     "Migros"
    ],
-   "baslik": "Çoklu İndirim Kampanyaları ve Hediyeli Ürünler · 164 ürün",
-   "ozet": "Migros Sanal Market'te şu an 164 üründe 2 al 1 öde, 3 al 2 öde ya da hediye var.",
-   "detay_metni": "Migros Sanal Market'te şu an 164 üründe 2 al 1 öde, 3 al 2 öde ya da hediye var. Ürünler ve fiyatlar Migros'un sayfasında; liste her gün değişir.",
+   "baslik": "Çoklu İndirim Kampanyaları ve Hediyeli Ürünler · 167 ürün",
+   "ozet": "Migros Sanal Market'te şu an 167 üründe 2 al 1 öde, 3 al 2 öde ya da hediye var.",
+   "detay_metni": "Migros Sanal Market'te şu an 167 üründe 2 al 1 öde, 3 al 2 öde ya da hediye var. Ürünler ve fiyatlar Migros'un sayfasında; liste her gün değişir.",
    "kazanc": {
     "deger": null,
     "birim": null
@@ -34607,9 +34607,9 @@
    "magazalar": [
     "Migros"
    ],
-   "baslik": "Migroskop Ürünleri ve Fırsatları · 1.951 ürün",
-   "ozet": "Migros Sanal Market'te şu an 1.951 üründe Migroskop fırsatı var.",
-   "detay_metni": "Migros Sanal Market'te şu an 1.951 üründe Migroskop fırsatı var. Ürünler ve fiyatlar Migros'un sayfasında; liste her gün değişir.",
+   "baslik": "Migroskop Ürünleri ve Fırsatları · 1.970 ürün",
+   "ozet": "Migros Sanal Market'te şu an 1.970 üründe Migroskop fırsatı var.",
+   "detay_metni": "Migros Sanal Market'te şu an 1.970 üründe Migroskop fırsatı var. Ürünler ve fiyatlar Migros'un sayfasında; liste her gün değişir.",
    "kazanc": {
     "deger": null,
     "birim": null
@@ -34644,9 +34644,9 @@
    "magazalar": [
     "Migros"
    ],
-   "baslik": "Tüm İndirimli Ürünler · 3.500 ürün",
-   "ozet": "Migros Sanal Market'te şu an 3.500 üründe indirim var.",
-   "detay_metni": "Migros Sanal Market'te şu an 3.500 üründe indirim var. Ürünler ve fiyatlar Migros'un sayfasında; liste her gün değişir.",
+   "baslik": "Tüm İndirimli Ürünler · 3.525 ürün",
+   "ozet": "Migros Sanal Market'te şu an 3.525 üründe indirim var.",
+   "detay_metni": "Migros Sanal Market'te şu an 3.525 üründe indirim var. Ürünler ve fiyatlar Migros'un sayfasında; liste her gün değişir.",
    "kazanc": {
     "deger": null,
     "birim": null
@@ -34671,6 +34671,43 @@
    "skor": 0.0
   },
   {
+   "id": "migros-yeni-yil-icin-oyunlarda-indirimler-l-bbcd698",
+   "program": "migros",
+   "kaynak_turu": "market",
+   "bankalar": [],
+   "tur": "diger",
+   "kategori": "market",
+   "marka": null,
+   "magazalar": [
+    "Migros"
+   ],
+   "baslik": "Yeni Yıl için Oyunlarda İndirimler!",
+   "ozet": "Monopoly, Uno ve Diğer Oyunlarda İndirim.",
+   "detay_metni": "3-21 Aralık tarihleri arasında Monopoly, Uno ve Diğer Oyunlarda İndirim geçerlidir. Ürünler mağaza stoklarıyla sınırlıdır. Ürün stoklarının anlık değişkenlik göstermesi nedeniyle siparişinizde tedarik edilemeyen ürünler bulunabilir. Bu durumda, kampanya koşullarını sağladığınız ölçüde indirimden faydalanabilirsiniz. Satın almış olduğunuz ürün/ürünlerde iade talebinde bulunduğunuzda; sipariş içerisinde yararlanmış olduğunuz kampanya koşullarına uygun olarak indirim tutarı, iadesi talep edilen ürünlere bedeli oranında yansıtılacak olup iade ettiğiniz üründen söz konusu indirim tutarı düşülerek ücret iadesi gerçekleştirilecektir.",
+   "kazanc": {
+    "deger": null,
+    "birim": null
+   },
+   "min_harcama_tl": null,
+   "baslangic": "2026-12-03",
+   "bitis": "2026-12-21",
+   "katilim_gerekli": false,
+   "katilim_kanali": null,
+   "dahil_kartlar": [],
+   "haric_kartlar": [],
+   "kaynak_url": "https://www.migros.com.tr/yeni-yil-icin-oyunlarda-indirimler-l-bbcd698",
+   "durum": "aktif",
+   "eklenme": "2026-12-12",
+   "guncellenme": "2026-12-17",
+   "butce": "mutfak",
+   "yurtdisi": false,
+   "kitle": "genel",
+   "kazanc_orani": null,
+   "raf": "ayricalik",
+   "marka_anahtari": "migros",
+   "skor": 2.5
+  },
+  {
    "id": "migros-kacirilmayacak-firsat-l-bbcd70b",
    "program": "migros",
    "kaynak_turu": "market",
@@ -34682,7 +34719,7 @@
     "Migros"
    ],
    "baslik": "Kaçırılmayacak Fırsat!",
-   "ozet": "17-18 Aralık tarihlerinde 500 TL ve üzeri sepette Migros Ayçiçek Yağı 5 L 349 TL kampanyası uygulanacaktır.",
+   "ozet": "500 TL ve üzeri sepette Migros Ayçiçek Yağı 5 L 349 TL.",
    "detay_metni": "17-18 Aralık tarihlerinde 500 TL ve üzeri sepette Migros Ayçiçek Yağı 5 L 349 TL kampanyası uygulanacaktır. Kampanyadan faydalanmak için belirtilen minimum sepet tutarının sağlanması gerekmektedir. Bu kampanyadan Migros Sanal Market’te bir müşteri maksimum 2 kez faydalanabilir. Kampanya Money ile yapılan her 500 TL‘lik alışverişe geçerlidir. Her 500 TL’lik alışverişte kampanyalı üründen bir tane alınabilir. Kampanyada Yılbaşı Sepetleri, elektrikli ve elektronik ürünler, müşteri poşetleri ve yeniden satış amaçlı toplu satın alımlar kampanya harcama kotasına dahil değildir. Money kullanılarak yapılan ödemelerde Money tutarı kampanya harcama kotasına dahil değildir. Bu kampanya başka bir kampanya ile birleştirilemez. Ürünler mağaza stoklarıyla sınırlıdır. Ürün stoklarının anlık değişkenlik göstermesi nedeniyle siparişinizde tedarik edilemeyen ürünler bulunabilir. Bu durumda, kampanya koşullarını sağladığınız ölçüde indirimden faydalanabilirsiniz. Satın almış olduğunuz ürün/ürünlerde iade talebinde bulunduğunuzda; sipariş içerisinde yararlanmış olduğunuz kampanya koşullarına uygun olarak indirim tutarı, iadesi talep edilen ürünlere bedeli oranında yansıtılacak olup iade ettiğiniz üründen söz konusu indirim tutarı düşülerek ücret iadesi gerçekleştirilecektir.",
    "kazanc": {
     "deger": null,
@@ -34719,7 +34756,7 @@
     "Migros"
    ],
    "baslik": "Kent Stevia Tatlandırıcı Çeşitlerinde %30 İndirim",
-   "ozet": "16-31 Aralık tarihleri arasında seçili Kent Stevia Tatlandırıcı çeşitlerinde Migros Sanal Market ve Migros Hemen'e özel %30 indirim…",
+   "ozet": "Seçili Kent Stevia Tatlandırıcı çeşitlerinde Migros Sanal Market ve Migros Hemen'e özel %30 indirim.",
    "detay_metni": "16-31 Aralık tarihleri arasında seçili Kent Stevia Tatlandırıcı çeşitlerinde Migros Sanal Market ve Migros Hemen'e özel %30 indirim kampanyası uygulanacaktır. İndirim sepette düşecektir. Ürünler mağaza stoklarıyla sınırlıdır. Ürün stoklarının anlık değişkenlik göstermesi nedeniyle siparişinizde tedarik edilemeyen ürünler bulunabilir. Bu durumda, kampanya koşullarını sağladığınız ölçüde indirimden faydalanabilirsiniz. Satın almış olduğunuz ürün/ürünlerde iade talebinde bulunduğunuzda; sipariş içerisinde yararlanmış olduğunuz kampanya koşullarına uygun olarak indirim tutarı, iadesi talep edilen ürünlere bedeli oranında yansıtılacak olup iade ettiğiniz üründen söz konusu indirim tutarı düşülerek ücret iadesi gerçekleştirilecektir. Kampanya, Money özellikli Yat Kart ve Otel-Restoran Kartlarında geçerli değildir.",
    "kazanc": {
     "deger": 30.0,
@@ -34756,7 +34793,7 @@
     "Migros"
    ],
    "baslik": "Yetişen Alıyor!",
-   "ozet": "16-18 Aralık tarihleri arasında Seçili Ürünlerde İndirim kampanyası geçerlidir.",
+   "ozet": "Yetişen Alıyor!",
    "detay_metni": "16-18 Aralık tarihleri arasında Seçili Ürünlerde İndirim kampanyası geçerlidir. Ürünler mağaza stoklarıyla sınırlıdır. Ürün stoklarının anlık değişkenlik göstermesi nedeniyle siparişinizde tedarik edilemeyen ürünler bulunabilir. Bu durumda, kampanya koşullarını sağladığınız ölçüde indirimden faydalanabilirsiniz. Satın almış olduğunuz ürün/ürünlerde iade talebinde bulunduğunuzda; sipariş içerisinde yararlanmış olduğunuz kampanya koşullarına uygun olarak indirim tutarı, iadesi talep edilen ürünlere bedeli oranında yansıtılacak olup iade ettiğiniz üründen söz konusu indirim tutarı düşülerek ücret iadesi gerçekleştirilecektir.",
    "kazanc": {
     "deger": null,
@@ -34793,7 +34830,7 @@
     "Migros"
    ],
    "baslik": "2 Öde, 1'i Money Hediye",
-   "ozet": "Kampanya, 16 – 17 Aralık 2026 tarihleri arasında Migros, 5M Migros, Migros Jet, Macrocenter, Macrocenter S, Macrocenter Kiosk…",
+   "ozet": "Tahıllı Gevrek ürünlerinde aynı ürünün ikincisinin fiyatı Money olarak hediye edilir.",
    "detay_metni": "Kampanya, 16 – 17 Aralık 2026 tarihleri arasında Migros, 5M Migros, Migros Jet, Macrocenter, Macrocenter S, Macrocenter Kiosk mağazalarından, Migros Sanal Market, Migros Hemen, Macroonline'dan kayıtlı Money veya Money Bonus kredi kartı ile yapılacak alışverişlerde geçerlidir. Mjet PO 7/24 mağazalarında kampanya geçerli değildir. Kampanya kapsamında Tahıllı Gevrek ürünlerinde aynı ürünün ikincisinin fiyatı Money olarak hediye edilecektir. Kampanyaya Migroskop ürünleri ve Migros markalı ürünler dahil değildir. Kampanyadan faydalanmak için aynı üründen 2 adet satın alınması gerekmektedir. Her müşteri kampanyadan en fazla 5.000 Money kazanabilir. Ürünler stoklarla sınırlıdır. Kampanyada hak edilen Money'ler aynı gün içerisinde hesaba tanımlanacaktır. Teknik nedenler ile yüklenmeyen Money'ler 2 gün içerisinde hesaba tanımlanacaktır. İleri tarihli verilen Sanal Market siparişlerindeki iade Money yüklenmesi, sipariş tesliminden sonra yansıyacaktır. Kazanılan Moneyler 31 Ocak 2027'ye kadar Migros, 5M Migros, Macrocenter, Migros Jet mağazalarında, Migros Hemen, Mion, Mion Online, Petimo Online ve Sanal Market ve Migros Yemek te kullanılabilecektir. Kampanya Money özellikli Yat Kart ve Otel - Restoran Kartlarında geçerli değildir. Eksik veya yanlış kişisel bilgi paylaşılmış Money Kartlar kampanyaya dahil değildir. Kampanya hakkında detaylı bilgiyi Migros mobil uygulaması üzerinden, www.money.com.tr web sitesinden veya 0850 200 40 00 Migros Çağrı merkezinden öğrenebilirsiniz.",
    "kazanc": {
     "deger": null,
@@ -34830,7 +34867,7 @@
     "Migros"
    ],
    "baslik": "Devam Sütlerinde 2 Öde Biri Money İade!",
-   "ozet": "Kampanya, 16 – 17 Aralık 2026 tarihleri arasında Migros, 5M Migros, Migros Jet mağazalarından, Migros Sanal Market ve Migros Hemen'den…",
+   "ozet": "Aptamil, Bebelac, Bebelac Gold, SMA markalı Devam Süt ürünlerinde aynı ürünün ikincisinin fiyatı Money olarak hediye edilir.",
    "detay_metni": "Kampanya, 16 – 17 Aralık 2026 tarihleri arasında Migros, 5M Migros, Migros Jet mağazalarından, Migros Sanal Market ve Migros Hemen'den kayıtlı Money veya Money Bonus kredi kartı ile yapılacak alışverişlerde geçerlidir. Mjet PO 7/24 mağazalarında kampanya geçerli değildir. Kampanya kapsamında Aptamil, Bebelac, Bebelac Gold, SMA markalı Devam Süt ürünlerinde aynı ürünün ikincisinin fiyatı Money olarak hediye edilecektir. Kampanyaya Migroskop ürünleri ve 1 numaralı ürünler dahil değildir. Kampanyadan faydalanmak için aynı üründen 2 adet satın alınması gerekmektedir. Her müşteri kampanyadan en fazla 5.000 Money kazanabilir. Ürünler stoklarla sınırlıdır. Kampanyada hak edilen Money'ler aynı gün içerisinde hesaba tanımlanacaktır. Teknik nedenler ile yüklenmeyen Money'ler 2 gün içerisinde hesaba tanımlanacaktır. İleri tarihli verilen Sanal Market siparişlerindeki iade Money yüklenmesi, sipariş tesliminden sonra yansıyacaktır. Kazanılan Moneyler 31 Ocak 2027'ye kadar Migros, 5M Migros, Macrocenter, Migros Jet mağazalarında, Migros Hemen, Mion, Mion Online, Petimo Online ve Sanal Market ve Migros Yemek te kullanılabilecektir. Kampanya Money özellikli Yat Kart ve Otel - Restoran Kartlarında geçerli değildir. Eksik veya yanlış kişisel bilgi paylaşılmış Money Kartlar kampanyaya dahil değildir. Kampanya hakkında detaylı bilgiyi Migros mobil uygulaması üzerinden, www.money.com.tr web sitesinden veya 0850 200 40 00 Migros Çağrı merkezinden öğrenebilirsiniz.",
    "kazanc": {
     "deger": null,
@@ -34856,43 +34893,6 @@
    "skor": 2.5
   },
   {
-   "id": "migros-yeni-yil-icin-oyunlarda-indirimler-l-bbcd698",
-   "program": "migros",
-   "kaynak_turu": "market",
-   "bankalar": [],
-   "tur": "diger",
-   "kategori": "market",
-   "marka": null,
-   "magazalar": [
-    "Migros"
-   ],
-   "baslik": "Yeni Yıl için Oyunlarda İndirimler!",
-   "ozet": "3-21 Aralık tarihleri arasında Monopoly, Uno ve Diğer Oyunlarda İndirim geçerlidir.",
-   "detay_metni": "3-21 Aralık tarihleri arasında Monopoly, Uno ve Diğer Oyunlarda İndirim geçerlidir. Ürünler mağaza stoklarıyla sınırlıdır. Ürün stoklarının anlık değişkenlik göstermesi nedeniyle siparişinizde tedarik edilemeyen ürünler bulunabilir. Bu durumda, kampanya koşullarını sağladığınız ölçüde indirimden faydalanabilirsiniz. Satın almış olduğunuz ürün/ürünlerde iade talebinde bulunduğunuzda; sipariş içerisinde yararlanmış olduğunuz kampanya koşullarına uygun olarak indirim tutarı, iadesi talep edilen ürünlere bedeli oranında yansıtılacak olup iade ettiğiniz üründen söz konusu indirim tutarı düşülerek ücret iadesi gerçekleştirilecektir.",
-   "kazanc": {
-    "deger": null,
-    "birim": null
-   },
-   "min_harcama_tl": null,
-   "baslangic": "2026-12-03",
-   "bitis": "2026-12-21",
-   "katilim_gerekli": false,
-   "katilim_kanali": null,
-   "dahil_kartlar": [],
-   "haric_kartlar": [],
-   "kaynak_url": "https://www.migros.com.tr/yeni-yil-icin-oyunlarda-indirimler-l-bbcd698",
-   "durum": "aktif",
-   "eklenme": "2026-12-12",
-   "guncellenme": "2026-12-17",
-   "butce": "mutfak",
-   "yurtdisi": false,
-   "kitle": "genel",
-   "kazanc_orani": null,
-   "raf": "ayricalik",
-   "marka_anahtari": "migros",
-   "skor": 2.5
-  },
-  {
    "id": "migros-sec-al-firsatlari-l-bbcd69d",
    "program": "migros",
    "kaynak_turu": "market",
@@ -34904,7 +34904,7 @@
     "Migros"
    ],
    "baslik": "Seç Al Fırsatları",
-   "ozet": "14-24 Aralık 2026 tarihleri arasında 50 TL ve üzeri alışverişlerde farklı ürünlerde farklı indirim oranları uygulanacaktır.",
+   "ozet": "50 TL ve üzeri alışverişlerde farklı ürünlerde farklı indirim oranları uygulanacaktır.",
    "detay_metni": "14-24 Aralık 2026 tarihleri arasında 50 TL ve üzeri alışverişlerde farklı ürünlerde farklı indirim oranları uygulanacaktır. Kampanyadan faydalanabilmek için kampanyalı ürünler haricinde 50 TL'lik sepet oluşturman gerekmektedir. Her 50 TL'lik siparişte seç al kampanyası geçerli olacaktır. Kampanya Money ve Money Bonus ile yapılacak siparişlerde geçerlidir. İndirim sepette düşecektir. Kampanyalı ürünler mağaza stoklarıyla sınırlıdır. Ürünler dönemsel olarak değişmektedir. Ürün stoklarının anlık değişkenlik göstermesi nedeniyle siparişinizde tedarik edilemeyen ürünler bulunabilir. Bu durumunda, kampanya koşullarını sağladığınız ölçüde indirimden faydalanabilirsiniz. Satın almış olduğunuz ürün/ürünlerde iade talebinde bulunduğunuzda; sipariş içerisinde yararlanmış olduğunuz kampanya koşullarına uygun olarak indirim tutarı, iadesi talep edilen ürünlere bedeli oranında yansıtılacak olup iade ettiğiniz üründen söz konusu indirim tutarı düşülerek ücret iadesi gerçekleştirilecektir.",
    "kazanc": {
     "deger": null,
@@ -34941,7 +34941,7 @@
     "Migros"
    ],
    "baslik": "Uzman Kasap Köftelerde 3 Al 2 Öde",
-   "ozet": "14-20 Aralık tarihleri arasında Uzman Kasap Köftelerde 3 Al 2 Öde kampanyası uygulanacaktır.",
+   "ozet": "Uzman Kasap Köftelerde 3 Al 2 Öde.",
    "detay_metni": "14-20 Aralık tarihleri arasında Uzman Kasap Köftelerde 3 Al 2 Öde kampanyası uygulanacaktır. Kampanyadan faydalanmak için sepete listede yer alan ürünlerden 3 adet eklenmesi gerekmektedir. Farklı satış fiyatına sahip ürünler sepete eklendiğinde indirim sepetteki en düşük fiyatlı ürüne uygulanacaktır. Ürünler mağaza stoklarıyla sınırlıdır. Ürün stoklarının anlık değişkenlik göstermesi nedeniyle siparişinizde tedarik edilemeyen ürünler bulunabilir. Bu durumda, kampanya koşullarını sağladığınız ölçüde indirimden faydalanabilirsiniz. Satın almış olduğunuz ürün/ürünlerde iade talebinde bulunduğunuzda; sipariş içerisinde yararlanmış olduğunuz kampanya koşullarına uygun olarak indirim tutarı, iadesi talep edilen ürünlere bedeli oranında yansıtılacak olup iade ettiğiniz üründen söz konusu indirim tutarı düşülerek ücret iadesi gerçekleştirilecektir. Kampanyadaki indirim farklı ürünler alındığında sepetteki en düşük fiyatlı ürüne uygulanacaktır.",
    "kazanc": {
     "deger": null,
@@ -34978,7 +34978,7 @@
     "Migros"
    ],
    "baslik": "Emek Ayçiçek Yağı 5 L Ürünü!",
-   "ozet": "11-17 Aralık tarihleri arasında Emek Ayçiçek Yağı 5 L İndirimi geçerlidir.",
+   "ozet": "Emek Ayçiçek Yağı 5 L İndirimi.",
    "detay_metni": "11-17 Aralık tarihleri arasında Emek Ayçiçek Yağı 5 L İndirimi geçerlidir. Ürünler mağaza stoklarıyla sınırlıdır. Ürün stoklarının anlık değişkenlik göstermesi nedeniyle siparişinizde tedarik edilemeyen ürünler bulunabilir. Bu durumda, kampanya koşullarını sağladığınız ölçüde indirimden faydalanabilirsiniz. Satın almış olduğunuz ürün/ürünlerde iade talebinde bulunduğunuzda; sipariş içerisinde yararlanmış olduğunuz kampanya koşullarına uygun olarak indirim tutarı, iadesi talep edilen ürünlere bedeli oranında yansıtılacak olup iade ettiğiniz üründen söz konusu indirim tutarı düşülerek ücret iadesi gerçekleştirilecektir.",
    "kazanc": {
     "deger": null,
@@ -35015,7 +35015,7 @@
     "Migros"
    ],
    "baslik": "Seçili Sabunlarda İndirim",
-   "ozet": "11-17 Aralık tarihleri arasında Seçili Sabunlarda İndirim kampanyası geçerlidir.",
+   "ozet": "Seçili Sabunlarda İndirim.",
    "detay_metni": "11-17 Aralık tarihleri arasında Seçili Sabunlarda İndirim kampanyası geçerlidir. Ürünler mağaza stoklarıyla sınırlıdır. Ürün stoklarının anlık değişkenlik göstermesi nedeniyle siparişinizde tedarik edilemeyen ürünler bulunabilir. Bu durumda, kampanya koşullarını sağladığınız ölçüde indirimden faydalanabilirsiniz. Satın almış olduğunuz ürün/ürünlerde iade talebinde bulunduğunuzda; sipariş içerisinde yararlanmış olduğunuz kampanya koşullarına uygun olarak indirim tutarı, iadesi talep edilen ürünlere bedeli oranında yansıtılacak olup iade ettiğiniz üründen söz konusu indirim tutarı düşülerek ücret iadesi gerçekleştirilecektir. Migroskop ürünleri ve ve Migros markalı ürünler hariçtir.",
    "kazanc": {
     "deger": null,
@@ -35052,7 +35052,7 @@
     "Migros"
    ],
    "baslik": "Yılbaşı Sepetleri Migros Sanal Market'te",
-   "ozet": "8-31 Aralık tarihleri arasında Yılbaşı Sepetleri Migros Sanal Market'te geçerlidir.",
+   "ozet": "Yılbaşı Sepetleri Migros Sanal Market'te.",
    "detay_metni": "8-31 Aralık tarihleri arasında Yılbaşı Sepetleri Migros Sanal Market'te geçerlidir. Ürünler mağaza stoklarıyla sınırlıdır. Ürün stoklarının anlık değişkenlik göstermesi nedeniyle siparişinizde tedarik edilemeyen ürünler bulunabilir. Bu durumda, kampanya koşullarını sağladığınız ölçüde indirimden faydalanabilirsiniz. Satın almış olduğunuz ürün/ürünlerde iade talebinde bulunduğunuzda; sipariş içerisinde yararlanmış olduğunuz kampanya koşullarına uygun olarak indirim tutarı, iadesi talep edilen ürünlere bedeli oranında yansıtılacak olup iade ettiğiniz üründen söz konusu indirim tutarı düşülerek ücret iadesi gerçekleştirilecektir. - (7250186 YILBAŞI KIRMIZI KUTU 2026 1.799,95 7250189 YILBAŞI BEYAZ SEPET 2026 2499,95 TL, YILBAŞI YEŞİL SEPET 4999,95 TL)",
    "kazanc": {
     "deger": null,
@@ -35089,7 +35089,7 @@
     "Migros"
    ],
    "baslik": "Haftanın 4'lüsü!",
-   "ozet": "3-21 Aralık tarihleri arasında HAFTANIN 4'LÜSÜ: MİGROS OSMANCIK PİRİNÇ, BULGUR, MERCİMEK VE ZEYTİNYAĞI FİYATLARI geçerlidir.",
+   "ozet": "HAFTANIN 4'LÜSÜ: MİGROS OSMANCIK PİRİNÇ, BULGUR, MERCİMEK VE ZEYTİNYAĞI FİYATLARI.",
    "detay_metni": "3-21 Aralık tarihleri arasında HAFTANIN 4'LÜSÜ: MİGROS OSMANCIK PİRİNÇ, BULGUR, MERCİMEK VE ZEYTİNYAĞI FİYATLARI geçerlidir. Ürünler mağaza stoklarıyla sınırlıdır. Ürün stoklarının anlık değişkenlik göstermesi nedeniyle siparişinizde tedarik edilemeyen ürünler bulunabilir. Bu durumda, kampanya koşullarını sağladığınız ölçüde indirimden faydalanabilirsiniz. Satın almış olduğunuz ürün/ürünlerde iade talebinde bulunduğunuzda; sipariş içerisinde yararlanmış olduğunuz kampanya koşullarına uygun olarak indirim tutarı, iadesi talep edilen ürünlere bedeli oranında yansıtılacak olup iade ettiğiniz üründen söz konusu indirim tutarı düşülerek ücret iadesi gerçekleştirilecektir.",
    "kazanc": {
     "deger": null,
@@ -35115,6 +35115,43 @@
    "skor": 2.5
   },
   {
+   "id": "macrocenter-17-25-aralik-yilbasi-parti-malzemelerinde-3-al-2-ode-l-bbcd70e",
+   "program": "migros",
+   "kaynak_turu": "market",
+   "bankalar": [],
+   "tur": "indirim",
+   "kategori": "market",
+   "marka": null,
+   "magazalar": [
+    "Macrocenter"
+   ],
+   "baslik": "17 - 25 Aralık Yılbaşı Parti Malzemelerinde 3 Al 2 Öde!",
+   "ozet": "Kampanyadan faydalanabilmek için sepete 2 adet ürün eklenmesi gerekmektedir.",
+   "detay_metni": "Kampanyadan faydalanabilmek için sepete 2 adet ürün eklenmesi gerekmektedir. Farklı ürünler birlikte alınabilir. Bu durumda sepetinizdeki daha düşük fiyatlı ürün üzerinden sepette indirim uygulanacaktır. Kampanyalı ürünler mağaza stoklarıyla sınırlıdır. Ürünler dönemsel olarak değişmektedir. Ürün stoklarının anlık değişkenlik göstermesi nedeniyle siparişinizde tedarik edilemeyen ürünler bulunabilir. Bu durumunda, kampanya koşullarını sağladığınız ölçüde indirimden faydalanabilirsiniz. Satın almış olduğunuz ürün/ürünlerde iade talebinde bulunduğunuzda; sipariş içerisinde yararlanmış olduğunuz kampanya koşullarına uygun olarak indirim tutarı, iadesi talep edilen ürünlere bedeli oranında yansıtılacak olup iade ettiğiniz üründen söz konusu indirim tutarı düşülerek ücret iadesi gerçekleştirilecektir.",
+   "kazanc": {
+    "deger": null,
+    "birim": null
+   },
+   "min_harcama_tl": null,
+   "baslangic": "2026-12-17",
+   "bitis": "2026-12-25",
+   "katilim_gerekli": false,
+   "katilim_kanali": null,
+   "dahil_kartlar": [],
+   "haric_kartlar": [],
+   "kaynak_url": "https://www.macrocenter.com.tr/17-25-aralik-yilbasi-parti-malzemelerinde-3-al-2-ode-l-bbcd70e",
+   "durum": "aktif",
+   "eklenme": "2026-12-17",
+   "guncellenme": "2026-12-17",
+   "butce": "mutfak",
+   "yurtdisi": false,
+   "kitle": "genel",
+   "kazanc_orani": null,
+   "raf": "akis",
+   "marka_anahtari": "macrocenter",
+   "skor": 0.0
+  },
+  {
    "id": "macrocenter-17-31-aralik-fropie-granola-cesitlerinde-ayni-urunden-3-al-2-ode-l-bbcd710",
    "program": "migros",
    "kaynak_turu": "market",
@@ -35126,8 +35163,8 @@
     "Macrocenter"
    ],
    "baslik": "17 - 31 Aralık Fropie Granola Çeşitlerinde Aynı Üründen 3 Al 2 Öde!",
-   "ozet": "Listede yer alan ürünlerde geçerlidir.",
-   "detay_metni": null,
+   "ozet": "17 - 31 Aralık Fropie Granola Çeşitlerinde Aynı Üründen 3 Al 2 Öde!",
+   "detay_metni": "Listede yer alan ürünlerde geçerlidir.",
    "kazanc": {
     "deger": null,
     "birim": null
@@ -35163,8 +35200,8 @@
     "Macrocenter"
    ],
    "baslik": "17 - 31 Aralık Yılbaşı Ağaçlarında %20 İndirim!",
-   "ozet": "Listede yer alan ürünlerde geçerlidir.",
-   "detay_metni": null,
+   "ozet": "17 - 31 Aralık Yılbaşı Ağaçlarında %20 İndirim!",
+   "detay_metni": "Listede yer alan ürünlerde geçerlidir.",
    "kazanc": {
     "deger": 20.0,
     "birim": "yuzde"
@@ -35189,43 +35226,6 @@
    "skor": 30.0
   },
   {
-   "id": "macrocenter-17-25-aralik-yilbasi-parti-malzemelerinde-3-al-2-ode-l-bbcd70e",
-   "program": "migros",
-   "kaynak_turu": "market",
-   "bankalar": [],
-   "tur": "indirim",
-   "kategori": "market",
-   "marka": null,
-   "magazalar": [
-    "Macrocenter"
-   ],
-   "baslik": "17 - 25 Aralık Yılbaşı Parti Malzemelerinde 3 Al 2 Öde!",
-   "ozet": "Listede yer alan ürünlerde geçerlidir.",
-   "detay_metni": null,
-   "kazanc": {
-    "deger": null,
-    "birim": null
-   },
-   "min_harcama_tl": null,
-   "baslangic": "2026-12-17",
-   "bitis": "2026-12-25",
-   "katilim_gerekli": false,
-   "katilim_kanali": null,
-   "dahil_kartlar": [],
-   "haric_kartlar": [],
-   "kaynak_url": "https://www.macrocenter.com.tr/17-25-aralik-yilbasi-parti-malzemelerinde-3-al-2-ode-l-bbcd70e",
-   "durum": "aktif",
-   "eklenme": "2026-12-17",
-   "guncellenme": "2026-12-17",
-   "butce": "mutfak",
-   "yurtdisi": false,
-   "kitle": "genel",
-   "kazanc_orani": null,
-   "raf": "akis",
-   "marka_anahtari": "macrocenter",
-   "skor": 0.0
-  },
-  {
    "id": "macrocenter-17-19-aralik-la-charcuteria-urunlerinde-20-indirim-l-bbcd70d",
    "program": "migros",
    "kaynak_turu": "market",
@@ -35237,7 +35237,7 @@
     "Macrocenter"
    ],
    "baslik": "17 - 19 Aralık La Charcuteria Ürünlerinde %20 İndirim!",
-   "ozet": "Listede yer alan ürünlerde geçerlidir.",
+   "ozet": "17 - 19 Aralık La Charcuteria Ürünlerinde %20 İndirim!",
    "detay_metni": "Listede yer alan ürünlerde geçerlidir. İndirim sepette uygulanacaktır.",
    "kazanc": {
     "deger": 20.0,
@@ -35274,7 +35274,7 @@
     "Macrocenter"
    ],
    "baslik": "16 - 17 Aralık Tahıllı Gevreklerde 2 Öde 1 Money İade (Migroskop Ürünleri Ve Migros Markalı Ürünler",
-   "ozet": "Kampanya, 16 – 17 Aralık 2026 tarihleri arasında Migros, 5M Migros, Migros Jet, Macrocenter, Macrocenter S, Macrocenter Kiosk…",
+   "ozet": "Tahıllı Gevrek ürünlerinde aynı ürünün ikincisinin fiyatı Money olarak hediye edilir.",
    "detay_metni": "Kampanya, 16 – 17 Aralık 2026 tarihleri arasında Migros, 5M Migros, Migros Jet, Macrocenter, Macrocenter S, Macrocenter Kiosk mağazalarından, Migros Sanal Market, Migros Hemen, Macroonline'dan kayıtlı Money veya Money Bonus kredi kartı ile yapılacak alışverişlerde geçerlidir. Mjet PO 7/24 mağazalarında kampanya geçerli değildir. Kampanya kapsamında Tahıllı Gevrek ürünlerinde aynı ürünün ikincisinin fiyatı Money olarak hediye edilecektir. Kampanyaya Migroskop ürünleri ve Migros markalı ürünler dahil değildir. Kampanyadan faydalanmak için aynı üründen 2 adet satın alınması gerekmektedir. Her müşteri kampanyadan en fazla 5.000 Money kazanabilir. Ürünler stoklarla sınırlıdır. Kampanyada hak edilen Money'ler aynı gün içerisinde hesaba tanımlanacaktır. Teknik nedenler ile yüklenmeyen Money'ler 2 gün içerisinde hesaba tanımlanacaktır. İleri tarihli verilen Sanal Market siparişlerindeki iade Money yüklenmesi, sipariş tesliminden sonra yansıyacaktır. Kazanılan Moneyler 31 Ocak 2027'ye kadar Migros, 5M Migros, Macrocenter, Migros Jet mağazalarında, Migros Hemen, Mion, Mion Online, Petimo Online ve Sanal Market ve Migros Yemek te kullanılabilecektir. Kampanya Money özellikli Yat Kart ve Otel - Restoran Kartlarında geçerli değildir. Eksik veya yanlış kişisel bilgi paylaşılmış Money Kartlar kampanyaya dahil değildir. Kampanya hakkında detaylı bilgiyi Migros mobil uygulaması üzerinden, www.money.com.tr web sitesinden veya 0850 200 40 00 Migros Çağrı merkezinden öğrenebilirsiniz.",
    "kazanc": {
     "deger": 1.0,
@@ -35311,7 +35311,7 @@
     "Macrocenter"
    ],
    "baslik": "15 - 21 Aralık Butcher Ürünlerde %15 İndirim!",
-   "ozet": "Listede yer alan ürünlerde geçerlidir.",
+   "ozet": "15 - 21 Aralık Butcher Ürünlerde %15 İndirim!",
    "detay_metni": "Listede yer alan ürünlerde geçerlidir. Katalog ürünleri kampanyaya dahil değildir.",
    "kazanc": {
     "deger": 15.0,
@@ -35348,7 +35348,7 @@
     "Macrocenter"
    ],
    "baslik": "11 - 31 Aralık Kuruyemişlerde %50 İndirim!",
-   "ozet": "Listede yer alan ürünlerde geçerlidir.",
+   "ozet": "11 - 31 Aralık Kuruyemişlerde %50 İndirim!",
    "detay_metni": "Listede yer alan ürünlerde geçerlidir. Katalog ürünleri kampanyaya dahil değildir.",
    "kazanc": {
     "deger": 50.0,
@@ -35385,8 +35385,8 @@
     "Macrocenter"
    ],
    "baslik": "10 - 31 Aralık Koopman Markalı Ürünlerde %40 İndirim!",
-   "ozet": "Listede yer alan ürünlerde geçerlidir.",
-   "detay_metni": null,
+   "ozet": "10 - 31 Aralık Koopman Markalı Ürünlerde %40 İndirim!",
+   "detay_metni": "Listede yer alan ürünlerde geçerlidir.",
    "kazanc": {
     "deger": 40.0,
     "birim": "yuzde"
@@ -35422,8 +35422,8 @@
     "Macrocenter"
    ],
    "baslik": "3 Aralık - 11 Ocak Lego Çeşitlerinde %25 İndirim!",
-   "ozet": "Listede yer alan ürünlerde geçerlidir.",
-   "detay_metni": null,
+   "ozet": "3 Aralık - 11 Ocak Lego Çeşitlerinde %25 İndirim!",
+   "detay_metni": "Listede yer alan ürünlerde geçerlidir.",
    "kazanc": {
     "deger": 25.0,
     "birim": "yuzde"
@@ -35496,8 +35496,8 @@
     "Macrocenter"
    ],
    "baslik": "4 Aralık - 4 Ocak Primavera Ürünlerinde %40 İndirim!",
-   "ozet": "Listede yer alan ürünlerde geçerlidir.",
-   "detay_metni": null,
+   "ozet": "4 Aralık - 4 Ocak Primavera Ürünlerinde %40 İndirim!",
+   "detay_metni": "Listede yer alan ürünlerde geçerlidir.",
    "kazanc": {
     "deger": 40.0,
     "birim": "yuzde"
@@ -43282,7 +43282,7 @@
     "Pazarama"
    ],
    "baslik": "Pazarama'da 400 TL Jest Lira",
-   "ozet": "Pazarama'dan bireysel Bankkart kredi kartınız ile tek seferde yapacağınız 3.000 TL ve üzeri alışverişiniz ile 400 TL Jest Lira kazanabilirsiniz.",
+   "ozet": "Pazarama'da 400 TL Jest Lira",
    "kazanc": {
     "deger": 400.0,
     "birim": "TL_puan"
@@ -43297,18 +43297,18 @@
    "kaynak_url": "https://www.bankkart.com.tr/kampanyalar/e-ticaret/pazaramada-400-tl-jest-lira",
    "durum": "aktif",
    "eklenme": "2026-12-17",
+   "saglik_tarihi": "2026-12-17",
    "guncellenme": "2026-12-17",
-   "banka_kategori": "Diğer",
    "detay_okundu": "2026-12-17",
    "detay_surum": 7,
+   "banka_kategori": "Diğer",
    "butce": "giyim",
    "yurtdisi": false,
    "kitle": "genel",
    "kazanc_orani": 13.3,
    "raf": "akis",
    "marka_anahtari": "pazarama",
-   "skor": 39.9,
-   "saglik_tarihi": "2026-12-17"
+   "skor": 39.9
   },
   {
    "id": "shopandfly-yurt-disi-harcamalariniza-ekstra-175000-mil-ayricaligi-aralik",
@@ -48480,7 +48480,7 @@
    "marka": null,
    "magazalar": [],
    "baslik": "2.000 TL-1.000.000 TL arası dijital.gib.gov.tr’den yapılan Gelir Vergisi ödemelerinize 3 taksit!",
-   "ozet": "Kampanyaya sadece Gelir İdaresi Başkanlığı internet sitesi dijital.gib.gov.tr'den yapılan 2.000-1.000.000TL arası peşin Gelir Vergisi ödemeleri dahildir.",
+   "ozet": "2.000 TL-1.000.000 TL arası dijital.gib.gov.tr’den yapılan Gelir Vergisi ödemelerinize 3 taksit!",
    "kazanc": {
     "deger": 3,
     "birim": "taksit"
@@ -48495,8 +48495,8 @@
    "kaynak_url": "https://www.shopandfly.com.tr/kampanyalar/2000-tl-1000000-tl-arasi-dijitalgibgovtrden-yapilan-gelir-vergisi-odemelerinize-3-taksit-aralik",
    "durum": "aktif",
    "eklenme": "2026-12-17",
+   "saglik_tarihi": "2026-12-17",
    "guncellenme": "2026-12-17",
-   "banka_kategori": null,
    "detay_okundu": "2026-12-17",
    "detay_surum": 7,
    "butce": "fatura",
@@ -48505,8 +48505,7 @@
    "kazanc_orani": null,
    "raf": "akis",
    "marka_anahtari": null,
-   "skor": 6.0,
-   "saglik_tarihi": "2026-12-17"
+   "skor": 6.0
   },
   {
    "id": "shopandfly-ozdilek-magazalarinda-6-aya-varan-taksit-firsati",
@@ -48823,7 +48822,7 @@
    "marka": "BonusFlaş",
    "magazalar": [],
    "baslik": "BonusFlaş'ta yeni yıl hediyelerle geliyor!",
-   "ozet": "1 Aralık 2026 – 15 Ocak 2027 tarihleri arasında BonusFlaş’ı ziyaret edip çekilişe katılan müşterilerimiz arasından 1 kişi Togg T10F V2 RWD Uzun Menzil, 2 kişi Vespa Primavera 150, 8 kişi iPhone 18 Pro Max 256 GB kazanacaktır.",
+   "ozet": "BonusFlaş'ta yeni yıl hediyelerle geliyor!",
    "kazanc": {
     "deger": null,
     "birim": null
@@ -48838,8 +48837,8 @@
    "kaynak_url": "https://www.shopandfly.com.tr/kampanyalar/bonusflasta-yeni-yil-hediyelerle-geliyor-aralik-9",
    "durum": "aktif",
    "eklenme": "2026-12-17",
+   "saglik_tarihi": "2026-12-17",
    "guncellenme": "2026-12-17",
-   "banka_kategori": null,
    "detay_okundu": "2026-12-17",
    "detay_surum": 7,
    "butce": null,
@@ -48848,8 +48847,7 @@
    "kazanc_orani": null,
    "raf": "ayricalik",
    "marka_anahtari": "bonusflaş",
-   "skor": 5.0,
-   "saglik_tarihi": "2026-12-17"
+   "skor": 5.0
   },
   {
    "id": "shopandfly-1000000-tl-5000000-tl-arasi-dijitalgibgovtrden-yapilan-gelir-vergisi-odemelerinize-ucretsiz-2-taksit-aralik",
@@ -54440,7 +54438,7 @@
    "marka": null,
    "magazalar": [],
    "baslik": "Seçili okullarda yapacağınız peşin okul ödemelerinize ücretsiz 3 taksit!",
-   "ozet": "1-31 Aralık 2026 tarihleri arasında 5.000 TL- 2.500.000 TL tutarları arasında seçili eğitim kurumlarından yapacağınız peşin okul ödemeleriniz ücretsiz 3 taksite bölünecektir.",
+   "ozet": "Seçili okullarda yapacağınız peşin okul ödemelerinize ücretsiz 3 taksit!",
    "kazanc": {
     "deger": 3,
     "birim": "taksit"
@@ -54455,8 +54453,8 @@
    "kaynak_url": "https://milesandsmilesgarantibbva.com/kampanyalar/secili-okullarda-yapacaginiz-pesin-okul-odemelerinize-ucretsiz-3-taksit-aralik",
    "durum": "aktif",
    "eklenme": "2026-12-17",
+   "saglik_tarihi": "2026-12-17",
    "guncellenme": "2026-12-17",
-   "banka_kategori": null,
    "detay_okundu": "2026-12-17",
    "detay_surum": 7,
    "butce": "okul",
@@ -54465,8 +54463,7 @@
    "kazanc_orani": null,
    "raf": "akis",
    "marka_anahtari": null,
-   "skor": 6.0,
-   "saglik_tarihi": "2026-12-17"
+   "skor": 6.0
   },
   {
    "id": "milessmiles-trendyolda-6-taksit-aralik",
@@ -56692,7 +56689,7 @@
    "marka": null,
    "magazalar": [],
    "baslik": "Garanti BBVA BonusFlaş üyelerine sene sonuna özel sabit fiyatla araç kiralama fırsatı!",
-   "ozet": "Günlük KDV dahil 2.599 TL'ye PEUGEOT 3008, FORD KUGA, VW T-ROC vb. / Otomatik Vites Kampanya kapsamında fayda ön ödemesiz olarak sunulmaktadır.",
+   "ozet": "Garanti BBVA BonusFlaş üyelerine sene sonuna özel sabit fiyatla araç kiralama fırsatı!",
    "kazanc": {
     "deger": null,
     "birim": null
@@ -56707,18 +56704,18 @@
    "kaynak_url": "https://www.americanexpress.com.tr/kampanyalar/budget-arac-kiralama-kampanyasi",
    "durum": "aktif",
    "eklenme": "2026-12-17",
+   "saglik_tarihi": "2026-12-17",
    "guncellenme": "2026-12-17",
-   "banka_kategori": "Araç Kiralama",
    "detay_okundu": "2026-12-17",
    "detay_surum": 7,
+   "banka_kategori": "Araç Kiralama",
    "butce": "keyif",
    "yurtdisi": false,
    "kitle": "genel",
    "kazanc_orani": null,
    "raf": "ayricalik",
    "marka_anahtari": null,
-   "skor": 0.0,
-   "saglik_tarihi": "2026-12-17"
+   "skor": 0.0
   },
   {
    "id": "amex-lifestyle-dejavin7bilgelerantalya-indirim-kampanyasi",
@@ -58761,7 +58758,7 @@
    "marka": null,
    "magazalar": [],
    "baslik": "2.000 TL - 1.000.000 TL arası dijital.gib.gov.tr'den yapılan Gelir Vergisi ödemelerinize 3 taksit!",
-   "ozet": "Kampanyaya sadece Gelir İdaresi Başkanlığı internet sitesi dijital.gib.gov.tr 'den yapılan 2.000 TL - 1.000.000 TL arası peşin Gelir Vergisi ödemeleri dahildir.",
+   "ozet": "2.000 TL - 1.000.000 TL arası dijital.gib.gov.tr'den yapılan Gelir Vergisi ödemelerinize 3 taksit!",
    "kazanc": {
     "deger": 3,
     "birim": "taksit"
@@ -58776,18 +58773,18 @@
    "kaynak_url": "https://www.americanexpress.com.tr/kampanyalar/amex-vergi-taksit-kampanya",
    "durum": "aktif",
    "eklenme": "2026-12-17",
+   "saglik_tarihi": "2026-12-17",
    "guncellenme": "2026-12-17",
-   "banka_kategori": "Vergi",
    "detay_okundu": "2026-12-17",
    "detay_surum": 7,
+   "banka_kategori": "Vergi",
    "butce": "fatura",
    "yurtdisi": false,
    "kitle": "genel",
    "kazanc_orani": null,
    "raf": "akis",
    "marka_anahtari": null,
-   "skor": 6.0,
-   "saglik_tarihi": "2026-12-17"
+   "skor": 6.0
   },
   {
    "id": "amex-amex-gelir-vergisi-kampanyasi",
