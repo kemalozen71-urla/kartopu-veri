@@ -1,5 +1,5 @@
 {
- "guncellenme": "2026-12-16",
+ "guncellenme": "2026-12-17",
  "kampanyalar": [
   {
    "id": "wings-mavide-chip-para-firsati",
@@ -508,6 +508,39 @@
    "banka_kategori": "Giyim/Kozmetik/Aksesuar"
   },
   {
+   "id": "wings-trendyol-luxete-chip-para-firsati",
+   "program": "wings",
+   "bankalar": [
+    "Akbank"
+   ],
+   "tur": "puan",
+   "kategori": "e-ticaret",
+   "marka": "Trendyol",
+   "magazalar": [
+    "Trendyol"
+   ],
+   "baslik": "Trendyol Luxe'te 1.000 TL Chip-Para ve Peşin Fiyatına 6 Taksit Fırsatı!",
+   "ozet": "Trendyol Luxe'te 1.000 TL Chip-Para ve Peşin Fiyatına 6 Taksit Fırsatı!",
+   "kazanc": {
+    "deger": 1000.0,
+    "birim": "TL_puan",
+    "ek_taksit": 6
+   },
+   "min_harcama_tl": null,
+   "baslangic": "2026-12-16",
+   "bitis": "2026-12-31",
+   "katilim_gerekli": null,
+   "katilim_kanali": "Juzdan / Akbank Mobil",
+   "dahil_kartlar": [
+    "wings",
+    "wings-black"
+   ],
+   "haric_kartlar": [],
+   "kaynak_url": "https://www.wingscard.com.tr/kampanyalar/trendyol-luxete-chip-para-firsati",
+   "durum": "aktif",
+   "banka_kategori": "Giyim/Kozmetik/Aksesuar"
+  },
+  {
    "id": "wings-ilk-kez-kredi-karti-olanlara-egitimde-firsat",
    "program": "wings",
    "bankalar": [
@@ -930,6 +963,38 @@
    "kaynak_url": "https://www.wingscard.com.tr/kampanyalar/iklimsada-chip-para-firsati",
    "durum": "aktif",
    "banka_kategori": "Elektronik/İletişim, Ev/Mobilya/Beyaz Eşya"
+  },
+  {
+   "id": "wings-trendyolda-chip-para-firsati",
+   "program": "wings",
+   "bankalar": [
+    "Akbank"
+   ],
+   "tur": "puan",
+   "kategori": "e-ticaret",
+   "marka": "Trendyol",
+   "magazalar": [
+    "Trendyol"
+   ],
+   "baslik": "Trendyol'da 250 TL Chip-Para!",
+   "ozet": "Trendyol'da 250 TL Chip-Para!",
+   "kazanc": {
+    "deger": 250.0,
+    "birim": "TL_puan"
+   },
+   "min_harcama_tl": null,
+   "baslangic": "2026-12-16",
+   "bitis": "2026-12-31",
+   "katilim_gerekli": null,
+   "katilim_kanali": "Juzdan / Akbank Mobil",
+   "dahil_kartlar": [
+    "wings",
+    "wings-black"
+   ],
+   "haric_kartlar": [],
+   "kaynak_url": "https://www.wingscard.com.tr/kampanyalar/trendyolda-chip-para-firsati",
+   "durum": "aktif",
+   "banka_kategori": "Online Alışveriş/Eğlence"
   },
   {
    "id": "wings-wings-business-basvurusunda-taksit-firsati-2026",
@@ -3677,39 +3742,6 @@
    "kaynak_url": "https://www.wingscard.com.tr/kampanyalar/wings-seyahat-sigortasi",
    "durum": "aktif",
    "banka_kategori": "Yurtdışı Kampanyaları"
-  },
-  {
-   "id": "wings-carrefoursacomda-200-tl-chip-para-243",
-   "program": "wings",
-   "bankalar": [
-    "Akbank"
-   ],
-   "tur": "puan",
-   "kategori": "market",
-   "marka": "CarrefourSA",
-   "magazalar": [
-    "CarrefourSA"
-   ],
-   "baslik": "Juzdan ile Öde’ye Özel CarrefourSA Online'da 200 TL Chip-Para!",
-   "ozet": "Juzdan ile Öde’ye Özel CarrefourSA Online'da 200 TL Chip-Para!",
-   "kazanc": {
-    "deger": 200.0,
-    "birim": "TL_puan"
-   },
-   "min_harcama_tl": null,
-   "baslangic": "2026-12-01",
-   "bitis": "2026-12-31",
-   "katilim_gerekli": null,
-   "katilim_kanali": "Juzdan / Akbank Mobil",
-   "dahil_kartlar": [
-    "wings",
-    "wings-black",
-    "wings-elite"
-   ],
-   "haric_kartlar": [],
-   "kaynak_url": "https://www.wingscard.com.tr/kampanyalar/carrefoursacomda-200-tl-chip-para-243",
-   "durum": "aktif",
-   "banka_kategori": "Gıda/Market"
   },
   {
    "id": "wings-enuygunda-3-aya-varan-taksit-",
