@@ -1,5 +1,5 @@
 {
- "guncellenme": "2026-12-17",
+ "guncellenme": "2026-12-18",
  "kampanyalar": [
   {
    "id": "wings-mavide-chip-para-firsati",
@@ -4123,36 +4123,6 @@
    "kaynak_url": "https://www.wingscard.com.tr/kampanyalar/wingse-ozel-vitrada-taksit-ayricaligi",
    "durum": "aktif",
    "banka_kategori": "Ev/Mobilya/Beyaz Eşya"
-  },
-  {
-   "id": "wings-ozdilekte-chip-para-firsati",
-   "program": "wings",
-   "bankalar": [
-    "Akbank"
-   ],
-   "tur": "puan",
-   "kategori": "market",
-   "marka": null,
-   "magazalar": [],
-   "baslik": "Özdilek Mağazalarında ve Marketlerinde 350 TL Chip-Para!",
-   "ozet": "Özdilek Mağazalarında ve Marketlerinde 350 TL Chip-Para!",
-   "kazanc": {
-    "deger": 350.0,
-    "birim": "TL_puan"
-   },
-   "min_harcama_tl": null,
-   "baslangic": "2026-11-17",
-   "bitis": "2026-12-17",
-   "katilim_gerekli": null,
-   "katilim_kanali": "Juzdan / Akbank Mobil",
-   "dahil_kartlar": [
-    "wings",
-    "wings-black"
-   ],
-   "haric_kartlar": [],
-   "kaynak_url": "https://www.wingscard.com.tr/kampanyalar/ozdilekte-chip-para-firsati",
-   "durum": "aktif",
-   "banka_kategori": ""
   },
   {
    "id": "wings-carrefoursa-larda-taksit-firsati-2026",
