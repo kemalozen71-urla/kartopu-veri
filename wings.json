@@ -1,5 +1,5 @@
 {
- "guncellenme": "2026-12-18",
+ "guncellenme": "2026-12-19",
  "kampanyalar": [
   {
    "id": "wings-mavide-chip-para-firsati",
@@ -2199,6 +2199,41 @@
    "kaynak_url": "https://www.wingscard.com.tr/kampanyalar/saglik-sektorune-ozel-pesin-harcamalarina-3-taksit",
    "durum": "aktif",
    "banka_kategori": "Sigorta/Sağlık"
+  },
+  {
+   "id": "wings-teknosada-chip-para-firsati-2026",
+   "program": "wings",
+   "bankalar": [
+    "Akbank"
+   ],
+   "tur": "puan",
+   "kategori": "elektronik",
+   "marka": "Teknosa",
+   "magazalar": [
+    "Teknosa"
+   ],
+   "baslik": "Wings'e Özel Teknosa’da 1.500 TL Chip-Para!",
+   "ozet": "Wings'e Özel Teknosa’da 1.500 TL Chip-Para!",
+   "kazanc": {
+    "deger": 1500.0,
+    "birim": "TL_puan"
+   },
+   "min_harcama_tl": null,
+   "baslangic": "2026-12-18",
+   "bitis": "2026-12-21",
+   "katilim_gerekli": null,
+   "katilim_kanali": "Juzdan / Akbank Mobil",
+   "dahil_kartlar": [
+    "wings",
+    "wings-black",
+    "wings-private",
+    "wings-business",
+    "wings-elite"
+   ],
+   "haric_kartlar": [],
+   "kaynak_url": "https://www.wingscard.com.tr/kampanyalar/teknosada-chip-para-firsati-2026",
+   "durum": "aktif",
+   "banka_kategori": "Elektronik/İletişim"
   },
   {
    "id": "wings-gree-klimada-pesin-fiyatina-taksit-firsati",
