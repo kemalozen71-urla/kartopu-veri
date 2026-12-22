@@ -4,7 +4,7 @@
   "bonus": 245,
   "maximum": 221,
   "world": 104,
-  "paraf": "HATA: ConnectTimeout(MaxRetryError(\"HTTPSConnectionPool(host='www.paraf.com.tr', port=443): Max retries exceeded with url: /content/parafcard/tr/kampanyalar/_jcr_content/root/responsivegrid/filter.filtercampaigns.all.json (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.paraf.com.tr', port=443) at 0x7f7d453d70b0>, 'Connection to www.paraf.com.tr timed out. (connect timeout=40)'))\"))",
+  "paraf": "HATA: ConnectTimeout(MaxRetryError(\"HTTPSConnectionPool(host='www.paraf.com.tr', port=443): Max retries exceeded with url: /content/parafcard/tr/kampanyalar/_jcr_content/root/responsivegrid/filter.filtercampaigns.all.json (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.paraf.com.tr', port=443) at 0x7f8c52ddd9d0>, 'Connection to www.paraf.com.tr timed out. (connect timeout=40)'))\"))",
   "axess": 142,
   "migros": 26,
   "bankkart": 198,
@@ -20,10 +20,10 @@
   "enpara": 19,
   "ing": 8,
   "albaraka": 39,
-  "detay_okunan": 48,
+  "detay_okunan": 5,
   "kirik_baglanti": 0,
-  "kontrol_edilemeyen": 120,
-  "kontrol_suresi_sn": 387
+  "kontrol_edilemeyen": 115,
+  "kontrol_suresi_sn": 356
  },
  "kategoriler": {
   "egitim": "Eğitim & Okul",
@@ -2530,18 +2530,18 @@
    "kaynak_url": "https://www.bonus.com.tr/kampanyalar/migros-market-bonus-kampanyasi",
    "durum": "aktif",
    "eklenme": "2026-12-22",
+   "saglik_tarihi": "2026-12-22",
    "guncellenme": "2026-12-22",
-   "banka_kategori": "Market",
    "detay_okundu": "2026-12-22",
    "detay_surum": 6,
+   "banka_kategori": "Market",
    "butce": "mutfak",
    "yurtdisi": false,
    "kitle": "genel",
    "kazanc_orani": 10.0,
    "raf": "akis",
    "marka_anahtari": "migros",
-   "skor": 30.0,
-   "saglik_tarihi": "2026-12-22"
+   "skor": 30.0
   },
   {
    "id": "bonus-starbucks-restoran-bonus-kampanyasi",
@@ -2569,18 +2569,18 @@
    "kaynak_url": "https://www.bonus.com.tr/kampanyalar/starbucks-restoran-bonus-kampanyasi",
    "durum": "aktif",
    "eklenme": "2026-12-22",
+   "saglik_tarihi": "2026-12-22",
    "guncellenme": "2026-12-22",
-   "banka_kategori": "Restaurant",
    "detay_okundu": "2026-12-22",
    "detay_surum": 6,
+   "banka_kategori": "Restaurant",
    "butce": "keyif",
    "yurtdisi": false,
    "kitle": "genel",
    "kazanc_orani": null,
    "raf": "akis",
    "marka_anahtari": "starbucks",
-   "skor": 4.0,
-   "saglik_tarihi": "2026-12-22"
+   "skor": 4.0
   },
   {
    "id": "bonus-troy-market-bf-kampanyasi",
@@ -2608,18 +2608,18 @@
    "kaynak_url": "https://www.bonus.com.tr/kampanyalar/troy-market-bf-kampanyasi",
    "durum": "aktif",
    "eklenme": "2026-12-22",
+   "saglik_tarihi": "2026-12-22",
    "guncellenme": "2026-12-22",
-   "banka_kategori": "Market",
    "detay_okundu": "2026-12-22",
    "detay_surum": 6,
+   "banka_kategori": "Market",
    "butce": "mutfak",
    "yurtdisi": false,
    "kitle": "genel",
    "kazanc_orani": 10.0,
    "raf": "akis",
    "marka_anahtari": null,
-   "skor": 30.0,
-   "saglik_tarihi": "2026-12-22"
+   "skor": 30.0
   },
   {
    "id": "bonus-visa-hepsiburada-indirim-kampanyalari",
@@ -2649,18 +2649,18 @@
    "kaynak_url": "https://www.bonus.com.tr/kampanyalar/visa-hepsiburada-indirim-kampanyalari",
    "durum": "aktif",
    "eklenme": "2026-12-22",
+   "saglik_tarihi": "2026-12-22",
    "guncellenme": "2026-12-22",
-   "banka_kategori": "E-Ticaret",
    "detay_okundu": "2026-12-22",
    "detay_surum": 6,
+   "banka_kategori": "E-Ticaret",
    "butce": null,
    "yurtdisi": false,
    "kitle": "genel",
    "kazanc_orani": null,
    "raf": "surekli",
    "marka_anahtari": "visa",
-   "skor": 40,
-   "saglik_tarihi": "2026-12-22"
+   "skor": 40
   },
   {
    "id": "bonus-teknosa-elektronik-bonus-kampanyasi",
@@ -10278,15 +10278,15 @@
    "bankalar": [
     "İş Bankası"
    ],
-   "tur": "diger",
+   "tur": "indirim",
    "kategori": "elektronik",
    "marka": "Samsung",
    "magazalar": [],
    "baslik": "Samsung.com'da Seçili Süpürgelerde %15 İndirim!",
    "ozet": "Samsung.com'da Seçili Süpürgelerde %15 İndirim!",
    "kazanc": {
-    "deger": null,
-    "birim": null
+    "deger": 15.0,
+    "birim": "yuzde"
    },
    "min_harcama_tl": null,
    "baslangic": "2026-12-02",
@@ -10306,10 +10306,10 @@
    "butce": "ev",
    "yurtdisi": false,
    "kitle": "genel",
-   "kazanc_orani": null,
-   "raf": "ayricalik",
+   "kazanc_orani": 15.0,
+   "raf": "akis",
    "marka_anahtari": "samsung",
-   "skor": 0.0
+   "skor": 45.0
   },
   {
    "id": "maximum-maximumdan-etsnin-erken-rezervasyon-indirimlerine-ek-yuzde5-indirim",
@@ -10317,15 +10317,15 @@
    "bankalar": [
     "İş Bankası"
    ],
-   "tur": "diger",
+   "tur": "indirim",
    "kategori": "seyahat",
    "marka": null,
    "magazalar": [],
    "baslik": "ETS'deki Seçili Otellerde Anında %5 Ek İndirim Fırsatı!",
    "ozet": "ETS'deki Seçili Otellerde Anında %5 Ek İndirim Fırsatı!",
    "kazanc": {
-    "deger": null,
-    "birim": null
+    "deger": 5.0,
+    "birim": "yuzde"
    },
    "min_harcama_tl": null,
    "baslangic": "2026-11-01",
@@ -10345,10 +10345,10 @@
    "butce": "keyif",
    "yurtdisi": false,
    "kitle": "genel",
-   "kazanc_orani": null,
-   "raf": "ayricalik",
+   "kazanc_orani": 5.0,
+   "raf": "akis",
    "marka_anahtari": null,
-   "skor": 0.0
+   "skor": 15.0
   },
   {
    "id": "maximum-maxiumumdan-etsde-maxipuan-firsati",
@@ -12000,15 +12000,15 @@
    "bankalar": [
     "İş Bankası"
    ],
-   "tur": "diger",
+   "tur": "indirim",
    "kategori": "diger",
    "marka": null,
    "magazalar": [],
    "baslik": "Maximum'dan İş Mekan'da Toplantı Odası Kiralamalarınıza %20 İndirim Fırsatı!",
    "ozet": "Maximum'dan İş Mekan'da Toplantı Odası Kiralamalarınıza %20 İndirim Fırsatı!",
    "kazanc": {
-    "deger": null,
-    "birim": null
+    "deger": 20.0,
+    "birim": "yuzde"
    },
    "min_harcama_tl": null,
    "baslangic": null,
@@ -12028,10 +12028,10 @@
    "butce": null,
    "yurtdisi": false,
    "kitle": "genel",
-   "kazanc_orani": null,
-   "raf": "ayricalik",
+   "kazanc_orani": 20.0,
+   "raf": "akis",
    "marka_anahtari": null,
-   "skor": 0.0
+   "skor": 60.0
   },
   {
    "id": "maximum-floda-pesin-fiyatina-taksit-firsati",
@@ -12078,7 +12078,7 @@
    "bankalar": [
     "İş Bankası"
    ],
-   "tur": "diger",
+   "tur": "indirim",
    "kategori": "saglik",
    "marka": null,
    "magazalar": [
@@ -12087,8 +12087,8 @@
    "baslik": "Maximum Pati Kart’a özel Veteriner ya da Petshop Alışverişlerinizde %10, Aylık Toplamda 1.700 TL'ye Varan İndirim Fırsatı!",
    "ozet": "Maximum Pati Kart’a özel Veteriner ya da Petshop Alışverişlerinizde %10, Aylık Toplamda 1.700 TL'ye Varan İndirim Fırsatı!",
    "kazanc": {
-    "deger": null,
-    "birim": null
+    "deger": 10.0,
+    "birim": "yuzde"
    },
    "min_harcama_tl": 2500.0,
    "baslangic": "2026-07-01",
@@ -12108,10 +12108,10 @@
    "butce": "saglik",
    "yurtdisi": false,
    "kitle": "ozel_kart",
-   "kazanc_orani": null,
-   "raf": "ayricalik",
+   "kazanc_orani": 5.0,
+   "raf": "surekli",
    "marka_anahtari": "pazarama",
-   "skor": 0.0
+   "skor": 15.0
   },
   {
    "id": "maximum-eleventyde-taksit-firsati",
@@ -12158,15 +12158,15 @@
    "bankalar": [
     "İş Bankası"
    ],
-   "tur": "diger",
+   "tur": "indirim",
    "kategori": "restoran",
    "marka": null,
    "magazalar": [],
    "baslik": "CinemaPink by Maximum Büfelerinde %20 İndirim!",
    "ozet": "CinemaPink by Maximum Büfelerinde %20 İndirim!",
    "kazanc": {
-    "deger": null,
-    "birim": null
+    "deger": 20.0,
+    "birim": "yuzde"
    },
    "min_harcama_tl": null,
    "baslangic": "2024-05-31",
@@ -12186,10 +12186,10 @@
    "butce": "keyif",
    "yurtdisi": false,
    "kitle": "genel",
-   "kazanc_orani": null,
-   "raf": "ayricalik",
+   "kazanc_orani": 20.0,
+   "raf": "surekli",
    "marka_anahtari": null,
-   "skor": 0.0
+   "skor": 60.0
   },
   {
    "id": "maximum-dysonda-maxipuan-firsati",
@@ -12314,15 +12314,15 @@
    "bankalar": [
     "İş Bankası"
    ],
-   "tur": "diger",
+   "tur": "indirim",
    "kategori": "eglence",
    "marka": null,
    "magazalar": [],
    "baslik": "İş Kültür Mağazalarında Maximum Kartlara %25 İndirim Fırsatı!",
    "ozet": "İş Kültür Mağazalarında Maximum Kartlara %25 İndirim Fırsatı!",
    "kazanc": {
-    "deger": null,
-    "birim": null
+    "deger": 25.0,
+    "birim": "yuzde"
    },
    "min_harcama_tl": 750.0,
    "baslangic": "2026-07-01",
@@ -12342,10 +12342,10 @@
    "butce": "keyif",
    "yurtdisi": false,
    "kitle": "genel",
-   "kazanc_orani": null,
-   "raf": "ayricalik",
+   "kazanc_orani": 25.0,
+   "raf": "surekli",
    "marka_anahtari": null,
-   "skor": 0.0
+   "skor": 75.0
   },
   {
    "id": "maximum-mediamarktta-taksit-firsati",
@@ -12550,15 +12550,15 @@
    "bankalar": [
     "İş Bankası"
    ],
-   "tur": "diger",
+   "tur": "indirim",
    "kategori": "diger",
    "marka": "Nuspa",
    "magazalar": [],
    "baslik": "NUSPA’da %40 İndirim!",
    "ozet": "NUSPA’da %40 İndirim!",
    "kazanc": {
-    "deger": null,
-    "birim": null
+    "deger": 40.0,
+    "birim": "yuzde"
    },
    "min_harcama_tl": null,
    "baslangic": null,
@@ -12578,10 +12578,10 @@
    "butce": null,
    "yurtdisi": false,
    "kitle": "genel",
-   "kazanc_orani": null,
-   "raf": "ayricalik",
+   "kazanc_orani": 40.0,
+   "raf": "akis",
    "marka_anahtari": "nuspa",
-   "skor": 0.0
+   "skor": 120.0
   },
   {
    "id": "maximum-penguen-kitabevinde-maxipuan-firsati",
@@ -12786,15 +12786,15 @@
    "bankalar": [
     "İş Bankası"
    ],
-   "tur": "diger",
+   "tur": "indirim",
    "kategori": "giyim",
    "marka": "FLO",
    "magazalar": [],
    "baslik": "FLO'da 500 TL İndirim!",
    "ozet": "FLO'da 500 TL İndirim!",
    "kazanc": {
-    "deger": null,
-    "birim": null
+    "deger": 500.0,
+    "birim": "TL"
    },
    "min_harcama_tl": 3000.0,
    "baslangic": "2026-11-01",
@@ -12814,10 +12814,10 @@
    "butce": "giyim",
    "yurtdisi": false,
    "kitle": "genel",
-   "kazanc_orani": null,
-   "raf": "ayricalik",
+   "kazanc_orani": 16.7,
+   "raf": "akis",
    "marka_anahtari": "flo",
-   "skor": 0.0
+   "skor": 50.1
   },
   {
    "id": "maximum-in-streette-indirim-firsati",
@@ -12825,15 +12825,15 @@
    "bankalar": [
     "İş Bankası"
    ],
-   "tur": "diger",
+   "tur": "indirim",
    "kategori": "giyim",
    "marka": "IN Street",
    "magazalar": [],
    "baslik": "IN Street'te 700 TL İndirim!",
    "ozet": "IN Street'te 700 TL İndirim!",
    "kazanc": {
-    "deger": null,
-    "birim": null
+    "deger": 700.0,
+    "birim": "TL"
    },
    "min_harcama_tl": 4500.0,
    "baslangic": "2026-11-01",
@@ -12853,10 +12853,10 @@
    "butce": "giyim",
    "yurtdisi": false,
    "kitle": "genel",
-   "kazanc_orani": null,
-   "raf": "ayricalik",
+   "kazanc_orani": 15.6,
+   "raf": "akis",
    "marka_anahtari": "instreet",
-   "skor": 0.0
+   "skor": 46.8
   },
   {
    "id": "maximum-nine-westte-indirim-firsati",
@@ -12864,15 +12864,15 @@
    "bankalar": [
     "İş Bankası"
    ],
-   "tur": "diger",
+   "tur": "indirim",
    "kategori": "giyim",
    "marka": "Nine West",
    "magazalar": [],
    "baslik": "Nine West'te 800 TL İndirim Kampanyası!",
    "ozet": "Nine West'te 800 TL İndirim Kampanyası!",
    "kazanc": {
-    "deger": null,
-    "birim": null
+    "deger": 800.0,
+    "birim": "TL"
    },
    "min_harcama_tl": 5000.0,
    "baslangic": "2026-11-01",
@@ -12892,10 +12892,10 @@
    "butce": "giyim",
    "yurtdisi": false,
    "kitle": "genel",
-   "kazanc_orani": null,
-   "raf": "ayricalik",
+   "kazanc_orani": 16.0,
+   "raf": "akis",
    "marka_anahtari": "ninewest",
-   "skor": 0.0
+   "skor": 48.0
   },
   {
    "id": "maximum-lumberjackte-indirim-kampanyasi",
@@ -12903,15 +12903,15 @@
    "bankalar": [
     "İş Bankası"
    ],
-   "tur": "diger",
+   "tur": "indirim",
    "kategori": "giyim",
    "marka": "Lumberjack",
    "magazalar": [],
    "baslik": "Lumberjack'te 500 TL İndirim Kampanyası!",
    "ozet": "Lumberjack'te 500 TL İndirim Kampanyası!",
    "kazanc": {
-    "deger": null,
-    "birim": null
+    "deger": 500.0,
+    "birim": "TL"
    },
    "min_harcama_tl": 3000.0,
    "baslangic": "2026-11-01",
@@ -12931,10 +12931,10 @@
    "butce": "giyim",
    "yurtdisi": false,
    "kitle": "genel",
-   "kazanc_orani": null,
-   "raf": "ayricalik",
+   "kazanc_orani": 16.7,
+   "raf": "akis",
    "marka_anahtari": "lumberjack",
-   "skor": 0.0
+   "skor": 50.1
   },
   {
    "id": "maximum-flo-magazalarinda-indirim",
@@ -12942,15 +12942,15 @@
    "bankalar": [
     "İş Bankası"
    ],
-   "tur": "diger",
+   "tur": "indirim",
    "kategori": "giyim",
    "marka": "FLO",
    "magazalar": [],
    "baslik": "FLO Mağazalarında %15 İndirim!",
    "ozet": "FLO Mağazalarında %15 İndirim!",
    "kazanc": {
-    "deger": null,
-    "birim": null
+    "deger": 15.0,
+    "birim": "yuzde"
    },
    "min_harcama_tl": null,
    "baslangic": "2026-11-01",
@@ -12970,10 +12970,10 @@
    "butce": "giyim",
    "yurtdisi": false,
    "kitle": "genel",
-   "kazanc_orani": null,
-   "raf": "ayricalik",
+   "kazanc_orani": 15.0,
+   "raf": "akis",
    "marka_anahtari": "flo",
-   "skor": 0.0
+   "skor": 45.0
   },
   {
    "id": "maximum-instreet-maxipuan-kampanyasi",
@@ -13100,15 +13100,15 @@
    "bankalar": [
     "İş Bankası"
    ],
-   "tur": "diger",
+   "tur": "indirim",
    "kategori": "giyim",
    "marka": null,
    "magazalar": [],
    "baslik": "IN Street Mağazalarında %10 İndirim!",
    "ozet": "IN Street Mağazalarında %10 İndirim!",
    "kazanc": {
-    "deger": null,
-    "birim": null
+    "deger": 10.0,
+    "birim": "yuzde"
    },
    "min_harcama_tl": null,
    "baslangic": "2026-11-10",
@@ -13128,10 +13128,10 @@
    "butce": "giyim",
    "yurtdisi": false,
    "kitle": "genel",
-   "kazanc_orani": null,
-   "raf": "ayricalik",
+   "kazanc_orani": 10.0,
+   "raf": "akis",
    "marka_anahtari": null,
-   "skor": 0.0
+   "skor": 30.0
   },
   {
    "id": "maximum-trendyolmilla-ve-dolapta-taksit-firsati",
@@ -14085,15 +14085,15 @@
    "bankalar": [
     "İş Bankası"
    ],
-   "tur": "diger",
+   "tur": "indirim",
    "kategori": "seyahat",
    "marka": null,
    "magazalar": [],
    "baslik": "Yolcu360'tan Yurt Dışında Araç Kiralamaya Özel Net %15 İndirim Fırsatı",
    "ozet": "Yolcu360'tan Yurt Dışında Araç Kiralamaya Özel Net %15 İndirim Fırsatı",
    "kazanc": {
-    "deger": null,
-    "birim": null
+    "deger": 15.0,
+    "birim": "yuzde"
    },
    "min_harcama_tl": null,
    "baslangic": "2026-12-01",
@@ -14113,10 +14113,10 @@
    "butce": "yurtdisi",
    "yurtdisi": true,
    "kitle": "genel",
-   "kazanc_orani": null,
-   "raf": "ayricalik",
+   "kazanc_orani": 15.0,
+   "raf": "akis",
    "marka_anahtari": null,
-   "skor": 0.0
+   "skor": 45.0
   },
   {
    "id": "maximum-arac-bakim-lastik-sektorunde-maxipuan-firsati",
@@ -14789,15 +14789,15 @@
    "bankalar": [
     "İş Bankası"
    ],
-   "tur": "diger",
+   "tur": "indirim",
    "kategori": "otomotiv",
    "marka": null,
    "magazalar": [],
    "baslik": "Pilotgarage'dan Ekspertiz İşlemlerinde %20 İndirim Fırsatı",
    "ozet": "Pilotgarage'dan Ekspertiz İşlemlerinde %20 İndirim Fırsatı",
    "kazanc": {
-    "deger": null,
-    "birim": null
+    "deger": 20.0,
+    "birim": "yuzde"
    },
    "min_harcama_tl": null,
    "baslangic": "2026-11-02",
@@ -14817,10 +14817,10 @@
    "butce": "arac",
    "yurtdisi": false,
    "kitle": "genel",
-   "kazanc_orani": null,
-   "raf": "ayricalik",
+   "kazanc_orani": 20.0,
+   "raf": "akis",
    "marka_anahtari": null,
-   "skor": 0.0
+   "skor": 60.0
   },
   {
    "id": "maximum-mitsubishi-electricte-ozel-firsatlar",
@@ -15101,15 +15101,15 @@
    "bankalar": [
     "İş Bankası"
    ],
-   "tur": "diger",
+   "tur": "indirim",
    "kategori": "eglence",
    "marka": null,
    "magazalar": [],
    "baslik": "İş Mekan'daki İş Kültür Mağazası'nda Maximum Kartlara %25 İndirim Fırsatı!",
    "ozet": "İş Mekan'daki İş Kültür Mağazası'nda Maximum Kartlara %25 İndirim Fırsatı!",
    "kazanc": {
-    "deger": null,
-    "birim": null
+    "deger": 25.0,
+    "birim": "yuzde"
    },
    "min_harcama_tl": null,
    "baslangic": null,
@@ -15129,10 +15129,10 @@
    "butce": "keyif",
    "yurtdisi": false,
    "kitle": "genel",
-   "kazanc_orani": null,
-   "raf": "ayricalik",
+   "kazanc_orani": 25.0,
+   "raf": "akis",
    "marka_anahtari": null,
-   "skor": 0.0
+   "skor": 75.0
   },
   {
    "id": "maximum-tema-vakfina-yapacaginiz-bagislarin-yarisi-maximum-tema-karttan",
@@ -15179,15 +15179,15 @@
    "bankalar": [
     "İş Bankası"
    ],
-   "tur": "diger",
+   "tur": "indirim",
    "kategori": "seyahat",
    "marka": "Booking",
    "magazalar": [],
    "baslik": "Maximiles’ınız İle EsimBooking.com’da Yapacağınız ESIM Roaming Data Paketi Ödemelerinde %40 İndirim",
    "ozet": "Maximiles’ınız İle EsimBooking.com’da Yapacağınız ESIM Roaming Data Paketi Ödemelerinde %40 İndirim",
    "kazanc": {
-    "deger": null,
-    "birim": null
+    "deger": 40.0,
+    "birim": "yuzde"
    },
    "min_harcama_tl": null,
    "baslangic": "2026-07-01",
@@ -15207,10 +15207,10 @@
    "butce": "keyif",
    "yurtdisi": false,
    "kitle": "genel",
-   "kazanc_orani": null,
-   "raf": "ayricalik",
+   "kazanc_orani": 40.0,
+   "raf": "surekli",
    "marka_anahtari": "booking",
-   "skor": 0.0
+   "skor": 120.0
   },
   {
    "id": "maximum-petlasta-taksit-firsati",
@@ -15335,15 +15335,15 @@
    "bankalar": [
     "İş Bankası"
    ],
-   "tur": "diger",
+   "tur": "indirim",
    "kategori": "seyahat",
    "marka": "ArabamON",
    "magazalar": [],
    "baslik": "ArabamON'da Lastik Değişimi ve Lastik Oteli Hizmetinde %15 İndirim Fırsatı",
    "ozet": "ArabamON'da Lastik Değişimi ve Lastik Oteli Hizmetinde %15 İndirim Fırsatı",
    "kazanc": {
-    "deger": null,
-    "birim": null
+    "deger": 15.0,
+    "birim": "yuzde"
    },
    "min_harcama_tl": null,
    "baslangic": "2026-04-21",
@@ -15363,10 +15363,10 @@
    "butce": "keyif",
    "yurtdisi": false,
    "kitle": "genel",
-   "kazanc_orani": null,
-   "raf": "ayricalik",
+   "kazanc_orani": 15.0,
+   "raf": "surekli",
    "marka_anahtari": "arabamon",
-   "skor": 0.0
+   "skor": 45.0
   },
   {
    "id": "maximum-arabamonda-yikama-hizmetinde-indirim",
@@ -15374,15 +15374,15 @@
    "bankalar": [
     "İş Bankası"
    ],
-   "tur": "diger",
+   "tur": "indirim",
    "kategori": "otomotiv",
    "marka": "ArabamON",
    "magazalar": [],
    "baslik": "ArabamON'da Oto Yıkama Hizmetinde %20 İndirim Fırsatı",
    "ozet": "ArabamON'da Oto Yıkama Hizmetinde %20 İndirim Fırsatı",
    "kazanc": {
-    "deger": null,
-    "birim": null
+    "deger": 20.0,
+    "birim": "yuzde"
    },
    "min_harcama_tl": null,
    "baslangic": "2026-04-21",
@@ -15402,10 +15402,10 @@
    "butce": "arac",
    "yurtdisi": false,
    "kitle": "genel",
-   "kazanc_orani": null,
-   "raf": "ayricalik",
+   "kazanc_orani": 20.0,
+   "raf": "surekli",
    "marka_anahtari": "arabamon",
-   "skor": 0.0
+   "skor": 60.0
   },
   {
    "id": "maximum-seyahatinize-maximum-destek",
@@ -15571,15 +15571,15 @@
    "bankalar": [
     "İş Bankası"
    ],
-   "tur": "diger",
+   "tur": "indirim",
    "kategori": "seyahat",
    "marka": "Sabiha Gökçen Havalimanı",
    "magazalar": [],
    "baslik": "Sabiha Gökçen Havalimanı'nda %50 İndirimli Lounge Hizmeti Ayrıcalığı!",
    "ozet": "Sabiha Gökçen Havalimanı'nda %50 İndirimli Lounge Hizmeti Ayrıcalığı!",
    "kazanc": {
-    "deger": null,
-    "birim": null
+    "deger": 50.0,
+    "birim": "yuzde"
    },
    "min_harcama_tl": null,
    "baslangic": "2025-04-22",
@@ -15599,10 +15599,10 @@
    "butce": "yurtdisi",
    "yurtdisi": true,
    "kitle": "genel",
-   "kazanc_orani": null,
-   "raf": "ayricalik",
+   "kazanc_orani": 50.0,
+   "raf": "surekli",
    "marka_anahtari": "sabihagökçenhavalimanı",
-   "skor": 0.0
+   "skor": 150.0
   },
   {
    "id": "maximum-sportivede-vade-farksiz-taksit-firsati",
@@ -15768,15 +15768,15 @@
    "bankalar": [
     "İş Bankası"
    ],
-   "tur": "diger",
+   "tur": "indirim",
    "kategori": "giyim",
    "marka": "Eleventy",
    "magazalar": [],
    "baslik": "Eleventy'de %10 İndirim!",
    "ozet": "Eleventy'de %10 İndirim!",
    "kazanc": {
-    "deger": null,
-    "birim": null
+    "deger": 10.0,
+    "birim": "yuzde"
    },
    "min_harcama_tl": null,
    "baslangic": null,
@@ -15796,10 +15796,10 @@
    "butce": "giyim",
    "yurtdisi": false,
    "kitle": "genel",
-   "kazanc_orani": null,
-   "raf": "ayricalik",
+   "kazanc_orani": 10.0,
+   "raf": "akis",
    "marka_anahtari": "eleventy",
-   "skor": 0.0
+   "skor": 30.0
   },
   {
    "id": "maximum-tefalcomtr-ve-tefal-uygulamasinda-indirim-firsati",
@@ -15846,15 +15846,15 @@
    "bankalar": [
     "İş Bankası"
    ],
-   "tur": "diger",
+   "tur": "indirim",
    "kategori": "elektronik",
    "marka": "Samsung",
    "magazalar": [],
    "baslik": "Samsung.com'da seçili TV ve ses sistemi alışverişlerinizde %10 İndirim!",
    "ozet": "Samsung.com'da seçili TV ve ses sistemi alışverişlerinizde %10 İndirim!",
    "kazanc": {
-    "deger": null,
-    "birim": null
+    "deger": 10.0,
+    "birim": "yuzde"
    },
    "min_harcama_tl": null,
    "baslangic": "2026-12-03",
@@ -15874,10 +15874,10 @@
    "butce": "ev",
    "yurtdisi": false,
    "kitle": "genel",
-   "kazanc_orani": null,
-   "raf": "ayricalik",
+   "kazanc_orani": 10.0,
+   "raf": "akis",
    "marka_anahtari": "samsung",
-   "skor": 0.0
+   "skor": 30.0
   },
   {
    "id": "maximum-samsung-comda-secili-klimalarda-indirim",
@@ -15885,15 +15885,15 @@
    "bankalar": [
     "İş Bankası"
    ],
-   "tur": "diger",
+   "tur": "indirim",
    "kategori": "elektronik",
    "marka": "Samsung",
    "magazalar": [],
    "baslik": "Samsung.com'da Seçili Klimalarda %10 İndirim!",
    "ozet": "Samsung.com'da Seçili Klimalarda %10 İndirim!",
    "kazanc": {
-    "deger": null,
-    "birim": null
+    "deger": 10.0,
+    "birim": "yuzde"
    },
    "min_harcama_tl": null,
    "baslangic": "2026-12-02",
@@ -15913,10 +15913,10 @@
    "butce": "ev",
    "yurtdisi": false,
    "kitle": "genel",
-   "kazanc_orani": null,
-   "raf": "ayricalik",
+   "kazanc_orani": 10.0,
+   "raf": "akis",
    "marka_anahtari": "samsung",
-   "skor": 0.0
+   "skor": 30.0
   },
   {
    "id": "maximum-samsung-comda-monitor-alisverisinize-indirim-firsati",
@@ -15924,15 +15924,15 @@
    "bankalar": [
     "İş Bankası"
    ],
-   "tur": "diger",
+   "tur": "indirim",
    "kategori": "elektronik",
    "marka": "Samsung",
    "magazalar": [],
    "baslik": "Samsung.com'da Seçili Monitör Alışverişinize %10 İndirim Fırsatı!",
    "ozet": "Samsung.com'da Seçili Monitör Alışverişinize %10 İndirim Fırsatı!",
    "kazanc": {
-    "deger": null,
-    "birim": null
+    "deger": 10.0,
+    "birim": "yuzde"
    },
    "min_harcama_tl": null,
    "baslangic": "2026-12-02",
@@ -15952,10 +15952,10 @@
    "butce": "ev",
    "yurtdisi": false,
    "kitle": "genel",
-   "kazanc_orani": null,
-   "raf": "ayricalik",
+   "kazanc_orani": 10.0,
+   "raf": "akis",
    "marka_anahtari": "samsung",
-   "skor": 0.0
+   "skor": 30.0
   },
   {
    "id": "maximum-sephorada-maxipuan-kampanyasi",
@@ -16511,15 +16511,16 @@
    "bankalar": [
     "İş Bankası"
    ],
-   "tur": "taksit",
+   "tur": "indirim",
    "kategori": "seyahat",
    "marka": null,
    "magazalar": [],
    "baslik": "Europcar'dan Araç Kiralamada %30 İndirim ve 4 Taksit Fırsatı",
    "ozet": "Europcar'dan Araç Kiralamada %30 İndirim ve 4 Taksit Fırsatı",
    "kazanc": {
-    "deger": 4,
-    "birim": "taksit"
+    "deger": 30.0,
+    "birim": "yuzde",
+    "ek_taksit": 4
    },
    "min_harcama_tl": null,
    "baslangic": "2026-12-01",
@@ -16539,10 +16540,10 @@
    "butce": "keyif",
    "yurtdisi": false,
    "kitle": "genel",
-   "kazanc_orani": null,
+   "kazanc_orani": 30.0,
    "raf": "akis",
    "marka_anahtari": null,
-   "skor": 8.0
+   "skor": 94.0
   },
   {
    "id": "maximum-bella-maisonda-maxipuan-firsati",
@@ -16628,15 +16629,15 @@
    "bankalar": [
     "İş Bankası"
    ],
-   "tur": "diger",
+   "tur": "indirim",
    "kategori": "elektronik",
    "marka": "Samsung",
    "magazalar": [],
    "baslik": "Samsung.com'da Seçili Beyaz Eşyalarda %15 İndirim!",
    "ozet": "Samsung.com'da Seçili Beyaz Eşyalarda %15 İndirim!",
    "kazanc": {
-    "deger": null,
-    "birim": null
+    "deger": 15.0,
+    "birim": "yuzde"
    },
    "min_harcama_tl": null,
    "baslangic": "2026-12-01",
@@ -16656,10 +16657,10 @@
    "butce": "ev",
    "yurtdisi": false,
    "kitle": "genel",
-   "kazanc_orani": null,
-   "raf": "ayricalik",
+   "kazanc_orani": 15.0,
+   "raf": "akis",
    "marka_anahtari": "samsung",
-   "skor": 0.0
+   "skor": 45.0
   },
   {
    "id": "maximum-macfitte-maxipuan",
@@ -16747,15 +16748,15 @@
    "bankalar": [
     "İş Bankası"
    ],
-   "tur": "diger",
+   "tur": "indirim",
    "kategori": "eglence",
    "marka": null,
    "magazalar": [],
    "baslik": "EuroLeague maç biletlerine Bubilet’te %20 İndirim Fırsatı!",
    "ozet": "EuroLeague maç biletlerine Bubilet’te %20 İndirim Fırsatı!",
    "kazanc": {
-    "deger": null,
-    "birim": null
+    "deger": 20.0,
+    "birim": "yuzde"
    },
    "min_harcama_tl": null,
    "baslangic": null,
@@ -16775,10 +16776,10 @@
    "butce": "keyif",
    "yurtdisi": false,
    "kitle": "genel",
-   "kazanc_orani": null,
-   "raf": "ayricalik",
+   "kazanc_orani": 20.0,
+   "raf": "surekli",
    "marka_anahtari": null,
-   "skor": 0.0
+   "skor": 60.0
   },
   {
    "id": "maximum-penguen-kitabevinde-taksit-firsati ",
@@ -16822,15 +16823,15 @@
    "bankalar": [
     "İş Bankası"
    ],
-   "tur": "diger",
+   "tur": "indirim",
    "kategori": "spor",
    "marka": "Alive Sports Area",
    "magazalar": [],
    "baslik": "Alive Sports Area’da %10 İndirim Ayrıcalığı!",
    "ozet": "Alive Sports Area’da %10 İndirim Ayrıcalığı!",
    "kazanc": {
-    "deger": null,
-    "birim": null
+    "deger": 10.0,
+    "birim": "yuzde"
    },
    "min_harcama_tl": null,
    "baslangic": "2026-07-01",
@@ -16850,10 +16851,10 @@
    "butce": "keyif",
    "yurtdisi": false,
    "kitle": "genel",
-   "kazanc_orani": null,
-   "raf": "ayricalik",
+   "kazanc_orani": 10.0,
+   "raf": "surekli",
    "marka_anahtari": "alivesportsarea",
-   "skor": 0.0
+   "skor": 30.0
   },
   {
    "id": "maximum-in-street-magazalarinda-pesin-fiyatina-taksit-firsati",
@@ -17448,15 +17449,15 @@
    "bankalar": [
     "İş Bankası"
    ],
-   "tur": "diger",
+   "tur": "indirim",
    "kategori": "seyahat",
    "marka": null,
    "magazalar": [],
    "baslik": "Maximum Kartlarınız ile Sabiha Gökçen Havalimanı’nda ALLWAYS Hızlı Geçiş (Fast Track) Hizmetine %50 İndirim Ayrıcalığı!",
    "ozet": "Maximum Kartlarınız ile Sabiha Gökçen Havalimanı’nda ALLWAYS Hızlı Geçiş (Fast Track) Hizmetine %50 İndirim Ayrıcalığı!",
    "kazanc": {
-    "deger": null,
-    "birim": null
+    "deger": 50.0,
+    "birim": "yuzde"
    },
    "min_harcama_tl": null,
    "baslangic": "2023-04-20",
@@ -17476,10 +17477,10 @@
    "butce": "keyif",
    "yurtdisi": false,
    "kitle": "genel",
-   "kazanc_orani": null,
-   "raf": "ayricalik",
+   "kazanc_orani": 50.0,
+   "raf": "surekli",
    "marka_anahtari": null,
-   "skor": 0.0
+   "skor": 150.0
   },
   {
    "id": "maximum-lumberjackte-pesin-fiyatina-6taksit-firsati",
@@ -17526,15 +17527,15 @@
    "bankalar": [
     "İş Bankası"
    ],
-   "tur": "diger",
+   "tur": "indirim",
    "kategori": "giyim",
    "marka": "Reebok",
    "magazalar": [],
    "baslik": "Reebok'ta 700 TL İndirim",
    "ozet": "Reebok'ta 700 TL İndirim",
    "kazanc": {
-    "deger": null,
-    "birim": null
+    "deger": 700.0,
+    "birim": "TL"
    },
    "min_harcama_tl": 4500.0,
    "baslangic": "2026-11-01",
@@ -17554,10 +17555,10 @@
    "butce": "giyim",
    "yurtdisi": false,
    "kitle": "genel",
-   "kazanc_orani": null,
-   "raf": "ayricalik",
+   "kazanc_orani": 15.6,
+   "raf": "akis",
    "marka_anahtari": "reebok",
-   "skor": 0.0
+   "skor": 46.8
   },
   {
    "id": "maximum-isbir-yatakta-pesin-fiyatina-taksit-firsati",
@@ -17721,15 +17722,15 @@
    "bankalar": [
     "İş Bankası"
    ],
-   "tur": "diger",
+   "tur": "indirim",
    "kategori": "seyahat",
    "marka": null,
    "magazalar": [],
    "baslik": "Tiktak'tan İlk Araç Kiralamada 1.000 TL İndirim Fırsatı",
    "ozet": "Tiktak'tan İlk Araç Kiralamada 1.000 TL İndirim Fırsatı",
    "kazanc": {
-    "deger": null,
-    "birim": null
+    "deger": 1000.0,
+    "birim": "TL"
    },
    "min_harcama_tl": null,
    "baslangic": "2026-12-01",
@@ -17750,9 +17751,9 @@
    "yurtdisi": false,
    "kitle": "genel",
    "kazanc_orani": null,
-   "raf": "ayricalik",
+   "raf": "akis",
    "marka_anahtari": null,
-   "skor": 0.0
+   "skor": 20.0
   },
   {
    "id": "maximum-lastikcimcomda-maxipuan-firsati",
@@ -17916,15 +17917,16 @@
    "bankalar": [
     "İş Bankası"
    ],
-   "tur": "taksit",
+   "tur": "indirim",
    "kategori": "seyahat",
    "marka": "QCAR",
    "magazalar": [],
    "baslik": "QCAR'da %40 İndirim ve 5 Taksit Fırsatı",
    "ozet": "QCAR'da %40 İndirim ve 5 Taksit Fırsatı",
    "kazanc": {
-    "deger": 5,
-    "birim": "taksit"
+    "deger": 40.0,
+    "birim": "yuzde",
+    "ek_taksit": 5
    },
    "min_harcama_tl": null,
    "baslangic": "2026-04-01",
@@ -17944,10 +17946,10 @@
    "butce": "keyif",
    "yurtdisi": false,
    "kitle": "genel",
-   "kazanc_orani": null,
+   "kazanc_orani": 40.0,
    "raf": "surekli",
    "marka_anahtari": "qcar",
-   "skor": 10.0
+   "skor": 125.0
   },
   {
    "id": "maximum-lululemonda-pesin-fiyatina-taksit-firsati",
@@ -18150,15 +18152,15 @@
    "bankalar": [
     "İş Bankası"
    ],
-   "tur": "diger",
+   "tur": "indirim",
    "kategori": "giyim",
    "marka": "Sandro",
    "magazalar": [],
    "baslik": "Sandro'da %10 İndirim!",
    "ozet": "Sandro'da %10 İndirim!",
    "kazanc": {
-    "deger": null,
-    "birim": null
+    "deger": 10.0,
+    "birim": "yuzde"
    },
    "min_harcama_tl": null,
    "baslangic": null,
@@ -18178,10 +18180,10 @@
    "butce": "giyim",
    "yurtdisi": false,
    "kitle": "genel",
-   "kazanc_orani": null,
-   "raf": "ayricalik",
+   "kazanc_orani": 10.0,
+   "raf": "akis",
    "marka_anahtari": "sandro",
-   "skor": 0.0
+   "skor": 30.0
   },
   {
    "id": "maximum-majeda-indirim-fırsatı",
@@ -18189,15 +18191,15 @@
    "bankalar": [
     "İş Bankası"
    ],
-   "tur": "diger",
+   "tur": "indirim",
    "kategori": "giyim",
    "marka": "Maje",
    "magazalar": [],
    "baslik": "Maje'da %10 İndirim!",
    "ozet": "Maje'da %10 İndirim!",
    "kazanc": {
-    "deger": null,
-    "birim": null
+    "deger": 10.0,
+    "birim": "yuzde"
    },
    "min_harcama_tl": null,
    "baslangic": null,
@@ -18217,10 +18219,10 @@
    "butce": "giyim",
    "yurtdisi": false,
    "kitle": "genel",
-   "kazanc_orani": null,
-   "raf": "ayricalik",
+   "kazanc_orani": 10.0,
+   "raf": "akis",
    "marka_anahtari": "maje",
-   "skor": 0.0
+   "skor": 30.0
   },
   {
    "id": "maximum-under-armourda-maxipuan-firsati",
@@ -18345,15 +18347,15 @@
    "bankalar": [
     "İş Bankası"
    ],
-   "tur": "diger",
+   "tur": "indirim",
    "kategori": "eglence",
    "marka": "Passo",
    "magazalar": [],
    "baslik": "EuroLeague maç biletlerine Passo’da %20 İndirim Fırsatı!",
    "ozet": "EuroLeague maç biletlerine Passo’da %20 İndirim Fırsatı!",
    "kazanc": {
-    "deger": null,
-    "birim": null
+    "deger": 20.0,
+    "birim": "yuzde"
    },
    "min_harcama_tl": null,
    "baslangic": null,
@@ -18373,10 +18375,10 @@
    "butce": "keyif",
    "yurtdisi": false,
    "kitle": "genel",
-   "kazanc_orani": null,
-   "raf": "ayricalik",
+   "kazanc_orani": 20.0,
+   "raf": "surekli",
    "marka_anahtari": "passo",
-   "skor": 0.0
+   "skor": 60.0
   },
   {
    "id": "maximum-pull-bearde-taksit-firsati",
@@ -35175,11 +35177,11 @@
    "magazalar": [
     "Migros"
    ],
-   "baslik": "Money ile %62'ye varan indirim",
-   "ozet": "Migros Sanal Market'te şu an 2.878 üründe Money'e özel indirimli fiyat var.",
-   "detay_metni": "Migros Sanal Market'te şu an 2.878 üründe Money'e özel indirimli fiyat var. 514 üründe indirim %40 ve üzeri. Ürünler ve fiyatlar Migros'un sayfasında; liste her gün değişir.",
+   "baslik": "Money ile %63'e varan indirim",
+   "ozet": "Migros Sanal Market'te şu an 2.896 üründe Money'e özel indirimli fiyat var.",
+   "detay_metni": "Migros Sanal Market'te şu an 2.896 üründe Money'e özel indirimli fiyat var. 517 üründe indirim %40 ve üzeri. Ürünler ve fiyatlar Migros'un sayfasında; liste her gün değişir.",
    "kazanc": {
-    "deger": 62.0,
+    "deger": 63.0,
     "birim": "yuzde"
    },
    "min_harcama_tl": null,
@@ -35196,10 +35198,10 @@
    "butce": "mutfak",
    "yurtdisi": false,
    "kitle": "genel",
-   "kazanc_orani": 31.0,
+   "kazanc_orani": 31.5,
    "raf": "akis",
    "marka_anahtari": "migros",
-   "skor": 46.5
+   "skor": 47.2
   },
   {
    "id": "migros-liste-coklu-indirim-kampanyalari-ve-hediyeli-urunler-dt-1",
@@ -35212,9 +35214,9 @@
    "magazalar": [
     "Migros"
    ],
-   "baslik": "Çoklu İndirim Kampanyaları ve Hediyeli Ürünler · 109 ürün",
-   "ozet": "Migros Sanal Market'te şu an 109 üründe 2 al 1 öde, 3 al 2 öde ya da hediye var.",
-   "detay_metni": "Migros Sanal Market'te şu an 109 üründe 2 al 1 öde, 3 al 2 öde ya da hediye var. Ürünler ve fiyatlar Migros'un sayfasında; liste her gün değişir.",
+   "baslik": "Çoklu İndirim Kampanyaları ve Hediyeli Ürünler · 113 ürün",
+   "ozet": "Migros Sanal Market'te şu an 113 üründe 2 al 1 öde, 3 al 2 öde ya da hediye var.",
+   "detay_metni": "Migros Sanal Market'te şu an 113 üründe 2 al 1 öde, 3 al 2 öde ya da hediye var. Ürünler ve fiyatlar Migros'un sayfasında; liste her gün değişir.",
    "kazanc": {
     "deger": null,
     "birim": null
@@ -35286,9 +35288,9 @@
    "magazalar": [
     "Migros"
    ],
-   "baslik": "Tüm İndirimli Ürünler · 4.838 ürün",
-   "ozet": "Migros Sanal Market'te şu an 4.838 üründe indirim var.",
-   "detay_metni": "Migros Sanal Market'te şu an 4.838 üründe indirim var. Ürünler ve fiyatlar Migros'un sayfasında; liste her gün değişir.",
+   "baslik": "Tüm İndirimli Ürünler · 4.953 ürün",
+   "ozet": "Migros Sanal Market'te şu an 4.953 üründe indirim var.",
+   "detay_metni": "Migros Sanal Market'te şu an 4.953 üründe indirim var. Ürünler ve fiyatlar Migros'un sayfasında; liste her gün değişir.",
    "kazanc": {
     "deger": null,
     "birim": null
@@ -37869,15 +37871,15 @@
    "bankalar": [
     "Ziraat Bankası"
    ],
-   "tur": "diger",
+   "tur": "indirim",
    "kategori": "e-ticaret",
    "marka": null,
    "magazalar": [],
    "baslik": "Mastercard Logolu Bankkart'ınızla Google Play'de %50 İndirim",
    "ozet": "Mastercard Logolu Bankkart'ınızla Google Play'de %50 İndirim",
    "kazanc": {
-    "deger": null,
-    "birim": null
+    "deger": 50.0,
+    "birim": "yuzde"
    },
    "min_harcama_tl": null,
    "baslangic": "2026-10-13",
@@ -37897,10 +37899,10 @@
    "butce": null,
    "yurtdisi": false,
    "kitle": "genel",
-   "kazanc_orani": null,
-   "raf": "ayricalik",
+   "kazanc_orani": 50.0,
+   "raf": "akis",
    "marka_anahtari": null,
-   "skor": 0.0
+   "skor": 150.0
   },
   {
    "id": "bankkart-yurt-disi-alisverislerinize-5000-tl-jest-lira",
@@ -38025,7 +38027,7 @@
    "bankalar": [
     "Ziraat Bankası"
    ],
-   "tur": "diger",
+   "tur": "indirim",
    "kategori": "market",
    "marka": "Getir",
    "magazalar": [
@@ -38034,8 +38036,8 @@
    "baslik": "Troy Logolu Bankkart'ınıza Getir'de 250 TL, GetirBüyük'te 500 TL İndirim",
    "ozet": "Troy Logolu Bankkart'ınıza Getir'de 250 TL, GetirBüyük'te 500 TL İndirim",
    "kazanc": {
-    "deger": null,
-    "birim": null
+    "deger": 500.0,
+    "birim": "TL"
    },
    "min_harcama_tl": 750.0,
    "baslangic": "2026-12-04",
@@ -38056,9 +38058,9 @@
    "yurtdisi": false,
    "kitle": "genel",
    "kazanc_orani": null,
-   "raf": "ayricalik",
+   "raf": "akis",
    "marka_anahtari": "getir",
-   "skor": 0.0
+   "skor": 10.0
   },
   {
    "id": "bankkart-troy-logolu-bankkartla-turkcell-pasajda-2000-tlye-varan-indirim",
@@ -38066,15 +38068,15 @@
    "bankalar": [
     "Ziraat Bankası"
    ],
-   "tur": "diger",
+   "tur": "indirim",
    "kategori": "fatura",
    "marka": "Turkcell",
    "magazalar": [],
    "baslik": "TROY Logolu Bankkart'la Turkcell Pasaj'da 2.000 TL'ye Varan İndirim",
    "ozet": "TROY Logolu Bankkart'la Turkcell Pasaj'da 2.000 TL'ye Varan İndirim",
    "kazanc": {
-    "deger": null,
-    "birim": null
+    "deger": 2000.0,
+    "birim": "TL"
    },
    "min_harcama_tl": 5000.0,
    "baslangic": "2026-12-15",
@@ -38095,9 +38097,9 @@
    "yurtdisi": false,
    "kitle": "genel",
    "kazanc_orani": null,
-   "raf": "ayricalik",
+   "raf": "akis",
    "marka_anahtari": "turkcell",
-   "skor": 0.0
+   "skor": 40.0
   },
   {
    "id": "bankkart-troy-logolu-bankkartla-idefixte-2000-tlye-varan-indirim",
@@ -38105,15 +38107,15 @@
    "bankalar": [
     "Ziraat Bankası"
    ],
-   "tur": "diger",
+   "tur": "indirim",
    "kategori": "eglence",
    "marka": "idefix",
    "magazalar": [],
    "baslik": "TROY Logolu Bankkart'la idefix'te 2.000 TL'ye Varan İndirim",
    "ozet": "TROY Logolu Bankkart'la idefix'te 2.000 TL'ye Varan İndirim",
    "kazanc": {
-    "deger": null,
-    "birim": null
+    "deger": 2000.0,
+    "birim": "TL"
    },
    "min_harcama_tl": 5000.0,
    "baslangic": "2026-12-10",
@@ -38134,9 +38136,9 @@
    "yurtdisi": false,
    "kitle": "genel",
    "kazanc_orani": null,
-   "raf": "ayricalik",
+   "raf": "akis",
    "marka_anahtari": "idefix",
-   "skor": 0.0
+   "skor": 40.0
   },
   {
    "id": "bankkart-emeklilerimizin-secili-sektorlerdeki-alisverislerine-3000-tl-jest-lira",
@@ -38495,15 +38497,15 @@
    "bankalar": [
     "Ziraat Bankası"
    ],
-   "tur": "diger",
+   "tur": "indirim",
    "kategori": "seyahat",
    "marka": "Yolcu360",
    "magazalar": [],
    "baslik": "Yolcu360'ta Uçak Bileti Alımlarınıza 600 TL'ye varan İndirim",
    "ozet": "Yolcu360'ta Uçak Bileti Alımlarınıza 600 TL'ye varan İndirim",
    "kazanc": {
-    "deger": null,
-    "birim": null
+    "deger": 600.0,
+    "birim": "TL"
    },
    "min_harcama_tl": null,
    "baslangic": "2026-04-02",
@@ -38524,9 +38526,9 @@
    "yurtdisi": false,
    "kitle": "genel",
    "kazanc_orani": null,
-   "raf": "ayricalik",
+   "raf": "surekli",
    "marka_anahtari": "yolcu360",
-   "skor": 0.0
+   "skor": 12.0
   },
   {
    "id": "bankkart-biletcomdan-250-tl-jest-lira",
@@ -38573,15 +38575,15 @@
    "bankalar": [
     "Ziraat Bankası"
    ],
-   "tur": "diger",
+   "tur": "indirim",
    "kategori": "seyahat",
    "marka": null,
    "magazalar": [],
    "baslik": "Bankkart Prestij'inize Yurt Dışı Restoranlarda %15 İndirim",
    "ozet": "Bankkart Prestij'inize Yurt Dışı Restoranlarda %15 İndirim",
    "kazanc": {
-    "deger": null,
-    "birim": null
+    "deger": 15.0,
+    "birim": "yuzde"
    },
    "min_harcama_tl": null,
    "baslangic": "2025-12-02",
@@ -38601,10 +38603,10 @@
    "butce": "yurtdisi",
    "yurtdisi": true,
    "kitle": "genel",
-   "kazanc_orani": null,
-   "raf": "ayricalik",
+   "kazanc_orani": 15.0,
+   "raf": "surekli",
    "marka_anahtari": null,
-   "skor": 0.0
+   "skor": 45.0
   },
   {
    "id": "bankkart-silver-logolu-mastercard-ile-atelier-rebulde-1000-tl-indirim",
@@ -38612,15 +38614,15 @@
    "bankalar": [
     "Ziraat Bankası"
    ],
-   "tur": "diger",
+   "tur": "indirim",
    "kategori": "diger",
    "marka": null,
    "magazalar": [],
    "baslik": "Silver Logolu Mastercard ile Atelier Rebul'de 1.000 TL İndirim",
    "ozet": "Silver Logolu Mastercard ile Atelier Rebul'de 1.000 TL İndirim",
    "kazanc": {
-    "deger": null,
-    "birim": null
+    "deger": 1000.0,
+    "birim": "TL"
    },
    "min_harcama_tl": 5000.0,
    "baslangic": "2026-08-04",
@@ -38640,10 +38642,10 @@
    "butce": null,
    "yurtdisi": false,
    "kitle": "premium",
-   "kazanc_orani": null,
-   "raf": "ayricalik",
+   "kazanc_orani": 20.0,
+   "raf": "surekli",
    "marka_anahtari": null,
-   "skor": 0.0
+   "skor": 60.0
   },
   {
    "id": "bankkart-bankkart-prestijinizle-priceless-deneyimler",
@@ -38728,15 +38730,15 @@
    "bankalar": [
     "Ziraat Bankası"
    ],
-   "tur": "diger",
+   "tur": "indirim",
    "kategori": "eglence",
    "marka": null,
    "magazalar": [],
    "baslik": "Silver Logolu Mastercard ile Müzeverse'te 1.000 TL İndirim",
    "ozet": "Silver Logolu Mastercard ile Müzeverse'te 1.000 TL İndirim",
    "kazanc": {
-    "deger": null,
-    "birim": null
+    "deger": 1000.0,
+    "birim": "TL"
    },
    "min_harcama_tl": 4000.0,
    "baslangic": "2026-11-23",
@@ -38756,10 +38758,10 @@
    "butce": "keyif",
    "yurtdisi": false,
    "kitle": "premium",
-   "kazanc_orani": null,
-   "raf": "ayricalik",
+   "kazanc_orani": 25.0,
+   "raf": "akis",
    "marka_anahtari": null,
-   "skor": 0.0
+   "skor": 75.0
   },
   {
    "id": "bankkart-mastercard-logolu-bankkart-ile-lc-waikikide-500-tl-indirim",
@@ -38767,15 +38769,15 @@
    "bankalar": [
     "Ziraat Bankası"
    ],
-   "tur": "diger",
+   "tur": "indirim",
    "kategori": "giyim",
    "marka": "LC Waikiki",
    "magazalar": [],
    "baslik": "Mastercard Logolu Bankkart ile LC Waikiki'de 500 TL İndirim",
    "ozet": "Mastercard Logolu Bankkart ile LC Waikiki'de 500 TL İndirim",
    "kazanc": {
-    "deger": null,
-    "birim": null
+    "deger": 500.0,
+    "birim": "TL"
    },
    "min_harcama_tl": 3000.0,
    "baslangic": "2026-12-10",
@@ -38795,10 +38797,10 @@
    "butce": "giyim",
    "yurtdisi": false,
    "kitle": "genel",
-   "kazanc_orani": null,
-   "raf": "ayricalik",
+   "kazanc_orani": 16.7,
+   "raf": "akis",
    "marka_anahtari": "lcwaikiki",
-   "skor": 0.0
+   "skor": 50.1
   },
   {
    "id": "bankkart-bankkart-prestij-plustan-gelecege-nefes",
@@ -38844,15 +38846,15 @@
    "bankalar": [
     "Ziraat Bankası"
    ],
-   "tur": "diger",
+   "tur": "indirim",
    "kategori": "seyahat",
    "marka": null,
    "magazalar": [],
    "baslik": "Bankkart Prestij ile Yurt Dışı Otel Harcamanıza %10 İndirim",
    "ozet": "Bankkart Prestij ile Yurt Dışı Otel Harcamanıza %10 İndirim",
    "kazanc": {
-    "deger": null,
-    "birim": null
+    "deger": 10.0,
+    "birim": "yuzde"
    },
    "min_harcama_tl": null,
    "baslangic": "2026-10-07",
@@ -38872,10 +38874,10 @@
    "butce": "yurtdisi",
    "yurtdisi": true,
    "kitle": "genel",
-   "kazanc_orani": null,
-   "raf": "ayricalik",
+   "kazanc_orani": 10.0,
+   "raf": "akis",
    "marka_anahtari": null,
-   "skor": 0.0
+   "skor": 30.0
   },
   {
    "id": "bankkart-bankkart-prestijinize-duty-free-alisverislerinizde-15-indirim",
@@ -38883,15 +38885,15 @@
    "bankalar": [
     "Ziraat Bankası"
    ],
-   "tur": "diger",
+   "tur": "indirim",
    "kategori": "seyahat",
    "marka": null,
    "magazalar": [],
    "baslik": "Bankkart Prestij'inize Duty Free Alışverişlerinizde %15 İndirim",
    "ozet": "Bankkart Prestij'inize Duty Free Alışverişlerinizde %15 İndirim",
    "kazanc": {
-    "deger": null,
-    "birim": null
+    "deger": 15.0,
+    "birim": "yuzde"
    },
    "min_harcama_tl": null,
    "baslangic": "2025-12-02",
@@ -38911,10 +38913,10 @@
    "butce": "yurtdisi",
    "yurtdisi": true,
    "kitle": "genel",
-   "kazanc_orani": null,
-   "raf": "ayricalik",
+   "kazanc_orani": 15.0,
+   "raf": "surekli",
    "marka_anahtari": null,
-   "skor": 0.0
+   "skor": 45.0
   },
   {
    "id": "bankkart-mastercard-logolu-bankkart-ile-yemeksepetinde-150-tl-indirim",
@@ -38922,15 +38924,15 @@
    "bankalar": [
     "Ziraat Bankası"
    ],
-   "tur": "diger",
+   "tur": "indirim",
    "kategori": "restoran",
    "marka": "Yemeksepeti",
    "magazalar": [],
    "baslik": "Mastercard Logolu Bankkart ile Yemeksepeti'nde 150 TL İndirim",
    "ozet": "Mastercard Logolu Bankkart ile Yemeksepeti'nde 150 TL İndirim",
    "kazanc": {
-    "deger": null,
-    "birim": null
+    "deger": 150.0,
+    "birim": "TL"
    },
    "min_harcama_tl": 600.0,
    "baslangic": "2026-12-02",
@@ -38950,10 +38952,10 @@
    "butce": "keyif",
    "yurtdisi": false,
    "kitle": "genel",
-   "kazanc_orani": null,
-   "raf": "ayricalik",
+   "kazanc_orani": 25.0,
+   "raf": "akis",
    "marka_anahtari": "yemeksepeti",
-   "skor": 0.0
+   "skor": 75.0
   },
   {
    "id": "bankkart-bankkart-prestijinize-boynerde-1000-tl-indirim",
@@ -38961,15 +38963,15 @@
    "bankalar": [
     "Ziraat Bankası"
    ],
-   "tur": "diger",
+   "tur": "indirim",
    "kategori": "giyim",
    "marka": "Boyner",
    "magazalar": [],
    "baslik": "Bankkart Prestij'inize Boyner'de 1.000 TL İndirim",
    "ozet": "Bankkart Prestij'inize Boyner'de 1.000 TL İndirim",
    "kazanc": {
-    "deger": null,
-    "birim": null
+    "deger": 1000.0,
+    "birim": "TL"
    },
    "min_harcama_tl": 5000.0,
    "baslangic": "2026-06-19",
@@ -38989,10 +38991,10 @@
    "butce": "giyim",
    "yurtdisi": false,
    "kitle": "genel",
-   "kazanc_orani": null,
-   "raf": "ayricalik",
+   "kazanc_orani": 20.0,
+   "raf": "surekli",
    "marka_anahtari": "boyner",
-   "skor": 0.0
+   "skor": 60.0
   },
   {
    "id": "bankkart-bankkart-prestijinize-galataportta-otopark-odemeniz-1-tl",
@@ -39039,15 +39041,16 @@
    "bankalar": [
     "Ziraat Bankası"
    ],
-   "tur": "taksit",
+   "tur": "indirim",
    "kategori": "seyahat",
    "marka": "Budget",
    "magazalar": [],
    "baslik": "Budget'ta %33 İndirim ve 5 Taksit",
    "ozet": "Budget'ta %33 İndirim ve 5 Taksit",
    "kazanc": {
-    "deger": 5,
-    "birim": "taksit"
+    "deger": 33.0,
+    "birim": "yuzde",
+    "ek_taksit": 5
    },
    "min_harcama_tl": null,
    "baslangic": "2026-09-15",
@@ -39067,10 +39070,10 @@
    "butce": "keyif",
    "yurtdisi": false,
    "kitle": "genel",
-   "kazanc_orani": null,
+   "kazanc_orani": 33.0,
    "raf": "surekli",
    "marka_anahtari": "budget",
-   "skor": 10.0
+   "skor": 104.0
   },
   {
    "id": "bankkart-enterpriseda-arac-kiralamalarinizda-30-indirim",
@@ -39078,15 +39081,15 @@
    "bankalar": [
     "Ziraat Bankası"
    ],
-   "tur": "diger",
+   "tur": "indirim",
    "kategori": "seyahat",
    "marka": "Enterprise",
    "magazalar": [],
    "baslik": "Enterprise'da Araç Kiralamalarınızda %30 İndirim",
    "ozet": "Enterprise'da Araç Kiralamalarınızda %30 İndirim",
    "kazanc": {
-    "deger": null,
-    "birim": null
+    "deger": 30.0,
+    "birim": "yuzde"
    },
    "min_harcama_tl": null,
    "baslangic": "2025-07-14",
@@ -39106,10 +39109,10 @@
    "butce": "keyif",
    "yurtdisi": false,
    "kitle": "genel",
-   "kazanc_orani": null,
-   "raf": "ayricalik",
+   "kazanc_orani": 30.0,
+   "raf": "surekli",
    "marka_anahtari": "enterprise",
-   "skor": 0.0
+   "skor": 90.0
   },
   {
    "id": "bankkart-progoda-transfer-hizmetlerine-25-indirim",
@@ -39117,15 +39120,15 @@
    "bankalar": [
     "Ziraat Bankası"
    ],
-   "tur": "diger",
+   "tur": "indirim",
    "kategori": "seyahat",
    "marka": "Progo",
    "magazalar": [],
    "baslik": "Progo'da Transfer Hizmetlerine %25 İndirim",
    "ozet": "Progo'da Transfer Hizmetlerine %25 İndirim",
    "kazanc": {
-    "deger": null,
-    "birim": null
+    "deger": 25.0,
+    "birim": "yuzde"
    },
    "min_harcama_tl": null,
    "baslangic": "2026-05-18",
@@ -39145,10 +39148,10 @@
    "butce": "keyif",
    "yurtdisi": false,
    "kitle": "genel",
-   "kazanc_orani": null,
-   "raf": "ayricalik",
+   "kazanc_orani": 25.0,
+   "raf": "surekli",
    "marka_anahtari": "progo",
-   "skor": 0.0
+   "skor": 75.0
   },
   {
    "id": "bankkart-yolcu360ta-yurt-disi-arac-kiralamalarinizda-15-indirim",
@@ -39156,15 +39159,15 @@
    "bankalar": [
     "Ziraat Bankası"
    ],
-   "tur": "diger",
+   "tur": "indirim",
    "kategori": "seyahat",
    "marka": "Yolcu360",
    "magazalar": [],
    "baslik": "Yolcu360'ta Yurt Dışı Araç Kiralamalarınızda %15 İndirim",
    "ozet": "Yolcu360'ta Yurt Dışı Araç Kiralamalarınızda %15 İndirim",
    "kazanc": {
-    "deger": null,
-    "birim": null
+    "deger": 15.0,
+    "birim": "yuzde"
    },
    "min_harcama_tl": null,
    "baslangic": "2025-01-01",
@@ -39184,10 +39187,10 @@
    "butce": "yurtdisi",
    "yurtdisi": true,
    "kitle": "genel",
-   "kazanc_orani": null,
-   "raf": "ayricalik",
+   "kazanc_orani": 15.0,
+   "raf": "surekli",
    "marka_anahtari": "yolcu360",
-   "skor": 0.0
+   "skor": 45.0
   },
   {
    "id": "bankkart-yolcu360ta-yurt-ici-arac-kiralamalarinizda-10-indirim",
@@ -39195,15 +39198,15 @@
    "bankalar": [
     "Ziraat Bankası"
    ],
-   "tur": "diger",
+   "tur": "indirim",
    "kategori": "seyahat",
    "marka": "Yolcu360",
    "magazalar": [],
    "baslik": "Yolcu360'ta Yurt İçi Araç Kiralamalarınızda %10 İndirim",
    "ozet": "Yolcu360'ta Yurt İçi Araç Kiralamalarınızda %10 İndirim",
    "kazanc": {
-    "deger": null,
-    "birim": null
+    "deger": 10.0,
+    "birim": "yuzde"
    },
    "min_harcama_tl": null,
    "baslangic": "2025-01-01",
@@ -39223,10 +39226,10 @@
    "butce": "keyif",
    "yurtdisi": false,
    "kitle": "genel",
-   "kazanc_orani": null,
-   "raf": "ayricalik",
+   "kazanc_orani": 10.0,
+   "raf": "surekli",
    "marka_anahtari": "yolcu360",
-   "skor": 0.0
+   "skor": 30.0
   },
   {
    "id": "bankkart-kultur-sanat-harcamalariniza-toplam-500-tl-jest-lira",
@@ -42741,15 +42744,15 @@
    "bankalar": [
     "Ziraat Bankası"
    ],
-   "tur": "diger",
+   "tur": "indirim",
    "kategori": "eglence",
    "marka": "D&R",
    "magazalar": [],
    "baslik": "TROY Logolu Bankkart'ınıza D&R'da 1.000 TL'ye varan İndirim",
    "ozet": "TROY Logolu Bankkart'ınıza D&R'da 1.000 TL'ye varan İndirim",
    "kazanc": {
-    "deger": null,
-    "birim": null
+    "deger": 1000.0,
+    "birim": "TL"
    },
    "min_harcama_tl": 1000.0,
    "baslangic": "2026-11-25",
@@ -42770,9 +42773,9 @@
    "yurtdisi": false,
    "kitle": "genel",
    "kazanc_orani": null,
-   "raf": "ayricalik",
+   "raf": "akis",
    "marka_anahtari": "dr",
-   "skor": 0.0
+   "skor": 20.0
   },
   {
    "id": "bankkart-bankkart-genclilere-dijital-platform-odemelerinde-50-jest-lira",
@@ -43055,15 +43058,15 @@
    "bankalar": [
     "Ziraat Bankası"
    ],
-   "tur": "diger",
+   "tur": "indirim",
    "kategori": "diger",
    "marka": "Sosyopix",
    "magazalar": [],
    "baslik": "Sosyopix'te %20 İndirim",
    "ozet": "Sosyopix'te %20 İndirim",
    "kazanc": {
-    "deger": null,
-    "birim": null
+    "deger": 20.0,
+    "birim": "yuzde"
    },
    "min_harcama_tl": null,
    "baslangic": "2026-05-05",
@@ -43083,10 +43086,10 @@
    "butce": null,
    "yurtdisi": false,
    "kitle": "genel",
-   "kazanc_orani": null,
-   "raf": "ayricalik",
+   "kazanc_orani": 20.0,
+   "raf": "surekli",
    "marka_anahtari": "sosyopix",
-   "skor": 0.0
+   "skor": 60.0
   },
   {
    "id": "bankkart-novakidde-35-indirim",
@@ -43094,15 +43097,15 @@
    "bankalar": [
     "Ziraat Bankası"
    ],
-   "tur": "diger",
+   "tur": "indirim",
    "kategori": "egitim",
    "marka": "Novakid",
    "magazalar": [],
    "baslik": "Novakid'de %35 İndirim",
    "ozet": "Novakid'de %35 İndirim",
    "kazanc": {
-    "deger": null,
-    "birim": null
+    "deger": 35.0,
+    "birim": "yuzde"
    },
    "min_harcama_tl": null,
    "baslangic": "2026-04-27",
@@ -43122,10 +43125,10 @@
    "butce": "okul",
    "yurtdisi": false,
    "kitle": "genel",
-   "kazanc_orani": null,
-   "raf": "ayricalik",
+   "kazanc_orani": 35.0,
+   "raf": "surekli",
    "marka_anahtari": "novakid",
-   "skor": 0.0
+   "skor": 105.0
   },
   {
    "id": "bankkart-konusarak-ogrende-2-ay-hediye-ve-10-indirim",
@@ -43133,15 +43136,15 @@
    "bankalar": [
     "Ziraat Bankası"
    ],
-   "tur": "diger",
+   "tur": "indirim",
    "kategori": "egitim",
    "marka": "Konuşarak Öğren",
    "magazalar": [],
    "baslik": "Konuşarak Öğren'de 2 Ay Hediye ve %10 İndirim",
    "ozet": "Konuşarak Öğren'de 2 Ay Hediye ve %10 İndirim",
    "kazanc": {
-    "deger": null,
-    "birim": null
+    "deger": 10.0,
+    "birim": "yuzde"
    },
    "min_harcama_tl": null,
    "baslangic": "2026-02-03",
@@ -43161,10 +43164,10 @@
    "butce": "okul",
    "yurtdisi": false,
    "kitle": "genel",
-   "kazanc_orani": null,
-   "raf": "ayricalik",
+   "kazanc_orani": 10.0,
+   "raf": "surekli",
    "marka_anahtari": "konuşaraköğren",
-   "skor": 0.0
+   "skor": 30.0
   },
   {
    "id": "bankkart-a101de-6-taksit",
@@ -45675,15 +45678,15 @@
    "bankalar": [
     "Garanti BBVA"
    ],
-   "tur": "diger",
+   "tur": "indirim",
    "kategori": "otomotiv",
    "marka": "Dailydrive Rent a Car",
    "magazalar": [],
    "baslik": "Dailydrive Rent a Car'da %30 İndirim!",
    "ozet": "Dailydrive Rent a Car'da %30 İndirim!",
    "kazanc": {
-    "deger": null,
-    "birim": null
+    "deger": 30.0,
+    "birim": "yuzde"
    },
    "min_harcama_tl": null,
    "baslangic": "2026-03-13",
@@ -45702,10 +45705,10 @@
    "butce": "arac",
    "yurtdisi": false,
    "kitle": "genel",
-   "kazanc_orani": null,
-   "raf": "ayricalik",
+   "kazanc_orani": 30.0,
+   "raf": "surekli",
    "marka_anahtari": "dailydriverentacar",
-   "skor": 0.0
+   "skor": 90.0
   },
   {
    "id": "shopandfly-enterpriseda-35-indirim",
@@ -46131,15 +46134,15 @@
    "bankalar": [
     "Garanti BBVA"
    ],
-   "tur": "diger",
+   "tur": "indirim",
    "kategori": "seyahat",
    "marka": null,
    "magazalar": [],
    "baslik": "Yolcu360'tan Garanti BBVA'lılara Özel Yurt İçinde %10 İndirim!",
    "ozet": "Yolcu360'tan Garanti BBVA'lılara Özel Yurt İçinde %10 İndirim!",
    "kazanc": {
-    "deger": null,
-    "birim": null
+    "deger": 10.0,
+    "birim": "yuzde"
    },
    "min_harcama_tl": null,
    "baslangic": "2026-02-27",
@@ -46158,10 +46161,10 @@
    "butce": "keyif",
    "yurtdisi": false,
    "kitle": "genel",
-   "kazanc_orani": null,
-   "raf": "ayricalik",
+   "kazanc_orani": 10.0,
+   "raf": "surekli",
    "marka_anahtari": null,
-   "skor": 0.0
+   "skor": 30.0
   },
   {
    "id": "shopandfly-yunanistandaki-restoran-harcamalariniza-20-indirim-aralik",
@@ -49500,7 +49503,7 @@
    "marka": "BonusFlaş",
    "magazalar": [],
    "baslik": "BonusFlaş'ta yeni yıl hediyelerle geliyor!",
-   "ozet": "1 Aralık 2026 – 15 Ocak 2027 tarihleri arasında BonusFlaş’ı ziyaret edip çekilişe katılan müşterilerimiz arasından 1 kişi Togg T10F V2 RWD Uzun Menzil, 2 kişi Vespa Primavera 150, 8 kişi iPhone 18 Pro Max 256 GB kazanacaktır.",
+   "ozet": "BonusFlaş'ta yeni yıl hediyelerle geliyor!",
    "kazanc": {
     "deger": null,
     "birim": null
@@ -49515,8 +49518,8 @@
    "kaynak_url": "https://www.shopandfly.com.tr/kampanyalar/bonusflasta-yeni-yil-hediyelerle-geliyor-aralik-15",
    "durum": "aktif",
    "eklenme": "2026-12-22",
+   "saglik_tarihi": "2026-12-22",
    "guncellenme": "2026-12-22",
-   "banka_kategori": null,
    "detay_okundu": "2026-12-22",
    "detay_surum": 7,
    "butce": null,
@@ -49525,8 +49528,7 @@
    "kazanc_orani": null,
    "raf": "ayricalik",
    "marka_anahtari": "bonusflaş",
-   "skor": 5.0,
-   "saglik_tarihi": "2026-12-22"
+   "skor": 5.0
   },
   {
    "id": "shopandfly-1000000-tl-5000000-tl-arasi-dijitalgibgovtrden-yapilan-gelir-vergisi-odemelerinize-ucretsiz-2-taksit-aralik",
@@ -51979,15 +51981,15 @@
    "bankalar": [
     "Garanti BBVA"
    ],
-   "tur": "diger",
+   "tur": "indirim",
    "kategori": "otomotiv",
    "marka": "Dailydrive Rent a Car",
    "magazalar": [],
    "baslik": "Dailydrive Rent a Car'da %30 İndirim!",
    "ozet": "Dailydrive Rent a Car'da %30 İndirim!",
    "kazanc": {
-    "deger": null,
-    "birim": null
+    "deger": 30.0,
+    "birim": "yuzde"
    },
    "min_harcama_tl": null,
    "baslangic": "2026-03-13",
@@ -52006,10 +52008,10 @@
    "butce": "arac",
    "yurtdisi": false,
    "kitle": "genel",
-   "kazanc_orani": null,
-   "raf": "ayricalik",
+   "kazanc_orani": 30.0,
+   "raf": "surekli",
    "marka_anahtari": "dailydriverentacar",
-   "skor": 0.0
+   "skor": 90.0
   },
   {
    "id": "milessmiles-enterpriseda-35-indirim",
@@ -52131,15 +52133,15 @@
    "bankalar": [
     "Garanti BBVA"
    ],
-   "tur": "diger",
+   "tur": "indirim",
    "kategori": "seyahat",
    "marka": null,
    "magazalar": [],
    "baslik": "Yolcu360'tan Garanti BBVA'lılara Özel Yurt İçinde %10 İndirim!",
    "ozet": "Yolcu360'tan Garanti BBVA'lılara Özel Yurt İçinde %10 İndirim!",
    "kazanc": {
-    "deger": null,
-    "birim": null
+    "deger": 10.0,
+    "birim": "yuzde"
    },
    "min_harcama_tl": null,
    "baslangic": "2026-02-27",
@@ -52158,10 +52160,10 @@
    "butce": "keyif",
    "yurtdisi": false,
    "kitle": "genel",
-   "kazanc_orani": null,
-   "raf": "ayricalik",
+   "kazanc_orani": 10.0,
+   "raf": "surekli",
    "marka_anahtari": null,
-   "skor": 0.0
+   "skor": 30.0
   },
   {
    "id": "milessmiles-alldayesimcom-da-40-indirim-aralik",
@@ -55915,15 +55917,15 @@
    "bankalar": [
     "Garanti BBVA"
    ],
-   "tur": "diger",
+   "tur": "indirim",
    "kategori": "seyahat",
    "marka": null,
    "magazalar": [],
    "baslik": "İstanbul Havalimanı İç Hatlar Lounge’da %50 İndirim Ayrıcalığı!",
    "ozet": "İstanbul Havalimanı İç Hatlar Lounge’da %50 İndirim Ayrıcalığı!",
    "kazanc": {
-    "deger": null,
-    "birim": null
+    "deger": 50.0,
+    "birim": "yuzde"
    },
    "min_harcama_tl": null,
    "baslangic": "2026-12-01",
@@ -55942,10 +55944,10 @@
    "butce": "yurtdisi",
    "yurtdisi": true,
    "kitle": "genel",
-   "kazanc_orani": null,
-   "raf": "ayricalik",
+   "kazanc_orani": 50.0,
+   "raf": "akis",
    "marka_anahtari": null,
-   "skor": 0.0
+   "skor": 150.0
   },
   {
    "id": "milessmiles-konusarak-ogrende-paket-alimlarinda-2-aya-varan-paket-firsati-kasim",
@@ -66818,15 +66820,15 @@
    "bankalar": [
     "Garanti BBVA"
    ],
-   "tur": "diger",
+   "tur": "indirim",
    "kategori": "restoran",
    "marka": "Balıkev İstinye Park İzmir",
    "magazalar": [],
    "baslik": "Balıkev İstinye Park İzmir’de %10 İndirim Ayrıcalığı!",
    "ozet": "Balıkev İstinye Park İzmir’de %10 İndirim Ayrıcalığı!",
    "kazanc": {
-    "deger": null,
-    "birim": null
+    "deger": 10.0,
+    "birim": "yuzde"
    },
    "min_harcama_tl": null,
    "baslangic": "2026-10-27",
@@ -66846,10 +66848,10 @@
    "butce": "keyif",
    "yurtdisi": false,
    "kitle": "genel",
-   "kazanc_orani": null,
-   "raf": "ayricalik",
+   "kazanc_orani": 10.0,
+   "raf": "surekli",
    "marka_anahtari": "balıkevistinyeparkizmir",
-   "skor": 0.0
+   "skor": 30.0
   },
   {
    "id": "amex-lifestyle-antalya-kutuplus-restoran-kampanyasi",
@@ -66857,15 +66859,15 @@
    "bankalar": [
     "Garanti BBVA"
    ],
-   "tur": "diger",
+   "tur": "indirim",
    "kategori": "restoran",
    "marka": "Antalya Kutu Plus Restoran",
    "magazalar": [],
    "baslik": "Antalya Kutu Plus Restoran'da %10 İndirim Ayrıcalığı!",
    "ozet": "Antalya Kutu Plus Restoran'da %10 İndirim Ayrıcalığı!",
    "kazanc": {
-    "deger": null,
-    "birim": null
+    "deger": 10.0,
+    "birim": "yuzde"
    },
    "min_harcama_tl": null,
    "baslangic": "2026-11-10",
@@ -66885,10 +66887,10 @@
    "butce": "keyif",
    "yurtdisi": false,
    "kitle": "genel",
-   "kazanc_orani": null,
-   "raf": "ayricalik",
+   "kazanc_orani": 10.0,
+   "raf": "surekli",
    "marka_anahtari": "antalyakutuplusrestoran",
-   "skor": 0.0
+   "skor": 30.0
   },
   {
    "id": "amex-lifestyle-per-la-suadiye-kampanyasi",
@@ -67971,15 +67973,15 @@
    "bankalar": [
     "HSBC"
    ],
-   "tur": "diger",
+   "tur": "indirim",
    "kategori": "seyahat",
    "marka": null,
    "magazalar": [],
    "baslik": "Yurt Dışı Duty Free Harcamalarında %15 İndirim!",
    "ozet": "Yurt Dışı Duty Free Harcamalarında %15 İndirim!",
    "kazanc": {
-    "deger": null,
-    "birim": null
+    "deger": 15.0,
+    "birim": "yuzde"
    },
    "min_harcama_tl": null,
    "baslangic": "2026-11-01",
@@ -67998,10 +68000,10 @@
    "butce": "yurtdisi",
    "yurtdisi": true,
    "kitle": "genel",
-   "kazanc_orani": null,
-   "raf": "ayricalik",
+   "kazanc_orani": 15.0,
+   "raf": "surekli",
    "marka_anahtari": null,
-   "skor": 0.0
+   "skor": 45.0
   },
   {
    "id": "advantage-yurt-disi-restoran-harcamalarinda-15-indirim",
@@ -68009,15 +68011,15 @@
    "bankalar": [
     "HSBC"
    ],
-   "tur": "diger",
+   "tur": "indirim",
    "kategori": "seyahat",
    "marka": null,
    "magazalar": [],
    "baslik": "Yurt Dışı Restoran Harcamalarında %15 İndirim!",
    "ozet": "Yurt Dışı Restoran Harcamalarında %15 İndirim!",
    "kazanc": {
-    "deger": null,
-    "birim": null
+    "deger": 15.0,
+    "birim": "yuzde"
    },
    "min_harcama_tl": null,
    "baslangic": "2026-11-01",
@@ -68036,10 +68038,10 @@
    "butce": "yurtdisi",
    "yurtdisi": true,
    "kitle": "genel",
-   "kazanc_orani": null,
-   "raf": "ayricalik",
+   "kazanc_orani": 15.0,
+   "raf": "surekli",
    "marka_anahtari": null,
-   "skor": 0.0
+   "skor": 45.0
   },
   {
    "id": "advantage-yurt-disi-otel-harcamalarinda-10-indirim",
@@ -68047,15 +68049,15 @@
    "bankalar": [
     "HSBC"
    ],
-   "tur": "diger",
+   "tur": "indirim",
    "kategori": "seyahat",
    "marka": null,
    "magazalar": [],
    "baslik": "Yurt dışı otel harcamalarında %10 İndirim!",
    "ozet": "Yurt dışı otel harcamalarında %10 İndirim!",
    "kazanc": {
-    "deger": null,
-    "birim": null
+    "deger": 10.0,
+    "birim": "yuzde"
    },
    "min_harcama_tl": null,
    "baslangic": "2026-10-05",
@@ -68074,10 +68076,10 @@
    "butce": "yurtdisi",
    "yurtdisi": true,
    "kitle": "genel",
-   "kazanc_orani": null,
-   "raf": "ayricalik",
+   "kazanc_orani": 10.0,
+   "raf": "akis",
    "marka_anahtari": null,
-   "skor": 0.0
+   "skor": 30.0
   },
   {
    "id": "advantage-sabiha-gokcen-ic-hatlar-terminalinde-gecerli-ucretsiz-allways-fast-trackhizli-gecis",
@@ -74467,15 +74469,15 @@
    "bankalar": [
     "Anadolubank"
    ],
-   "tur": "diger",
+   "tur": "indirim",
    "kategori": "giyim",
    "marka": null,
    "magazalar": [],
-   "baslik": "Masterpass’e Kayıtlı Anadolubank Mastercard'ınıza FashFed’de 1.000 TL İndirim! Masterpass’e Kayıtlı Anadolubank Mastercard'ınıza FashFed’de...",
-   "ozet": "Masterpass’e Kayıtlı Anadolubank Mastercard'ınıza FashFed’de 1.000 TL İndirim! Masterpass’e Kayıtlı Anadolubank Mastercard'ınıza FashFed’de...",
+   "baslik": "Masterpass’e Kayıtlı Anadolubank Mastercard'ınıza FashFed’de 1.000 TL İndirim!",
+   "ozet": "Masterpass’e Kayıtlı Anadolubank Mastercard'ınıza FashFed’de 1.000 TL İndirim!",
    "kazanc": {
-    "deger": null,
-    "birim": null
+    "deger": 1000.0,
+    "birim": "TL"
    },
    "min_harcama_tl": 7000.0,
    "baslangic": "2026-10-16",
@@ -74494,10 +74496,10 @@
    "butce": "giyim",
    "yurtdisi": false,
    "kitle": "genel",
-   "kazanc_orani": null,
-   "raf": "ayricalik",
+   "kazanc_orani": 14.3,
+   "raf": "akis",
    "marka_anahtari": null,
-   "skor": 0.0
+   "skor": 42.9
   },
   {
    "id": "anadolubank-anadolubank-troy-kartinizla-pttavm-de-1-000-tl-ve-uzeri-alisverislerinize-200-tl-toplamda-1-000-tl-indirim-k",
@@ -74511,8 +74513,8 @@
    "magazalar": [
     "PttAVM"
    ],
-   "baslik": "Anadolubank TROY kartınızla PttAVM’de 1.000 TL ve üzeri alışverişlerinize 200 TL, toplamda 1.000 TL indirim kazanma fırsatını kaçırmayın! Anadolubank TROY kartınızla PttAVM’de 1.000 TL ve üzeri alış...",
-   "ozet": "Anadolubank TROY kartınızla PttAVM’de 1.000 TL ve üzeri alışverişlerinize 200 TL, toplamda 1.000 TL indirim kazanma fırsatını kaçırmayın! Anadolubank TROY kartınızla PttAVM’de 1.000 TL ve üzeri alış...",
+   "baslik": "Anadolubank TROY kartınızla PttAVM’de 1.000 TL ve üzeri alışverişlerinize 200 TL, toplamda 1.000 TL indirim kazanma fırsatını kaçırmayın!",
+   "ozet": "Anadolubank TROY kartınızla PttAVM’de 1.000 TL ve üzeri alışverişlerinize 200 TL, toplamda 1.000 TL indirim kazanma fırsatını kaçırmayın!",
    "kazanc": {
     "deger": 1000.0,
     "birim": "TL"
@@ -74549,8 +74551,8 @@
    "kategori": "diger",
    "marka": null,
    "magazalar": [],
-   "baslik": "Anadolubank Mastercard'ınız ile Google Play harcamalarınızda %50 indirim kazanın! Anadolubank Mastercard'ınız ile Google Play harcamalarınızda...",
-   "ozet": "Anadolubank Mastercard'ınız ile Google Play harcamalarınızda %50 indirim kazanın! Anadolubank Mastercard'ınız ile Google Play harcamalarınızda...",
+   "baslik": "Anadolubank Mastercard'ınız ile Google Play harcamalarınızda %50 indirim kazanın!",
+   "ozet": "Anadolubank Mastercard'ınız ile Google Play harcamalarınızda %50 indirim kazanın!",
    "kazanc": {
     "deger": 50.0,
     "birim": "yuzde"
@@ -74587,8 +74589,8 @@
    "kategori": "kuyum",
    "marka": null,
    "magazalar": [],
-   "baslik": "Anadolubank TROY kartınızla Avansas.com’da 6.000 TL ve üzeri alışverişinize 1.000 TL indirim, Avansaspro.com’da 15.000 TL ve üzeri alışverişinize 1.500 TL indirim kazanma fırsatını kaçırmayın! Anadolubank TROY kartınızla Avansas.com’da 6.000 TL ve üzeri...",
-   "ozet": "Kampanya, 1 Aralık 2026 saat 00.01 – 31 Aralık 23:59 tarihleri arasında geçerlidir.",
+   "baslik": "Anadolubank TROY kartınızla Avansas.com’da 6.000 TL ve üzeri alışverişinize 1.000 TL indirim, Avansaspro.com’da 15.000 TL ve üzeri alışverişinize 1.500 TL indirim kazanma fırsatını kaçırmayın!",
+   "ozet": "Anadolubank TROY kartınızla Avansas.com’da 6.000 TL ve üzeri alışverişinize 1.000 TL indirim, Avansaspro.com’da 15.000 TL ve üzeri alışverişinize 1.500 TL indirim kazanma fırsatını kaçırmayın!",
    "kazanc": {
     "deger": 1500.0,
     "birim": "TL"
@@ -74605,7 +74607,6 @@
    "eklenme": "2026-12-22",
    "saglik_tarihi": "2026-12-22",
    "guncellenme": "2026-12-22",
-   "banka_kategori": null,
    "detay_okundu": "2026-12-22",
    "detay_surum": 6,
    "butce": "giyim",
@@ -74664,8 +74665,8 @@
    "kategori": "kuyum",
    "marka": null,
    "magazalar": [],
-   "baslik": "Anadolubank TROY kartınızla Chippin üye işyerlerinden Chippin üzerinden yapacağınız alışverişlerinizde 1.500 TL’ye varan ChipPuan kazanma fırsatı! Anadolubank TROY kartınızla Chippin üye işyerlerinden Chippi...",
-   "ozet": "Anadolubank TROY kartınızla Chippin üye işyerlerinden Chippin üzerinden yapacağınız alışverişlerinizde 1.500 TL’ye varan ChipPuan kazanma fırsatı! Anadolubank TROY kartınızla Chippin üye işyerlerinden Chippi...",
+   "baslik": "Anadolubank TROY kartınızla Chippin üye işyerlerinden Chippin üzerinden yapacağınız alışverişlerinizde 1.500 TL’ye varan ChipPuan kazanma fırsatı!",
+   "ozet": "Anadolubank TROY kartınızla Chippin üye işyerlerinden Chippin üzerinden yapacağınız alışverişlerinizde 1.500 TL’ye varan ChipPuan kazanma fırsatı!",
    "kazanc": {
     "deger": 1500.0,
     "birim": "TL_puan"
@@ -74704,8 +74705,8 @@
    "magazalar": [
     "Getir"
    ],
-   "baslik": "Anadolubank TROY kartınızla Getir market alışverişinizde 250 TL, GetirBüyük market alışverişinizde 500 TL indirim kazanma fırsatı! Anadolubank TROY kartınızla Getir market alışverişinizde 250...",
-   "ozet": "Anadolubank TROY kartınızla Getir market alışverişinizde 250 TL, GetirBüyük market alışverişinizde 500 TL indirim kazanma fırsatı! Anadolubank TROY kartınızla Getir market alışverişinizde 250...",
+   "baslik": "Anadolubank TROY kartınızla Getir market alışverişinizde 250 TL, GetirBüyük market alışverişinizde 500 TL indirim kazanma fırsatı!",
+   "ozet": "Anadolubank TROY kartınızla Getir market alışverişinizde 250 TL, GetirBüyük market alışverişinizde 500 TL indirim kazanma fırsatı!",
    "kazanc": {
     "deger": 500.0,
     "birim": "TL"
@@ -74758,6 +74759,7 @@
    "kaynak_url": "https://www.anadolubank.com.tr/kampanya/celestyal-cruise-039-dan-gemi-turlarinda-10-indirim-firsati",
    "durum": "aktif",
    "eklenme": "2026-12-22",
+   "saglik_tarihi": "2026-12-22",
    "guncellenme": "2026-12-22",
    "detay_okundu": "2026-12-22",
    "detay_surum": 6,
@@ -74767,8 +74769,7 @@
    "kazanc_orani": 10.0,
    "raf": "surekli",
    "marka_anahtari": null,
-   "skor": 30.0,
-   "saglik_tarihi": "2026-12-22"
+   "skor": 30.0
   },
   {
    "id": "anadolubank-novakid-den-30-indirim-firsati",
@@ -74798,7 +74799,6 @@
    "eklenme": "2026-12-22",
    "saglik_tarihi": "2026-12-22",
    "guncellenme": "2026-12-22",
-   "banka_kategori": null,
    "detay_okundu": "2026-12-22",
    "detay_surum": 6,
    "butce": null,
@@ -74857,8 +74857,8 @@
    "kategori": "eglence",
    "marka": "D&R",
    "magazalar": [],
-   "baslik": "Anadolubank TROY kartınızla D&R’da 1.000 TL ve üzeri alışverişlerinize 200 TL, toplamda 1.000 TL indirim kazanma fırsatını kaçırmayın! Anadolubank TROY kartınızla D&R’da 1.000 TL ve üzeri alışver...",
-   "ozet": "Anadolubank TROY kartınızla D&R’da 1.000 TL ve üzeri alışverişlerinize 200 TL, toplamda 1.000 TL indirim kazanma fırsatını kaçırmayın! Anadolubank TROY kartınızla D&R’da 1.000 TL ve üzeri alışver...",
+   "baslik": "Anadolubank TROY kartınızla D&R’da 1.000 TL ve üzeri alışverişlerinize 200 TL, toplamda 1.000 TL indirim kazanma fırsatını kaçırmayın!",
+   "ozet": "Anadolubank TROY kartınızla D&R’da 1.000 TL ve üzeri alışverişlerinize 200 TL, toplamda 1.000 TL indirim kazanma fırsatını kaçırmayın!",
    "kazanc": {
     "deger": 1000.0,
     "birim": "TL"
@@ -74895,8 +74895,8 @@
    "kategori": "otomotiv",
    "marka": null,
    "magazalar": [],
-   "baslik": "D Expert'ten Oto Ekspertiz Hizmetlerinde %20 indirim fırsatı! D Expert'ten Oto Ekspertiz Hizmetlerinde %20 indirim fırsatı...",
-   "ozet": "D Expert'ten Oto Ekspertiz Hizmetlerinde %20 indirim fırsatı! D Expert'ten Oto Ekspertiz Hizmetlerinde %20 indirim fırsatı...",
+   "baslik": "D Expert'ten Oto Ekspertiz Hizmetlerinde %20 indirim fırsatı!",
+   "ozet": "D Expert'ten Oto Ekspertiz Hizmetlerinde %20 indirim fırsatı!",
    "kazanc": {
     "deger": 20.0,
     "birim": "yuzde"
@@ -74933,8 +74933,8 @@
    "kategori": "market",
    "marka": null,
    "magazalar": [],
-   "baslik": "Flipy Market'ten %25 indirim fırsatı! Flipy Market’ten %25 indirim fırsatı!",
-   "ozet": "Flipy Market'ten %25 indirim fırsatı! Flipy Market’ten %25 indirim fırsatı!",
+   "baslik": "Flipy Market'ten %25 indirim fırsatı!",
+   "ozet": "Flipy Market'ten %25 indirim fırsatı!",
    "kazanc": {
     "deger": 25.0,
     "birim": "yuzde"
@@ -74967,15 +74967,15 @@
    "bankalar": [
     "Anadolubank"
    ],
-   "tur": "diger",
+   "tur": "indirim",
    "kategori": "diger",
    "marka": null,
    "magazalar": [],
-   "baslik": "Türkasistans’tan Yunanistan, Bulgaristan ve Makedonya 7/24 Yol Yardım Hizmetinde %20 İndirim fırsatı! Türkasistans’tan Yunanistan, Bulgaristan ve Makedonya 7/24 Y...",
-   "ozet": "Türkasistans’tan Yunanistan, Bulgaristan ve Makedonya 7/24 Yol Yardım Hizmetinde %20 İndirim fırsatı! Türkasistans’tan Yunanistan, Bulgaristan ve Makedonya 7/24 Y...",
+   "baslik": "Türkasistans’tan Yunanistan, Bulgaristan ve Makedonya 7/24 Yol Yardım Hizmetinde %20 İndirim fırsatı!",
+   "ozet": "Türkasistans’tan Yunanistan, Bulgaristan ve Makedonya 7/24 Yol Yardım Hizmetinde %20 İndirim fırsatı!",
    "kazanc": {
-    "deger": null,
-    "birim": null
+    "deger": 20.0,
+    "birim": "yuzde"
    },
    "min_harcama_tl": null,
    "baslangic": null,
@@ -74989,16 +74989,15 @@
    "eklenme": "2026-12-22",
    "saglik_tarihi": "2026-12-22",
    "guncellenme": "2026-12-22",
-   "banka_kategori": null,
    "detay_okundu": "2026-12-22",
    "detay_surum": 6,
    "butce": null,
    "yurtdisi": false,
    "kitle": "genel",
-   "kazanc_orani": null,
-   "raf": "ayricalik",
+   "kazanc_orani": 20.0,
+   "raf": "surekli",
    "marka_anahtari": null,
-   "skor": 0.0
+   "skor": 60.0
   },
   {
    "id": "anadolubank-turkasistans-tan-arac-yikama-ve-arac-check-up-hizmetlerinde-35-indirim-firsati",
@@ -75010,8 +75009,8 @@
    "kategori": "eglence",
    "marka": null,
    "magazalar": [],
-   "baslik": "Türkasistans’tan Araç Yıkama ve Araç Check Up hizmetlerinde %35 indirim fırsatı! Türkasistans’tan Araç Yıkama ve Araç Check Up hizmetlerinde ...",
-   "ozet": "Türkasistans’tan Araç Yıkama ve Araç Check Up hizmetlerinde %35 indirim fırsatı! Türkasistans’tan Araç Yıkama ve Araç Check Up hizmetlerinde ...",
+   "baslik": "Türkasistans’tan Araç Yıkama ve Araç Check Up hizmetlerinde %35 indirim fırsatı!",
+   "ozet": "Türkasistans’tan Araç Yıkama ve Araç Check Up hizmetlerinde %35 indirim fırsatı!",
    "kazanc": {
     "deger": 35.0,
     "birim": "yuzde"
@@ -75026,6 +75025,7 @@
    "kaynak_url": "https://www.anadolubank.com.tr/kampanya/turkasistans-tan-arac-yikama-ve-arac-check-up-hizmetlerinde-35-indirim-firsati",
    "durum": "aktif",
    "eklenme": "2026-12-22",
+   "saglik_tarihi": "2026-12-22",
    "guncellenme": "2026-12-22",
    "detay_okundu": "2026-12-22",
    "detay_surum": 6,
@@ -75035,8 +75035,7 @@
    "kazanc_orani": 35.0,
    "raf": "surekli",
    "marka_anahtari": null,
-   "skor": 105.0,
-   "saglik_tarihi": "2026-12-22"
+   "skor": 105.0
   },
   {
    "id": "anadolubank-kargonomi-den-500tl-tutarinda-ucretsiz-kargo-bakiye-firsati",
@@ -75064,6 +75063,7 @@
    "kaynak_url": "https://www.anadolubank.com.tr/kampanya/kargonomi-den-500tl-tutarinda-ucretsiz-kargo-bakiye-firsati",
    "durum": "aktif",
    "eklenme": "2026-12-22",
+   "saglik_tarihi": "2026-12-22",
    "guncellenme": "2026-12-22",
    "detay_okundu": "2026-12-22",
    "detay_surum": 6,
@@ -75073,8 +75073,7 @@
    "kazanc_orani": null,
    "raf": "ayricalik",
    "marka_anahtari": null,
-   "skor": 0.0,
-   "saglik_tarihi": "2026-12-22"
+   "skor": 0.0
   },
   {
    "id": "anadolubank-otopratik-ten-periyodik-bakimda-online-odemede-15-indirim-firsati",
@@ -75082,15 +75081,15 @@
    "bankalar": [
     "Anadolubank"
    ],
-   "tur": "diger",
+   "tur": "indirim",
    "kategori": "e-ticaret",
    "marka": null,
    "magazalar": [],
-   "baslik": "Otopratik'ten Periyodik Bakımda Online Ödemede %15 İndirim Fırsatı! Otopratik'ten Periyodik Bakımda Online Ödemede %15 İndirim F...",
-   "ozet": "Otopratik'ten Periyodik Bakımda Online Ödemede %15 İndirim Fırsatı! Otopratik'ten Periyodik Bakımda Online Ödemede %15 İndirim F...",
+   "baslik": "Otopratik'ten Periyodik Bakımda Online Ödemede %15 İndirim Fırsatı!",
+   "ozet": "Otopratik'ten Periyodik Bakımda Online Ödemede %15 İndirim Fırsatı!",
    "kazanc": {
-    "deger": null,
-    "birim": null
+    "deger": 15.0,
+    "birim": "yuzde"
    },
    "min_harcama_tl": null,
    "baslangic": null,
@@ -75102,17 +75101,17 @@
    "kaynak_url": "https://www.anadolubank.com.tr/kampanya/otopratik-ten-periyodik-bakimda-online-odemede-15-indirim-firsati",
    "durum": "aktif",
    "eklenme": "2026-12-22",
+   "saglik_tarihi": "2026-12-22",
    "guncellenme": "2026-12-22",
    "detay_okundu": "2026-12-22",
    "detay_surum": 6,
    "butce": null,
    "yurtdisi": false,
    "kitle": "genel",
-   "kazanc_orani": null,
-   "raf": "ayricalik",
+   "kazanc_orani": 15.0,
+   "raf": "surekli",
    "marka_anahtari": null,
-   "skor": 0.0,
-   "saglik_tarihi": "2026-12-22"
+   "skor": 45.0
   },
   {
    "id": "anadolubank-koctas-039-tan-9-039-a-varan-indirim-firsati",
@@ -75124,8 +75123,8 @@
    "kategori": "mobilya",
    "marka": "Koçtaş",
    "magazalar": [],
-   "baslik": "Koçtaş'tan %9'a varan indirim fırsatı! Anadolubank Müşterilerine Koçtaş'tan %9'a varan indirim fırs...",
-   "ozet": "Koçtaş'tan %9'a varan indirim fırsatı! Anadolubank Müşterilerine Koçtaş'tan %9'a varan indirim fırs...",
+   "baslik": "Koçtaş'tan %9'a varan indirim fırsatı!",
+   "ozet": "Koçtaş'tan %9'a varan indirim fırsatı!",
    "kazanc": {
     "deger": 9.0,
     "birim": "yuzde"
@@ -75178,8 +75177,8 @@
    "kaynak_url": "https://www.anadolubank.com.tr/kampanya/mclub-dan-10-ekstra-indirim-firsati",
    "durum": "aktif",
    "eklenme": "2026-12-22",
+   "saglik_tarihi": "2026-12-22",
    "guncellenme": "2026-12-22",
-   "banka_kategori": null,
    "detay_okundu": "2026-12-22",
    "detay_surum": 6,
    "butce": null,
@@ -75188,8 +75187,7 @@
    "kazanc_orani": 10.0,
    "raf": "surekli",
    "marka_anahtari": null,
-   "skor": 30.0,
-   "saglik_tarihi": "2026-12-22"
+   "skor": 30.0
   },
   {
    "id": "anadolubank-cookshop-039-tan-20-indirim-firsati",
@@ -75201,8 +75199,8 @@
    "kategori": "diger",
    "marka": null,
    "magazalar": [],
-   "baslik": "Cookshop'tan %20 indirim fırsatı! Anadolubank Müşterilerine Cookshop'tan %20 indirim fırsatı!",
-   "ozet": "Cookshop'tan %20 indirim fırsatı! Anadolubank Müşterilerine Cookshop'tan %20 indirim fırsatı!",
+   "baslik": "Cookshop'tan %20 indirim fırsatı!",
+   "ozet": "Cookshop'tan %20 indirim fırsatı!",
    "kazanc": {
     "deger": 20.0,
     "birim": "yuzde"
@@ -75217,6 +75215,7 @@
    "kaynak_url": "https://www.anadolubank.com.tr/kampanya/cookshop-039-tan-20-indirim-firsati",
    "durum": "aktif",
    "eklenme": "2026-12-22",
+   "saglik_tarihi": "2026-12-22",
    "guncellenme": "2026-12-22",
    "detay_okundu": "2026-12-22",
    "detay_surum": 6,
@@ -75226,8 +75225,7 @@
    "kazanc_orani": 20.0,
    "raf": "surekli",
    "marka_anahtari": null,
-   "skor": 60.0,
-   "saglik_tarihi": "2026-12-22"
+   "skor": 60.0
   },
   {
    "id": "anadolubank-kaffee-schutz-den-kucuk-boy-kahve-firsati",
@@ -75255,6 +75253,7 @@
    "kaynak_url": "https://www.anadolubank.com.tr/kampanya/kaffee-schutz-den-kucuk-boy-kahve-firsati",
    "durum": "aktif",
    "eklenme": "2026-12-22",
+   "saglik_tarihi": "2026-12-22",
    "guncellenme": "2026-12-22",
    "detay_okundu": "2026-12-22",
    "detay_surum": 6,
@@ -75264,8 +75263,7 @@
    "kazanc_orani": null,
    "raf": "ayricalik",
    "marka_anahtari": null,
-   "skor": 0.0,
-   "saglik_tarihi": "2026-12-22"
+   "skor": 0.0
   },
   {
    "id": "anadolubank-kaffee-schutz-den-25-indirim-firsati",
@@ -75331,6 +75329,7 @@
    "kaynak_url": "https://www.anadolubank.com.tr/kampanya/weoll-go-kobi-paketlerinde-20-indirim-firsati",
    "durum": "aktif",
    "eklenme": "2026-12-22",
+   "saglik_tarihi": "2026-12-22",
    "guncellenme": "2026-12-22",
    "detay_okundu": "2026-12-22",
    "detay_surum": 6,
@@ -75340,8 +75339,7 @@
    "kazanc_orani": 20.0,
    "raf": "surekli",
    "marka_anahtari": null,
-   "skor": 60.0,
-   "saglik_tarihi": "2026-12-22"
+   "skor": 60.0
   },
   {
    "id": "anadolubank-workhy-den-dunyada-dijital-sirketlesme-sureclerinde-20-indirim-firsati",
@@ -75353,8 +75351,8 @@
    "kategori": "diger",
    "marka": null,
    "magazalar": [],
-   "baslik": "Workhy’den Dünyada Dijital Şirketleşme Süreçlerinde %20 indirim fırsatı! Workhy’den Dünyada Dijital Şirketleşme Süreçlerinde %20 indi...",
-   "ozet": "Workhy’den Dünyada Dijital Şirketleşme Süreçlerinde %20 indirim fırsatı! Workhy’den Dünyada Dijital Şirketleşme Süreçlerinde %20 indi...",
+   "baslik": "Workhy’den Dünyada Dijital Şirketleşme Süreçlerinde %20 indirim fırsatı!",
+   "ozet": "Workhy’den Dünyada Dijital Şirketleşme Süreçlerinde %20 indirim fırsatı!",
    "kazanc": {
     "deger": 20.0,
     "birim": "yuzde"
@@ -75391,8 +75389,8 @@
    "kategori": "diger",
    "marka": null,
    "magazalar": [],
-   "baslik": "Mükellef'ten Türkiye'de Dijital Şirketleşme Süreçlerinde %10 indirim fırsatı! Mükellef'ten Türkiye'de Dijital Şirketleşme Süreçlerinde %10...",
-   "ozet": "Mükellef'ten Türkiye'de Dijital Şirketleşme Süreçlerinde %10 indirim fırsatı! Mükellef'ten Türkiye'de Dijital Şirketleşme Süreçlerinde %10...",
+   "baslik": "Mükellef'ten Türkiye'de Dijital Şirketleşme Süreçlerinde %10 indirim fırsatı!",
+   "ozet": "Mükellef'ten Türkiye'de Dijital Şirketleşme Süreçlerinde %10 indirim fırsatı!",
    "kazanc": {
     "deger": 10.0,
     "birim": "yuzde"
@@ -75400,7 +75398,7 @@
    "min_harcama_tl": null,
    "baslangic": null,
    "bitis": null,
-   "katilim_gerekli": null,
+   "katilim_gerekli": true,
    "katilim_kanali": "Anadolubank Mobil",
    "dahil_kartlar": [],
    "haric_kartlar": [],
@@ -75409,6 +75407,9 @@
    "eklenme": "2026-12-22",
    "saglik_tarihi": "2026-12-22",
    "guncellenme": "2026-12-22",
+   "banka_kategori": null,
+   "detay_okundu": "2026-12-22",
+   "detay_surum": 6,
    "butce": null,
    "yurtdisi": false,
    "kitle": "genel",
@@ -75427,8 +75428,8 @@
    "kategori": "otomotiv",
    "marka": null,
    "magazalar": [],
-   "baslik": "ArabamOn’dan Araç yıkama, Oto Ekspertiz ve Lastik Saklama hizmetinde %15 indirim! ArabamOn’dan Araç yıkama, Oto Ekspertiz ve Lastik Saklama hi...",
-   "ozet": "ArabamOn’dan Araç yıkama, Oto Ekspertiz ve Lastik Saklama hizmetinde %15 indirim! ArabamOn’dan Araç yıkama, Oto Ekspertiz ve Lastik Saklama hi...",
+   "baslik": "ArabamOn’dan Araç yıkama, Oto Ekspertiz ve Lastik Saklama hizmetinde %15 indirim!",
+   "ozet": "ArabamOn’dan Araç yıkama, Oto Ekspertiz ve Lastik Saklama hizmetinde %15 indirim!",
    "kazanc": {
     "deger": 15.0,
     "birim": "yuzde"
@@ -75465,8 +75466,8 @@
    "kategori": "diger",
    "marka": null,
    "magazalar": [],
-   "baslik": "Ziebart’dan %25 indirim fırsatı! Anadolubank Müşterilerine Ziebart’dan Kuaför, Film ve Folyo ...",
-   "ozet": "Ziebart’dan %25 indirim fırsatı! Anadolubank Müşterilerine Ziebart’dan Kuaför, Film ve Folyo ...",
+   "baslik": "Ziebart’dan %25 indirim fırsatı!",
+   "ozet": "Ziebart’dan %25 indirim fırsatı!",
    "kazanc": {
     "deger": 25.0,
     "birim": "yuzde"
@@ -75503,8 +75504,8 @@
    "kategori": "otomotiv",
    "marka": null,
    "magazalar": [],
-   "baslik": "Auto King'den Oto Ekspertiz King Paket‘te %20 indirim! Anadolubank müşterilerine Auto King'den Eko Paket, Mini Pake...",
-   "ozet": "Auto King'den Oto Ekspertiz King Paket‘te %20 indirim! Anadolubank müşterilerine Auto King'den Eko Paket, Mini Pake...",
+   "baslik": "Auto King'den Oto Ekspertiz King Paket‘te %20 indirim!",
+   "ozet": "Auto King'den Oto Ekspertiz King Paket‘te %20 indirim!",
    "kazanc": {
     "deger": 20.0,
     "birim": "yuzde"
@@ -75541,8 +75542,8 @@
    "kategori": "diger",
    "marka": null,
    "magazalar": [],
-   "baslik": "Kargonomi’den ilk 3 kargo ücretsiz! Anadolubank müşterilerine Kargonomi’den ilk 3 kargo ücretsiz...",
-   "ozet": "Kargonomi’den ilk 3 kargo ücretsiz! Anadolubank müşterilerine Kargonomi’den ilk 3 kargo ücretsiz...",
+   "baslik": "Kargonomi’den ilk 3 kargo ücretsiz!",
+   "ozet": "Kargonomi’den ilk 3 kargo ücretsiz!",
    "kazanc": {
     "deger": null,
     "birim": null
@@ -75557,6 +75558,7 @@
    "kaynak_url": "https://www.anadolubank.com.tr/kampanya/kargonomi-den-ilk-3-kargo-ucretsiz",
    "durum": "aktif",
    "eklenme": "2026-12-22",
+   "saglik_tarihi": "2026-12-22",
    "guncellenme": "2026-12-22",
    "detay_okundu": "2026-12-22",
    "detay_surum": 6,
@@ -75566,8 +75568,7 @@
    "kazanc_orani": null,
    "raf": "ayricalik",
    "marka_anahtari": null,
-   "skor": 0.0,
-   "saglik_tarihi": "2026-12-22"
+   "skor": 0.0
   },
   {
    "id": "anadolubank-antonina-turizm-den-yurt-ici-turlarinda-15-indirim-firsati",
@@ -75579,8 +75580,8 @@
    "kategori": "diger",
    "marka": null,
    "magazalar": [],
-   "baslik": "Antonina Turizm’den Yurt içi Turlarında %15 indirim fırsatı! Anadolubank müşterilerine Antonina Turizm’den Yurt İçi Turla...",
-   "ozet": "Antonina Turizm’den Yurt içi Turlarında %15 indirim fırsatı! Anadolubank müşterilerine Antonina Turizm’den Yurt İçi Turla...",
+   "baslik": "Antonina Turizm’den Yurt içi Turlarında %15 indirim fırsatı!",
+   "ozet": "Antonina Turizm’den Yurt içi Turlarında %15 indirim fırsatı!",
    "kazanc": {
     "deger": 15.0,
     "birim": "yuzde"
@@ -75597,7 +75598,6 @@
    "eklenme": "2026-12-22",
    "saglik_tarihi": "2026-12-22",
    "guncellenme": "2026-12-22",
-   "banka_kategori": null,
    "detay_okundu": "2026-12-22",
    "detay_surum": 6,
    "butce": null,
@@ -75618,8 +75618,8 @@
    "kategori": "diger",
    "marka": null,
    "magazalar": [],
-   "baslik": "Playland’den Doğum Günü Organizasyonlarında %15 indirim! Anadolubank müşterilerine Playland’den Doğum Günü Organizasy...",
-   "ozet": "Playland’den Doğum Günü Organizasyonlarında %15 indirim! Anadolubank müşterilerine Playland’den Doğum Günü Organizasy...",
+   "baslik": "Playland’den Doğum Günü Organizasyonlarında %15 indirim!",
+   "ozet": "Playland’den Doğum Günü Organizasyonlarında %15 indirim!",
    "kazanc": {
     "deger": 15.0,
     "birim": "yuzde"
@@ -75656,8 +75656,8 @@
    "kategori": "otomotiv",
    "marka": null,
    "magazalar": [],
-   "baslik": "Auto King'den Oto Bakımda %20 indirim fırsatı! Anadolubank müşterilerine Auto King’den özel oto bakım hizme...",
-   "ozet": "Auto King'den Oto Bakımda %20 indirim fırsatı! Anadolubank müşterilerine Auto King’den özel oto bakım hizme...",
+   "baslik": "Auto King'den Oto Bakımda %20 indirim fırsatı!",
+   "ozet": "Auto King'den Oto Bakımda %20 indirim fırsatı!",
    "kazanc": {
     "deger": 20.0,
     "birim": "yuzde"
@@ -75694,8 +75694,8 @@
    "kategori": "seyahat",
    "marka": null,
    "magazalar": [],
-   "baslik": "Antonina Turizm’den Yurt Dışı Turlarında %11 indirim fırsatı! Anadolubank müşterilerine Antonina Turizm’den Yurt Dışı Turl...",
-   "ozet": "Antonina Turizm’den Yurt Dışı Turlarında %11 indirim fırsatı! Anadolubank müşterilerine Antonina Turizm’den Yurt Dışı Turl...",
+   "baslik": "Antonina Turizm’den Yurt Dışı Turlarında %11 indirim fırsatı!",
+   "ozet": "Antonina Turizm’den Yurt Dışı Turlarında %11 indirim fırsatı!",
    "kazanc": {
     "deger": 11.0,
     "birim": "yuzde"
@@ -75732,8 +75732,8 @@
    "kategori": "akaryakit",
    "marka": "Petrol Ofisi",
    "magazalar": [],
-   "baslik": "Pronet'ten hediye akaryakıt fırsatı! Anadolubank Müşterilerine Pronet'ten hediye akaryakıt fırsat...",
-   "ozet": "Pronet'ten hediye akaryakıt fırsatı! Anadolubank Müşterilerine Pronet'ten hediye akaryakıt fırsat...",
+   "baslik": "Pronet'ten hediye akaryakıt fırsatı!",
+   "ozet": "Pronet'ten hediye akaryakıt fırsatı!",
    "kazanc": {
     "deger": null,
     "birim": null
@@ -75770,8 +75770,8 @@
    "kategori": "e-ticaret",
    "marka": "MindClub",
    "magazalar": [],
-   "baslik": "MindClub’da çocuk atölyelerinde online atölyelerde %20, yüz yüze atölyelerde %15 indirim fırsatı! MindClub’da çocuk atölyelerinde online atölyelerde %20, yüz ...",
-   "ozet": "MindClub’da çocuk atölyelerinde online atölyelerde %20, yüz yüze atölyelerde %15 indirim fırsatı! MindClub’da çocuk atölyelerinde online atölyelerde %20, yüz ...",
+   "baslik": "MindClub’da çocuk atölyelerinde online atölyelerde %20, yüz yüze atölyelerde %15 indirim fırsatı!",
+   "ozet": "MindClub’da çocuk atölyelerinde online atölyelerde %20, yüz yüze atölyelerde %15 indirim fırsatı!",
    "kazanc": {
     "deger": 20.0,
     "birim": "yuzde"
@@ -75788,7 +75788,6 @@
    "eklenme": "2026-12-22",
    "saglik_tarihi": "2026-12-22",
    "guncellenme": "2026-12-22",
-   "banka_kategori": null,
    "detay_okundu": "2026-12-22",
    "detay_surum": 6,
    "butce": null,
@@ -75809,8 +75808,8 @@
    "kategori": "diger",
    "marka": null,
    "magazalar": [],
-   "baslik": "biletimGo’dan %10 indirim fırsatı! Anadolubank Müşterilerine biletimGo’dan %10 indirim fırsatı!",
-   "ozet": "biletimGo’dan %10 indirim fırsatı! Anadolubank Müşterilerine biletimGo’dan %10 indirim fırsatı!",
+   "baslik": "biletimGo’dan %10 indirim fırsatı!",
+   "ozet": "biletimGo’dan %10 indirim fırsatı!",
    "kazanc": {
     "deger": 10.0,
     "birim": "yuzde"
@@ -75847,8 +75846,8 @@
    "kategori": "restoran",
    "marka": null,
    "magazalar": [],
-   "baslik": "Swissôtel The Bosphorus’dan Restoran, Brunch ve Spa'da görülmemiş fırsatlar! Anadolubank Müşterilerine Swissôtel The Bosphorus’dan Restor...",
-   "ozet": "Swissôtel The Bosphorus’dan Restoran, Brunch ve Spa'da görülmemiş fırsatlar! Anadolubank Müşterilerine Swissôtel The Bosphorus’dan Restor...",
+   "baslik": "Swissôtel The Bosphorus’dan Restoran, Brunch ve Spa'da görülmemiş fırsatlar!",
+   "ozet": "Swissôtel The Bosphorus’dan Restoran, Brunch ve Spa'da görülmemiş fırsatlar!",
    "kazanc": {
     "deger": null,
     "birim": null
@@ -75885,8 +75884,8 @@
    "kategori": "spor",
    "marka": null,
    "magazalar": [],
-   "baslik": "O'Wellness'dan Avantajlı Spor Üyelikleri! Anadolubank müşterilerine O'Wellness'dan yıllık spor üyelikl...",
-   "ozet": "O'Wellness'dan Avantajlı Spor Üyelikleri! Anadolubank müşterilerine O'Wellness'dan yıllık spor üyelikl...",
+   "baslik": "O'Wellness'dan Avantajlı Spor Üyelikleri!",
+   "ozet": "O'Wellness'dan Avantajlı Spor Üyelikleri!",
    "kazanc": {
     "deger": null,
     "birim": null
@@ -75923,8 +75922,8 @@
    "kategori": "egitim",
    "marka": null,
    "magazalar": [],
-   "baslik": "Wall Street English'den İlave %10 indirim fırsatı! Anadolubank Müşterilerine Wall Street English'den İlave %10 ...",
-   "ozet": "Wall Street English'den İlave %10 indirim fırsatı! Anadolubank Müşterilerine Wall Street English'den İlave %10 ...",
+   "baslik": "Wall Street English'den İlave %10 indirim fırsatı!",
+   "ozet": "Wall Street English'den İlave %10 indirim fırsatı!",
    "kazanc": {
     "deger": 10.0,
     "birim": "yuzde"
@@ -75961,10 +75960,10 @@
    "kategori": "diger",
    "marka": null,
    "magazalar": [],
-   "baslik": "Ocean Home Textile’den 250 TL indirim fırsatı! Anadolubank müşterilerine Ocean Home Textile’den 2.000TL ve ...",
-   "ozet": "Ocean Home Textile’den 250 TL indirim fırsatı! Anadolubank müşterilerine Ocean Home Textile’den 2.000TL ve ...",
+   "baslik": "Ocean Home Textile’den 250 TL indirim fırsatı!",
+   "ozet": "Ocean Home Textile’den 250 TL indirim fırsatı!",
    "kazanc": {
-    "deger": 2000.0,
+    "deger": 250.0,
     "birim": "TL"
    },
    "min_harcama_tl": null,
@@ -75979,7 +75978,6 @@
    "eklenme": "2026-12-22",
    "saglik_tarihi": "2026-12-22",
    "guncellenme": "2026-12-22",
-   "banka_kategori": null,
    "detay_okundu": "2026-12-22",
    "detay_surum": 6,
    "butce": null,
@@ -75988,7 +75986,7 @@
    "kazanc_orani": null,
    "raf": "surekli",
    "marka_anahtari": null,
-   "skor": 40.0
+   "skor": 5.0
   },
   {
    "id": "anadolubank-viravira-039-dan-50-039-ye-varan-son-dakika-indirim-firsati",
@@ -76000,8 +75998,8 @@
    "kategori": "seyahat",
    "marka": null,
    "magazalar": [],
-   "baslik": "Viravira'dan %50'ye varan son dakika indirim fırsatı! Anadolubank Müşterilerine Viravira'dan yurt içi ve yurt dışı...",
-   "ozet": "Viravira'dan %50'ye varan son dakika indirim fırsatı! Anadolubank Müşterilerine Viravira'dan yurt içi ve yurt dışı...",
+   "baslik": "Viravira'dan %50'ye varan son dakika indirim fırsatı!",
+   "ozet": "Viravira'dan %50'ye varan son dakika indirim fırsatı!",
    "kazanc": {
     "deger": 50.0,
     "birim": "yuzde"
@@ -76020,8 +76018,8 @@
    "guncellenme": "2026-12-22",
    "detay_okundu": "2026-12-22",
    "detay_surum": 6,
-   "butce": "yurtdisi",
-   "yurtdisi": true,
+   "butce": "keyif",
+   "yurtdisi": false,
    "kitle": "genel",
    "kazanc_orani": 25.0,
    "raf": "surekli",
@@ -76076,8 +76074,8 @@
    "kategori": "diger",
    "marka": null,
    "magazalar": [],
-   "baslik": "Blueit Dijital Su Yönetimi ve Su Verimliliği Danışmanlık Hizmetlerinde %10 indirim ve 15 gün Ücretsiz Blueit Platform Erişimi fırsatı! Blueit Dijital Su Yönetimi ve Su Verimliliği Danışmanlık Hiz...",
-   "ozet": "Blueit Dijital Su Yönetimi ve Su Verimliliği Danışmanlık Hizmetlerinde %10 indirim ve 15 gün Ücretsiz Blueit Platform Erişimi fırsatı! Blueit Dijital Su Yönetimi ve Su Verimliliği Danışmanlık Hiz...",
+   "baslik": "Blueit Dijital Su Yönetimi ve Su Verimliliği Danışmanlık Hizmetlerinde %10 indirim ve 15 gün Ücretsiz Blueit Platform Erişimi fırsatı!",
+   "ozet": "Blueit Dijital Su Yönetimi ve Su Verimliliği Danışmanlık Hizmetlerinde %10 indirim ve 15 gün Ücretsiz Blueit Platform Erişimi fırsatı!",
    "kazanc": {
     "deger": 10.0,
     "birim": "yuzde"
@@ -76152,8 +76150,8 @@
    "kategori": "otomotiv",
    "marka": "Lastik.com.tr",
    "magazalar": [],
-   "baslik": "Lastik.com.tr'de ilave %10 indirim fırsatı! Anadolubank Müşterilerine Bridgestone ve Lassa markalı lasti...",
-   "ozet": "Lastik.com.tr'de ilave %10 indirim fırsatı! Anadolubank Müşterilerine Bridgestone ve Lassa markalı lasti...",
+   "baslik": "Lastik.com.tr'de ilave %10 indirim fırsatı!",
+   "ozet": "Lastik.com.tr'de ilave %10 indirim fırsatı!",
    "kazanc": {
     "deger": 10.0,
     "birim": "yuzde"
@@ -76170,7 +76168,6 @@
    "eklenme": "2026-12-22",
    "saglik_tarihi": "2026-12-22",
    "guncellenme": "2026-12-22",
-   "banka_kategori": null,
    "detay_okundu": "2026-12-22",
    "detay_surum": 6,
    "butce": "arac",
@@ -76191,8 +76188,8 @@
    "kategori": "diger",
    "marka": null,
    "magazalar": [],
-   "baslik": "Homer Smart Auto Services'den %30 indirim fırsatı! Anadolubank Müşterilerine Homer Smart Auto Services'den Çeki...",
-   "ozet": "Homer Smart Auto Services'den %30 indirim fırsatı! Anadolubank Müşterilerine Homer Smart Auto Services'den Çeki...",
+   "baslik": "Homer Smart Auto Services'den %30 indirim fırsatı!",
+   "ozet": "Homer Smart Auto Services'den %30 indirim fırsatı!",
    "kazanc": {
     "deger": 30.0,
     "birim": "yuzde"
@@ -76207,6 +76204,7 @@
    "kaynak_url": "https://www.anadolubank.com.tr/kampanya/homer-smart-auto-services-den-30-indirim-firsati",
    "durum": "aktif",
    "eklenme": "2026-12-22",
+   "saglik_tarihi": "2026-12-22",
    "guncellenme": "2026-12-22",
    "detay_okundu": "2026-12-22",
    "detay_surum": 6,
@@ -76216,8 +76214,7 @@
    "kazanc_orani": 30.0,
    "raf": "surekli",
    "marka_anahtari": null,
-   "skor": 90.0,
-   "saglik_tarihi": "2026-12-22"
+   "skor": 90.0
   },
   {
    "id": "anadolubank-paperzero-039-dan-dijital-imzada-25-indirim-firsati",
@@ -76229,8 +76226,8 @@
    "kategori": "diger",
    "marka": null,
    "magazalar": [],
-   "baslik": "Paperzero'dan Dijital İmzada %25 indirim fırsatı! Anadolubank Müşterilerine Paperzero'dan Dijital İmza Süreçle...",
-   "ozet": "Paperzero'dan Dijital İmzada %25 indirim fırsatı! Anadolubank Müşterilerine Paperzero'dan Dijital İmza Süreçle...",
+   "baslik": "Paperzero'dan Dijital İmzada %25 indirim fırsatı!",
+   "ozet": "Paperzero'dan Dijital İmzada %25 indirim fırsatı!",
    "kazanc": {
     "deger": 25.0,
     "birim": "yuzde"
@@ -76267,8 +76264,8 @@
    "kategori": "diger",
    "marka": null,
    "magazalar": [],
-   "baslik": "Homer Smart Auto Services'den Periyodik Bakım Hizmetinde %15 indirim fırsatı! Anadolubank müşterilerine Homer Smart Auto Services'den Peri...",
-   "ozet": "Homer Smart Auto Services'den Periyodik Bakım Hizmetinde %15 indirim fırsatı! Anadolubank müşterilerine Homer Smart Auto Services'den Peri...",
+   "baslik": "Homer Smart Auto Services'den Periyodik Bakım Hizmetinde %15 indirim fırsatı!",
+   "ozet": "Homer Smart Auto Services'den Periyodik Bakım Hizmetinde %15 indirim fırsatı!",
    "kazanc": {
     "deger": 15.0,
     "birim": "yuzde"
@@ -76283,6 +76280,7 @@
    "kaynak_url": "https://www.anadolubank.com.tr/kampanya/homer-smart-auto-services-den-periyodik-bakim-hizmetinde-15-indirim-firsati",
    "durum": "aktif",
    "eklenme": "2026-12-22",
+   "saglik_tarihi": "2026-12-22",
    "guncellenme": "2026-12-22",
    "detay_okundu": "2026-12-22",
    "detay_surum": 6,
@@ -76292,8 +76290,7 @@
    "kazanc_orani": 15.0,
    "raf": "surekli",
    "marka_anahtari": null,
-   "skor": 45.0,
-   "saglik_tarihi": "2026-12-22"
+   "skor": 45.0
   },
   {
    "id": "anadolubank-emaar-akvaryum-dan-20-indirim-firsati",
@@ -76305,8 +76302,8 @@
    "kategori": "diger",
    "marka": null,
    "magazalar": [],
-   "baslik": "Emaar Akvaryum'dan %20 indirim fırsatı! Anadolubank müşterilerine Emaar Akvaryum'dan %20 indirim fır...",
-   "ozet": "Emaar Akvaryum'dan %20 indirim fırsatı! Anadolubank müşterilerine Emaar Akvaryum'dan %20 indirim fır...",
+   "baslik": "Emaar Akvaryum'dan %20 indirim fırsatı!",
+   "ozet": "Emaar Akvaryum'dan %20 indirim fırsatı!",
    "kazanc": {
     "deger": 20.0,
     "birim": "yuzde"
@@ -76321,6 +76318,7 @@
    "kaynak_url": "https://www.anadolubank.com.tr/kampanya/emaar-akvaryum-dan-20-indirim-firsati",
    "durum": "aktif",
    "eklenme": "2026-12-22",
+   "saglik_tarihi": "2026-12-22",
    "guncellenme": "2026-12-22",
    "detay_okundu": "2026-12-22",
    "detay_surum": 6,
@@ -76330,8 +76328,7 @@
    "kazanc_orani": 20.0,
    "raf": "surekli",
    "marka_anahtari": null,
-   "skor": 60.0,
-   "saglik_tarihi": "2026-12-22"
+   "skor": 60.0
   },
   {
    "id": "anadolubank-brainfit-039-ten-bebek-butunsel-gelisim-programlarinda-15-indirim-firsati",
@@ -76343,8 +76340,8 @@
    "kategori": "diger",
    "marka": null,
    "magazalar": [],
-   "baslik": "Brainfit'ten bebek bütünsel gelişim programlarında %15 indirim fırsatı! Anadolubank müşterilerine özel Brainfit'ten bütünsel gelişim...",
-   "ozet": "Brainfit'ten bebek bütünsel gelişim programlarında %15 indirim fırsatı! Anadolubank müşterilerine özel Brainfit'ten bütünsel gelişim...",
+   "baslik": "Brainfit'ten bebek bütünsel gelişim programlarında %15 indirim fırsatı!",
+   "ozet": "Brainfit'ten bebek bütünsel gelişim programlarında %15 indirim fırsatı!",
    "kazanc": {
     "deger": 15.0,
     "birim": "yuzde"
@@ -76352,22 +76349,25 @@
    "min_harcama_tl": null,
    "baslangic": null,
    "bitis": null,
-   "katilim_gerekli": null,
+   "katilim_gerekli": true,
    "katilim_kanali": "Anadolubank Mobil",
    "dahil_kartlar": [],
    "haric_kartlar": [],
    "kaynak_url": "https://www.anadolubank.com.tr/kampanya/brainfit-039-ten-bebek-butunsel-gelisim-programlarinda-15-indirim-firsati",
    "durum": "aktif",
    "eklenme": "2026-12-22",
+   "saglik_tarihi": "2026-12-22",
    "guncellenme": "2026-12-22",
+   "banka_kategori": null,
+   "detay_okundu": "2026-12-22",
+   "detay_surum": 6,
    "butce": null,
    "yurtdisi": false,
    "kitle": "genel",
    "kazanc_orani": 15.0,
    "raf": "surekli",
    "marka_anahtari": null,
-   "skor": 45.0,
-   "saglik_tarihi": "2026-12-22"
+   "skor": 45.0
   },
   {
    "id": "anadolubank-emaar-skyview-skywalk-dan-20-indirim-firsati",
@@ -76379,8 +76379,8 @@
    "kategori": "diger",
    "marka": null,
    "magazalar": [],
-   "baslik": "Emaar Skyview SkyWalk'dan %20 indirim fırsatı! Anadolubank müşterilerine Emaar Skyview Skywalk'dan %20 indi...",
-   "ozet": "Emaar Skyview SkyWalk'dan %20 indirim fırsatı! Anadolubank müşterilerine Emaar Skyview Skywalk'dan %20 indi...",
+   "baslik": "Emaar Skyview SkyWalk'dan %20 indirim fırsatı!",
+   "ozet": "Emaar Skyview SkyWalk'dan %20 indirim fırsatı!",
    "kazanc": {
     "deger": 20.0,
     "birim": "yuzde"
@@ -76417,8 +76417,8 @@
    "kategori": "seyahat",
    "marka": "Obilet",
    "magazalar": [],
-   "baslik": "obilet'ten Yunan Adaları feribot biletlerinde geçerli 250TL indirim fırsatı! Anadolubank Müşterilerine obilet’ten Yunan Adaları feribot b...",
-   "ozet": "obilet'ten Yunan Adaları feribot biletlerinde geçerli 250TL indirim fırsatı! Anadolubank Müşterilerine obilet’ten Yunan Adaları feribot b...",
+   "baslik": "obilet'ten Yunan Adaları feribot biletlerinde geçerli 250TL indirim fırsatı!",
+   "ozet": "obilet'ten Yunan Adaları feribot biletlerinde geçerli 250TL indirim fırsatı!",
    "kazanc": {
     "deger": 250.0,
     "birim": "TL"
@@ -76455,8 +76455,8 @@
    "kategori": "diger",
    "marka": null,
    "magazalar": [],
-   "baslik": "Anadolubank Silver logolu Mastercard sahiplerine Sabiha Gökçen Hızlı Geçiş Kampanyası! Anadolubank Silver logolu Mastercard sahiplerine Sabiha Gökç...",
-   "ozet": "Anadolubank Silver logolu Mastercard sahiplerine Sabiha Gökçen Hızlı Geçiş Kampanyası! Anadolubank Silver logolu Mastercard sahiplerine Sabiha Gökç...",
+   "baslik": "Anadolubank Silver logolu Mastercard sahiplerine Sabiha Gökçen Hızlı Geçiş Kampanyası!",
+   "ozet": "Anadolubank Silver logolu Mastercard sahiplerine Sabiha Gökçen Hızlı Geçiş Kampanyası!",
    "kazanc": {
     "deger": null,
     "birim": null
@@ -76493,8 +76493,8 @@
    "kategori": "diger",
    "marka": null,
    "magazalar": [],
-   "baslik": "Ced-Go'dan %20 indirim fırsatı! Anadolubank Müşterilerine Ced-Go'dan 1.000TL ve üzeri yüklem...",
-   "ozet": "Ced-Go'dan %20 indirim fırsatı! Anadolubank Müşterilerine Ced-Go'dan 1.000TL ve üzeri yüklem...",
+   "baslik": "Ced-Go'dan %20 indirim fırsatı!",
+   "ozet": "Ced-Go'dan %20 indirim fırsatı!",
    "kazanc": {
     "deger": 20.0,
     "birim": "yuzde"
@@ -76531,8 +76531,8 @@
    "kategori": "egitim",
    "marka": null,
    "magazalar": [],
-   "baslik": "Academix’den avantajlı yurt dışı eğitim fırsatları! Anadolubank Müşterilerine Academix'den avantajlı yurt dışı e...",
-   "ozet": "Academix’den avantajlı yurt dışı eğitim fırsatları! Anadolubank Müşterilerine Academix'den avantajlı yurt dışı e...",
+   "baslik": "Academix’den avantajlı yurt dışı eğitim fırsatları!",
+   "ozet": "Academix’den avantajlı yurt dışı eğitim fırsatları!",
    "kazanc": {
     "deger": null,
     "birim": null
@@ -76549,7 +76549,6 @@
    "eklenme": "2026-12-22",
    "saglik_tarihi": "2026-12-22",
    "guncellenme": "2026-12-22",
-   "banka_kategori": null,
    "detay_okundu": "2026-12-22",
    "detay_surum": 6,
    "butce": "yurtdisi",
@@ -76570,8 +76569,8 @@
    "kategori": "diger",
    "marka": null,
    "magazalar": [],
-   "baslik": "bfit’ten %15 indirim fırsatı! Anadolubank Müşterilerine bfit'ten 3,6 ve 9 aylık üyeliklerd...",
-   "ozet": "bfit’ten %15 indirim fırsatı! Anadolubank Müşterilerine bfit'ten 3,6 ve 9 aylık üyeliklerd...",
+   "baslik": "bfit’ten %15 indirim fırsatı!",
+   "ozet": "bfit’ten %15 indirim fırsatı!",
    "kazanc": {
     "deger": 15.0,
     "birim": "yuzde"
@@ -76608,8 +76607,8 @@
    "kategori": "diger",
    "marka": null,
    "magazalar": [],
-   "baslik": "Brainfit'den bütünsel gelişim programlarında %15 indirim fırsatı! Brainfit'den bütünsel gelişim programlarında %15 indirim fır...",
-   "ozet": "Brainfit'den bütünsel gelişim programlarında %15 indirim fırsatı! Brainfit'den bütünsel gelişim programlarında %15 indirim fır...",
+   "baslik": "Brainfit'den bütünsel gelişim programlarında %15 indirim fırsatı!",
+   "ozet": "Brainfit'den bütünsel gelişim programlarında %15 indirim fırsatı!",
    "kazanc": {
     "deger": 15.0,
     "birim": "yuzde"
@@ -76646,8 +76645,8 @@
    "kategori": "diger",
    "marka": null,
    "magazalar": [],
-   "baslik": "Silver logolu Anadolubank Mastercard ile Sabiha Gökçen İç Hatlar Terminali’nde Geçerli Ücretsiz Hızlı Geçiş Hizmeti! Silver logolu Anadolubank Mastercard ile Sabiha Gökçen İç Ha...",
-   "ozet": "Silver logolu Anadolubank Mastercard ile Sabiha Gökçen İç Hatlar Terminali’nde Geçerli Ücretsiz Hızlı Geçiş Hizmeti! Silver logolu Anadolubank Mastercard ile Sabiha Gökçen İç Ha...",
+   "baslik": "Silver logolu Anadolubank Mastercard ile Sabiha Gökçen İç Hatlar Terminali’nde Geçerli Ücretsiz Hızlı Geçiş Hizmeti!",
+   "ozet": "Silver logolu Anadolubank Mastercard ile Sabiha Gökçen İç Hatlar Terminali’nde Geçerli Ücretsiz Hızlı Geçiş Hizmeti!",
    "kazanc": {
     "deger": null,
     "birim": null
@@ -76684,8 +76683,8 @@
    "kategori": "diger",
    "marka": null,
    "magazalar": [],
-   "baslik": "Xtreme Aventures'dan %15 indirim fırsatı! Anadolubank Müşterilerine Xtreme Aventures'dan %15 indirim f...",
-   "ozet": "Xtreme Aventures'dan %15 indirim fırsatı! Anadolubank Müşterilerine Xtreme Aventures'dan %15 indirim f...",
+   "baslik": "Xtreme Aventures'dan %15 indirim fırsatı!",
+   "ozet": "Xtreme Aventures'dan %15 indirim fırsatı!",
    "kazanc": {
     "deger": 15.0,
     "birim": "yuzde"
@@ -76722,8 +76721,8 @@
    "kategori": "seyahat",
    "marka": null,
    "magazalar": [],
-   "baslik": "Pawbooking'den %15 indirim fırsatı! Anadolubank Müşterilerine PawBooking’den pet otel konaklamal...",
-   "ozet": "Pawbooking'den %15 indirim fırsatı! Anadolubank Müşterilerine PawBooking’den pet otel konaklamal...",
+   "baslik": "Pawbooking'den %15 indirim fırsatı!",
+   "ozet": "Pawbooking'den %15 indirim fırsatı!",
    "kazanc": {
     "deger": 15.0,
     "birim": "yuzde"
@@ -76740,7 +76739,6 @@
    "eklenme": "2026-12-22",
    "saglik_tarihi": "2026-12-22",
    "guncellenme": "2026-12-22",
-   "banka_kategori": null,
    "detay_okundu": "2026-12-22",
    "detay_surum": 6,
    "butce": "keyif",
@@ -76761,8 +76759,8 @@
    "kategori": "seyahat",
    "marka": null,
    "magazalar": [],
-   "baslik": "Masterpass'e kayıtlı Anadolubank Mastercard sahiplerine Pamukkale Turizm üzerinden otobüs bileti alımlarında geçerli 400 TL'ye varan indirim! Masterpass'e kayıtlı Anadolubank Mastercard sahiplerine Pamu...",
-   "ozet": "Masterpass'e kayıtlı Anadolubank Mastercard sahiplerine Pamukkale Turizm üzerinden otobüs bileti alımlarında geçerli 400 TL'ye varan indirim! Masterpass'e kayıtlı Anadolubank Mastercard sahiplerine Pamu...",
+   "baslik": "Masterpass'e kayıtlı Anadolubank Mastercard sahiplerine Pamukkale Turizm üzerinden otobüs bileti alımlarında geçerli 400 TL'ye varan indirim!",
+   "ozet": "Masterpass'e kayıtlı Anadolubank Mastercard sahiplerine Pamukkale Turizm üzerinden otobüs bileti alımlarında geçerli 400 TL'ye varan indirim!",
    "kazanc": {
     "deger": 400.0,
     "birim": "TL"
@@ -76777,6 +76775,7 @@
    "kaynak_url": "https://www.anadolubank.com.tr/kampanya/masterpass-e-kayitli-anadolubank-mastercard-sahiplerine-pamukkale-turizm-uzerinden-otobus-bileti-alimlarinda-gecerli-400-tl-ye-varan-indirim",
    "durum": "aktif",
    "eklenme": "2026-12-22",
+   "saglik_tarihi": "2026-12-22",
    "guncellenme": "2026-12-22",
    "detay_okundu": "2026-12-22",
    "detay_surum": 6,
@@ -76786,8 +76785,7 @@
    "kazanc_orani": null,
    "raf": "surekli",
    "marka_anahtari": null,
-   "skor": 8.0,
-   "saglik_tarihi": "2026-12-22"
+   "skor": 8.0
   },
   {
    "id": "anadolubank-brainfit-039-den-ergen-butunsel-gelisim-programlarinda-15-indirim-firsati",
@@ -76799,8 +76797,8 @@
    "kategori": "diger",
    "marka": null,
    "magazalar": [],
-   "baslik": "Brainfit'den ergen bütünsel gelişim programlarında %15 indirim fırsatı! Anadolubank müşterilerine özel Brainfit'den bütünsel gelişim...",
-   "ozet": "Brainfit'den ergen bütünsel gelişim programlarında %15 indirim fırsatı! Anadolubank müşterilerine özel Brainfit'den bütünsel gelişim...",
+   "baslik": "Brainfit'den ergen bütünsel gelişim programlarında %15 indirim fırsatı!",
+   "ozet": "Brainfit'den ergen bütünsel gelişim programlarında %15 indirim fırsatı!",
    "kazanc": {
     "deger": 15.0,
     "birim": "yuzde"
@@ -76833,15 +76831,15 @@
    "bankalar": [
     "Anadolubank"
    ],
-   "tur": "diger",
+   "tur": "indirim",
    "kategori": "diger",
    "marka": null,
    "magazalar": [],
    "baslik": "Anadolubank Mastercard® Sahiplerine The Bulums’ta %20 İndirim Anadolubank Mastercard® Sahiplerine The Bulums’ta %20 İndiri...",
    "ozet": "Anadolubank Mastercard® Sahiplerine The Bulums’ta %20 İndirim Anadolubank Mastercard® Sahiplerine The Bulums’ta %20 İndiri...",
    "kazanc": {
-    "deger": null,
-    "birim": null
+    "deger": 20.0,
+    "birim": "yuzde"
    },
    "min_harcama_tl": 3500.0,
    "baslangic": "2026-03-16",
@@ -76860,10 +76858,10 @@
    "butce": null,
    "yurtdisi": false,
    "kitle": "genel",
-   "kazanc_orani": null,
-   "raf": "ayricalik",
+   "kazanc_orani": 20.0,
+   "raf": "surekli",
    "marka_anahtari": null,
-   "skor": 0.0
+   "skor": 60.0
   },
   {
    "id": "anadolubank-brainfit-den-cocuk-butunsel-gelisim-programlarinda-15-indirim-firsati",
@@ -76875,8 +76873,8 @@
    "kategori": "diger",
    "marka": null,
    "magazalar": [],
-   "baslik": "Brainfit'den çocuk bütünsel gelişim programlarında %15 indirim fırsatı! Anadolubank Müşterilerine Brainfit’ten çocuk bütünsel gelişi...",
-   "ozet": "Brainfit'den çocuk bütünsel gelişim programlarında %15 indirim fırsatı! Anadolubank Müşterilerine Brainfit’ten çocuk bütünsel gelişi...",
+   "baslik": "Brainfit'den çocuk bütünsel gelişim programlarında %15 indirim fırsatı!",
+   "ozet": "Brainfit'den çocuk bütünsel gelişim programlarında %15 indirim fırsatı!",
    "kazanc": {
     "deger": 15.0,
     "birim": "yuzde"
@@ -76913,8 +76911,8 @@
    "kategori": "diger",
    "marka": null,
    "magazalar": [],
-   "baslik": "Cevirimvar.com'dan tüm çevirilerde %30 indirim! Anadolubank müşterilerine özel Cevirimvar.com'dan tüm çeviri...",
-   "ozet": "Cevirimvar.com'dan tüm çevirilerde %30 indirim! Anadolubank müşterilerine özel Cevirimvar.com'dan tüm çeviri...",
+   "baslik": "Cevirimvar.com'dan tüm çevirilerde %30 indirim!",
+   "ozet": "Cevirimvar.com'dan tüm çevirilerde %30 indirim!",
    "kazanc": {
     "deger": 30.0,
     "birim": "yuzde"
@@ -76931,7 +76929,6 @@
    "eklenme": "2026-12-22",
    "saglik_tarihi": "2026-12-22",
    "guncellenme": "2026-12-22",
-   "banka_kategori": null,
    "detay_okundu": "2026-12-22",
    "detay_surum": 6,
    "butce": null,
@@ -76952,8 +76949,8 @@
    "kategori": "vergi",
    "marka": null,
    "magazalar": [],
-   "baslik": "Anadolubank Özel Bankacılık Müşterilerine Vergi Danışmanlığı Hizmeti ! Anadolubank Özel Bankacılık Müşterilerine Vergi Danışmanlığı...",
-   "ozet": "Anadolubank Özel Bankacılık Müşterilerine Vergi Danışmanlığı Hizmeti ! Anadolubank Özel Bankacılık Müşterilerine Vergi Danışmanlığı...",
+   "baslik": "Anadolubank Özel Bankacılık Müşterilerine Vergi Danışmanlığı Hizmeti !",
+   "ozet": "Anadolubank Özel Bankacılık Müşterilerine Vergi Danışmanlığı Hizmeti !",
    "kazanc": {
     "deger": null,
     "birim": null
@@ -76990,8 +76987,8 @@
    "kategori": "egitim",
    "marka": null,
    "magazalar": [],
-   "baslik": "Boğaziçi Enstitüsü'nden %40 indirim fırsatı! Anadolubank müşterine özel, Boğaziçi Enstitüsü’nde asenkron ...",
-   "ozet": "Boğaziçi Enstitüsü'nden %40 indirim fırsatı! Anadolubank müşterine özel, Boğaziçi Enstitüsü’nde asenkron ...",
+   "baslik": "Boğaziçi Enstitüsü'nden %40 indirim fırsatı!",
+   "ozet": "Boğaziçi Enstitüsü'nden %40 indirim fırsatı!",
    "kazanc": {
     "deger": 40.0,
     "birim": "yuzde"
@@ -77028,8 +77025,8 @@
    "kategori": "seyahat",
    "marka": null,
    "magazalar": [],
-   "baslik": "Enterprise’dan %30 indirim fırsatı! Anadolubank Müşterilerine Enterprise’dan %30 indirim fırsatı...",
-   "ozet": "Enterprise’dan %30 indirim fırsatı! Anadolubank Müşterilerine Enterprise’dan %30 indirim fırsatı...",
+   "baslik": "Enterprise’dan %30 indirim fırsatı!",
+   "ozet": "Enterprise’dan %30 indirim fırsatı!",
    "kazanc": {
     "deger": 30.0,
     "birim": "yuzde"
@@ -77062,15 +77059,15 @@
    "bankalar": [
     "Anadolubank"
    ],
-   "tur": "diger",
+   "tur": "indirim",
    "kategori": "restoran",
    "marka": null,
    "magazalar": [],
-   "baslik": "Anadolubank Silver Logolu Mastercard'lı Müşterilerimize ZUBİZU ile Seçili Restoranlarda %20’ye Varan İndirim Kampanyası! ZUBİZU ile anlaşmalı restoranlarda haftanın her günü Anadolu...",
-   "ozet": "Anadolubank Silver Logolu Mastercard'lı Müşterilerimize ZUBİZU ile Seçili Restoranlarda %20’ye Varan İndirim Kampanyası! ZUBİZU ile anlaşmalı restoranlarda haftanın her günü Anadolu...",
+   "baslik": "Anadolubank Silver Logolu Mastercard'lı Müşterilerimize ZUBİZU ile Seçili Restoranlarda %20’ye Varan İndirim Kampanyası!",
+   "ozet": "Anadolubank Silver Logolu Mastercard'lı Müşterilerimize ZUBİZU ile Seçili Restoranlarda %20’ye Varan İndirim Kampanyası!",
    "kazanc": {
-    "deger": null,
-    "birim": null
+    "deger": 20.0,
+    "birim": "yuzde"
    },
    "min_harcama_tl": 10000.0,
    "baslangic": null,
@@ -77089,10 +77086,10 @@
    "butce": "keyif",
    "yurtdisi": false,
    "kitle": "premium",
-   "kazanc_orani": null,
-   "raf": "ayricalik",
+   "kazanc_orani": 10.0,
+   "raf": "akis",
    "marka_anahtari": null,
-   "skor": 0.0
+   "skor": 30.0
   },
   {
    "id": "anadolubank-harvard-business-review-dijital-aboneliklerde-20-indirim-firsati",
@@ -77104,8 +77101,8 @@
    "kategori": "diger",
    "marka": null,
    "magazalar": [],
-   "baslik": "Harvard Business Review Dijital aboneliklerde %20 indirim fırsatı! Anadolubank Müşterilerine Harvard Business Review Dijital ab...",
-   "ozet": "Harvard Business Review Dijital aboneliklerde %20 indirim fırsatı! Anadolubank Müşterilerine Harvard Business Review Dijital ab...",
+   "baslik": "Harvard Business Review Dijital aboneliklerde %20 indirim fırsatı!",
+   "ozet": "Harvard Business Review Dijital aboneliklerde %20 indirim fırsatı!",
    "kazanc": {
     "deger": 20.0,
     "birim": "yuzde"
@@ -77120,8 +77117,8 @@
    "kaynak_url": "https://www.anadolubank.com.tr/kampanya/harvard-business-review-dijital-aboneliklerde-20-indirim-firsati",
    "durum": "aktif",
    "eklenme": "2026-12-22",
+   "saglik_tarihi": "2026-12-22",
    "guncellenme": "2026-12-22",
-   "banka_kategori": null,
    "detay_okundu": "2026-12-22",
    "detay_surum": 6,
    "butce": null,
@@ -77130,8 +77127,7 @@
    "kazanc_orani": 20.0,
    "raf": "surekli",
    "marka_anahtari": null,
-   "skor": 60.0,
-   "saglik_tarihi": "2026-12-22"
+   "skor": 60.0
   },
   {
    "id": "anadolubank-gazete-oksijen-den-1-yillik-dijital-aboneliklerde-15-indirim-firsati",
@@ -77143,8 +77139,8 @@
    "kategori": "diger",
    "marka": null,
    "magazalar": [],
-   "baslik": "Gazete Oksijen’den 1 yıllık dijital aboneliklerde %15 indirim fırsatı! Anadolubank Müşterilerine Gazete Oksijen'den 1 yıllık dijita...",
-   "ozet": "Gazete Oksijen’den 1 yıllık dijital aboneliklerde %15 indirim fırsatı! Anadolubank Müşterilerine Gazete Oksijen'den 1 yıllık dijita...",
+   "baslik": "Gazete Oksijen’den 1 yıllık dijital aboneliklerde %15 indirim fırsatı!",
+   "ozet": "Gazete Oksijen’den 1 yıllık dijital aboneliklerde %15 indirim fırsatı!",
    "kazanc": {
     "deger": 15.0,
     "birim": "yuzde"
@@ -77159,6 +77155,7 @@
    "kaynak_url": "https://www.anadolubank.com.tr/kampanya/gazete-oksijen-den-1-yillik-dijital-aboneliklerde-15-indirim-firsati",
    "durum": "aktif",
    "eklenme": "2026-12-22",
+   "saglik_tarihi": "2026-12-22",
    "guncellenme": "2026-12-22",
    "detay_okundu": "2026-12-22",
    "detay_surum": 6,
@@ -77168,8 +77165,7 @@
    "kazanc_orani": 15.0,
    "raf": "surekli",
    "marka_anahtari": null,
-   "skor": 45.0,
-   "saglik_tarihi": "2026-12-22"
+   "skor": 45.0
   },
   {
    "id": "anadolubank-dry-center-039-dan-kuru-temizlemede-20-indirim",
@@ -77181,8 +77177,8 @@
    "kategori": "diger",
    "marka": null,
    "magazalar": [],
-   "baslik": "Dry Center'dan kuru temizlemede %20 indirim! Anadolubank Müşterilerine Dry Center’dan kuru temizleme %20 ...",
-   "ozet": "Dry Center'dan kuru temizlemede %20 indirim! Anadolubank Müşterilerine Dry Center’dan kuru temizleme %20 ...",
+   "baslik": "Dry Center'dan kuru temizlemede %20 indirim!",
+   "ozet": "Dry Center'dan kuru temizlemede %20 indirim!",
    "kazanc": {
     "deger": 20.0,
     "birim": "yuzde"
@@ -77197,6 +77193,7 @@
    "kaynak_url": "https://www.anadolubank.com.tr/kampanya/dry-center-039-dan-kuru-temizlemede-20-indirim",
    "durum": "aktif",
    "eklenme": "2026-12-22",
+   "saglik_tarihi": "2026-12-22",
    "guncellenme": "2026-12-22",
    "detay_okundu": "2026-12-22",
    "detay_surum": 6,
@@ -77206,8 +77203,7 @@
    "kazanc_orani": 20.0,
    "raf": "surekli",
    "marka_anahtari": null,
-   "skor": 60.0,
-   "saglik_tarihi": "2026-12-22"
+   "skor": 60.0
   },
   {
    "id": "anadolubank-studio-plus-039-dan-3-aylik-ucretsiz-abonelik-firsati",
@@ -77219,8 +77215,8 @@
    "kategori": "diger",
    "marka": null,
    "magazalar": [],
-   "baslik": "Studio Plus'dan 3 aylık ücretsiz abonelik fırsatı! Anadolubank müşterilerine Studio Plus'dan 3 ay ücretsiz abon...",
-   "ozet": "Studio Plus'dan 3 aylık ücretsiz abonelik fırsatı! Anadolubank müşterilerine Studio Plus'dan 3 ay ücretsiz abon...",
+   "baslik": "Studio Plus'dan 3 aylık ücretsiz abonelik fırsatı!",
+   "ozet": "Studio Plus'dan 3 aylık ücretsiz abonelik fırsatı!",
    "kazanc": {
     "deger": null,
     "birim": null
@@ -77235,6 +77231,7 @@
    "kaynak_url": "https://www.anadolubank.com.tr/kampanya/studio-plus-039-dan-3-aylik-ucretsiz-abonelik-firsati",
    "durum": "aktif",
    "eklenme": "2026-12-22",
+   "saglik_tarihi": "2026-12-22",
    "guncellenme": "2026-12-22",
    "detay_okundu": "2026-12-22",
    "detay_surum": 6,
@@ -77244,8 +77241,7 @@
    "kazanc_orani": null,
    "raf": "ayricalik",
    "marka_anahtari": null,
-   "skor": 0.0,
-   "saglik_tarihi": "2026-12-22"
+   "skor": 0.0
   },
   {
    "id": "anadolubank-amerikan-kultur-039-de-ingilizce-dil-egitiminde-firsat",
@@ -77257,8 +77253,8 @@
    "kategori": "egitim",
    "marka": "Amerikan Kültür",
    "magazalar": [],
-   "baslik": "Amerikan Kültür'de İngilizce Dil Eğitiminde Fırsat! Anadolubank Müşterilerine Amerikan Kültür'de genel ingilizce...",
-   "ozet": "Amerikan Kültür'de İngilizce Dil Eğitiminde Fırsat! Anadolubank Müşterilerine Amerikan Kültür'de genel ingilizce...",
+   "baslik": "Amerikan Kültür'de İngilizce Dil Eğitiminde Fırsat!",
+   "ozet": "Amerikan Kültür'de İngilizce Dil Eğitiminde Fırsat!",
    "kazanc": {
     "deger": null,
     "birim": null
@@ -77295,8 +77291,8 @@
    "kategori": "market",
    "marka": null,
    "magazalar": [],
-   "baslik": "Ofix’ten %15 indirim fırsatı! Anadolubank Müşterilerine Ofix'ten %15 indirim fırsatı!",
-   "ozet": "Ofix’ten %15 indirim fırsatı! Anadolubank Müşterilerine Ofix'ten %15 indirim fırsatı!",
+   "baslik": "Ofix’ten %15 indirim fırsatı!",
+   "ozet": "Ofix’ten %15 indirim fırsatı!",
    "kazanc": {
     "deger": 15.0,
     "birim": "yuzde"
@@ -77313,7 +77309,6 @@
    "eklenme": "2026-12-22",
    "saglik_tarihi": "2026-12-22",
    "guncellenme": "2026-12-22",
-   "banka_kategori": null,
    "detay_okundu": "2026-12-22",
    "detay_surum": 6,
    "butce": "mutfak",
@@ -77334,8 +77329,8 @@
    "kategori": "saglik",
    "marka": null,
    "magazalar": [],
-   "baslik": "Liv Hospital'dan Avantajlı Check Up Paketleri! Anadolubank Müşterilerine Liv Hospital'dan Avantajlı Check U...",
-   "ozet": "Liv Hospital'dan Avantajlı Check Up Paketleri! Anadolubank Müşterilerine Liv Hospital'dan Avantajlı Check U...",
+   "baslik": "Liv Hospital'dan Avantajlı Check Up Paketleri!",
+   "ozet": "Liv Hospital'dan Avantajlı Check Up Paketleri!",
    "kazanc": {
     "deger": null,
     "birim": null
@@ -77372,8 +77367,8 @@
    "kategori": "otomotiv",
    "marka": null,
    "magazalar": [],
-   "baslik": "Lastikborsasi.com’dan %5 indirim fırsatı! Anadolubank Müşterilerine Lastikborsasi.com’dan lastik, jant...",
-   "ozet": "Lastikborsasi.com’dan %5 indirim fırsatı! Anadolubank Müşterilerine Lastikborsasi.com’dan lastik, jant...",
+   "baslik": "Lastikborsasi.com’dan %5 indirim fırsatı!",
+   "ozet": "Lastikborsasi.com’dan %5 indirim fırsatı!",
    "kazanc": {
     "deger": 5.0,
     "birim": "yuzde"
@@ -77448,8 +77443,8 @@
    "kategori": "diger",
    "marka": null,
    "magazalar": [],
-   "baslik": "DogGo'dan %20'ye varan indirim fırsatı! Anadolubank müşterilerine özel DogGo'dan yürüyüş hizmetinde ...",
-   "ozet": "DogGo'dan %20'ye varan indirim fırsatı! Anadolubank müşterilerine özel DogGo'dan yürüyüş hizmetinde ...",
+   "baslik": "DogGo'dan %20'ye varan indirim fırsatı!",
+   "ozet": "DogGo'dan %20'ye varan indirim fırsatı!",
    "kazanc": {
     "deger": 20.0,
     "birim": "yuzde"
@@ -77486,8 +77481,8 @@
    "kategori": "diger",
    "marka": null,
    "magazalar": [],
-   "baslik": "Sabuncakis'den %20 indirim fırsatı! Anadolubank Müşterilerine Sabuncakis’den %20 indirim fırsatı...",
-   "ozet": "Sabuncakis'den %20 indirim fırsatı! Anadolubank Müşterilerine Sabuncakis’den %20 indirim fırsatı...",
+   "baslik": "Sabuncakis'den %20 indirim fırsatı!",
+   "ozet": "Sabuncakis'den %20 indirim fırsatı!",
    "kazanc": {
     "deger": 20.0,
     "birim": "yuzde"
@@ -77495,7 +77490,7 @@
    "min_harcama_tl": null,
    "baslangic": null,
    "bitis": null,
-   "katilim_gerekli": null,
+   "katilim_gerekli": true,
    "katilim_kanali": "Anadolubank Mobil",
    "dahil_kartlar": [],
    "haric_kartlar": [],
@@ -77504,6 +77499,9 @@
    "eklenme": "2026-12-22",
    "saglik_tarihi": "2026-12-22",
    "guncellenme": "2026-12-22",
+   "banka_kategori": null,
+   "detay_okundu": "2026-12-22",
+   "detay_surum": 6,
    "butce": null,
    "yurtdisi": false,
    "kitle": "genel",
@@ -77522,8 +77520,8 @@
    "kategori": "elektronik",
    "marka": null,
    "magazalar": [],
-   "baslik": "Kepler Club'dan Sabiha Gökçen Dinlenme Tesislerinde %20 indirim! Anadolubank müşterilerine Kepler Club'dan Sabiha Gökçen Dış ...",
-   "ozet": "Kepler Club'dan Sabiha Gökçen Dinlenme Tesislerinde %20 indirim! Anadolubank müşterilerine Kepler Club'dan Sabiha Gökçen Dış ...",
+   "baslik": "Kepler Club'dan Sabiha Gökçen Dinlenme Tesislerinde %20 indirim!",
+   "ozet": "Kepler Club'dan Sabiha Gökçen Dinlenme Tesislerinde %20 indirim!",
    "kazanc": {
     "deger": 20.0,
     "birim": "yuzde"
@@ -77560,8 +77558,8 @@
    "kategori": "diger",
    "marka": null,
    "magazalar": [],
-   "baslik": "Göz Grup'tan Güneş gözlüklerinde etiket fiyatına %10 indirim! Anadolubank müşterilerine özel Göz Grup'tan Güneş gözlükleri...",
-   "ozet": "Göz Grup'tan Güneş gözlüklerinde etiket fiyatına %10 indirim! Anadolubank müşterilerine özel Göz Grup'tan Güneş gözlükleri...",
+   "baslik": "Göz Grup'tan Güneş gözlüklerinde etiket fiyatına %10 indirim!",
+   "ozet": "Göz Grup'tan Güneş gözlüklerinde etiket fiyatına %10 indirim!",
    "kazanc": {
     "deger": 10.0,
     "birim": "yuzde"
@@ -77598,8 +77596,8 @@
    "kategori": "diger",
    "marka": null,
    "magazalar": [],
-   "baslik": "Evde Çilingir veya Cam Değiştirme Organizasyonu Hizmeti! Anadolubank Müşterilerine Evde Çilingir veya Cam Değiştirme ...",
-   "ozet": "Evde Çilingir veya Cam Değiştirme Organizasyonu Hizmeti! Anadolubank Müşterilerine Evde Çilingir veya Cam Değiştirme ...",
+   "baslik": "Evde Çilingir veya Cam Değiştirme Organizasyonu Hizmeti!",
+   "ozet": "Evde Çilingir veya Cam Değiştirme Organizasyonu Hizmeti!",
    "kazanc": {
     "deger": null,
     "birim": null
@@ -77636,8 +77634,8 @@
    "kategori": "eglence",
    "marka": null,
    "magazalar": [],
-   "baslik": "Antonina Turizm’den İstanbul Kültür Turlarında %15 indirim fırsatı! Anadolubank müşterilerine Antonina Turizm’den İstanbul Kültü...",
-   "ozet": "Antonina Turizm’den İstanbul Kültür Turlarında %15 indirim fırsatı! Anadolubank müşterilerine Antonina Turizm’den İstanbul Kültü...",
+   "baslik": "Antonina Turizm’den İstanbul Kültür Turlarında %15 indirim fırsatı!",
+   "ozet": "Antonina Turizm’den İstanbul Kültür Turlarında %15 indirim fırsatı!",
    "kazanc": {
     "deger": 15.0,
     "birim": "yuzde"
@@ -77692,7 +77690,6 @@
    "eklenme": "2026-12-22",
    "saglik_tarihi": "2026-12-22",
    "guncellenme": "2026-12-22",
-   "banka_kategori": null,
    "detay_okundu": "2026-12-22",
    "detay_surum": 6,
    "butce": "ev",
@@ -77713,8 +77710,8 @@
    "kategori": "restoran",
    "marka": null,
    "magazalar": [],
-   "baslik": "Bloom Coffee Roastery’den %15 indirim fırsatı! Anadolubank müşterilerine özel Bloom Coffee Roastery’den %15...",
-   "ozet": "Bloom Coffee Roastery’den %15 indirim fırsatı! Anadolubank müşterilerine özel Bloom Coffee Roastery’den %15...",
+   "baslik": "Bloom Coffee Roastery’den %15 indirim fırsatı!",
+   "ozet": "Bloom Coffee Roastery’den %15 indirim fırsatı!",
    "kazanc": {
     "deger": 15.0,
     "birim": "yuzde"
@@ -77747,15 +77744,15 @@
    "bankalar": [
     "Anadolubank"
    ],
-   "tur": "diger",
+   "tur": "indirim",
    "kategori": "seyahat",
    "marka": null,
    "magazalar": [],
-   "baslik": "Yolcu360'tan %10 İndirimli Araç Kiralama Fırsatı! Anadolubank Müşterilerine Yolcu360’tan 110 Ülkede %10 İndiri...",
-   "ozet": "Yolcu360'tan %10 İndirimli Araç Kiralama Fırsatı! Anadolubank Müşterilerine Yolcu360’tan 110 Ülkede %10 İndiri...",
+   "baslik": "Yolcu360'tan %10 İndirimli Araç Kiralama Fırsatı!",
+   "ozet": "Yolcu360'tan %10 İndirimli Araç Kiralama Fırsatı!",
    "kazanc": {
-    "deger": null,
-    "birim": null
+    "deger": 10.0,
+    "birim": "yuzde"
    },
    "min_harcama_tl": null,
    "baslangic": null,
@@ -77774,10 +77771,10 @@
    "butce": "keyif",
    "yurtdisi": false,
    "kitle": "genel",
-   "kazanc_orani": null,
-   "raf": "ayricalik",
+   "kazanc_orani": 10.0,
+   "raf": "surekli",
    "marka_anahtari": null,
-   "skor": 0.0
+   "skor": 30.0
   },
   {
    "id": "anadolubank-elegance-optik-039-ten-gunes-gozluklerinde-indirim",
@@ -77789,8 +77786,8 @@
    "kategori": "saglik",
    "marka": null,
    "magazalar": [],
-   "baslik": "Elegance Optik'ten Güneş Gözlüklerinde İndirim! Anadolubank Müşterilerine Elegance Optik'ten güneş gözlükler...",
-   "ozet": "Elegance Optik'ten Güneş Gözlüklerinde İndirim! Anadolubank Müşterilerine Elegance Optik'ten güneş gözlükler...",
+   "baslik": "Elegance Optik'ten Güneş Gözlüklerinde İndirim!",
+   "ozet": "Elegance Optik'ten Güneş Gözlüklerinde İndirim!",
    "kazanc": {
     "deger": null,
     "birim": null
@@ -77827,8 +77824,8 @@
    "kategori": "seyahat",
    "marka": null,
    "magazalar": [],
-   "baslik": "Wineport Lodge Ağva’dan %15 indirim fırsatı! Anadolubank Müşterilerine Wineport Lodge Ağva otel konaklama...",
-   "ozet": "Wineport Lodge Ağva’dan %15 indirim fırsatı! Anadolubank Müşterilerine Wineport Lodge Ağva otel konaklama...",
+   "baslik": "Wineport Lodge Ağva’dan %15 indirim fırsatı!",
+   "ozet": "Wineport Lodge Ağva’dan %15 indirim fırsatı!",
    "kazanc": {
     "deger": 15.0,
     "birim": "yuzde"
@@ -77865,8 +77862,8 @@
    "kategori": "seyahat",
    "marka": null,
    "magazalar": [],
-   "baslik": "Anadolubank Müşterilerine, Özel Şoförlü VİP Havalimanı Transferi! Anadolubank Müşterilerine C&C’den fiyat avantajlı Özel Şoför...",
-   "ozet": "Anadolubank Müşterilerine, Özel Şoförlü VİP Havalimanı Transferi! Anadolubank Müşterilerine C&C’den fiyat avantajlı Özel Şoför...",
+   "baslik": "Anadolubank Müşterilerine, Özel Şoförlü VİP Havalimanı Transferi!",
+   "ozet": "Anadolubank Müşterilerine, Özel Şoförlü VİP Havalimanı Transferi!",
    "kazanc": {
     "deger": null,
     "birim": null
@@ -77883,7 +77880,6 @@
    "eklenme": "2026-12-22",
    "saglik_tarihi": "2026-12-22",
    "guncellenme": "2026-12-22",
-   "banka_kategori": null,
    "detay_okundu": "2026-12-22",
    "detay_surum": 6,
    "butce": "keyif",
@@ -77904,8 +77900,8 @@
    "kategori": "seyahat",
    "marka": null,
    "magazalar": [],
-   "baslik": "Özel Bankacılık Kredi Kartı Lounge Hizmeti! Anadolubank Özel Bankacılık müşterilerine “Lounge Key*” anla...",
-   "ozet": "Özel Bankacılık Kredi Kartı Lounge Hizmeti! Anadolubank Özel Bankacılık müşterilerine “Lounge Key*” anla...",
+   "baslik": "Özel Bankacılık Kredi Kartı Lounge Hizmeti!",
+   "ozet": "Özel Bankacılık Kredi Kartı Lounge Hizmeti!",
    "kazanc": {
     "deger": null,
     "birim": null
@@ -77976,15 +77972,15 @@
    "bankalar": [
     "Anadolubank"
    ],
-   "tur": "diger",
+   "tur": "indirim",
    "kategori": "seyahat",
    "marka": null,
    "magazalar": [],
-   "baslik": "%50 İndirimli VIP Havalimanı Transfer Hizmeti! Anadolubank Özel Bankacılık Müşterilerine %50 İndirimli VIP ...",
-   "ozet": "%50 İndirimli VIP Havalimanı Transfer Hizmeti! Anadolubank Özel Bankacılık Müşterilerine %50 İndirimli VIP ...",
+   "baslik": "%50 İndirimli VIP Havalimanı Transfer Hizmeti!",
+   "ozet": "%50 İndirimli VIP Havalimanı Transfer Hizmeti!",
    "kazanc": {
-    "deger": null,
-    "birim": null
+    "deger": 50.0,
+    "birim": "yuzde"
    },
    "min_harcama_tl": null,
    "baslangic": null,
@@ -78003,10 +77999,10 @@
    "butce": "keyif",
    "yurtdisi": false,
    "kitle": "genel",
-   "kazanc_orani": null,
-   "raf": "ayricalik",
+   "kazanc_orani": 50.0,
+   "raf": "surekli",
    "marka_anahtari": null,
-   "skor": 0.0
+   "skor": 150.0
   },
   {
    "id": "anadolubank-ucretsiz-online-yoga-pilates-dersi",
@@ -78018,8 +78014,8 @@
    "kategori": "e-ticaret",
    "marka": null,
    "magazalar": [],
-   "baslik": "Ücretsiz Online Yoga/Pilates Dersi! Anadolubank Özel Bankacılık Müşterilerine ücretsiz online Yo...",
-   "ozet": "Ücretsiz Online Yoga/Pilates Dersi! Anadolubank Özel Bankacılık Müşterilerine ücretsiz online Yo...",
+   "baslik": "Ücretsiz Online Yoga/Pilates Dersi!",
+   "ozet": "Ücretsiz Online Yoga/Pilates Dersi!",
    "kazanc": {
     "deger": null,
     "birim": null
@@ -78056,8 +78052,8 @@
    "kategori": "eglence",
    "marka": null,
    "magazalar": [],
-   "baslik": "Anadolubank Mastercard® Sahiplerine Zorlu PSM’de 1 Bilet Alana 2. Bilet Hediye Kampanyası Anadolubank Mastercard® Sahiplerine Zorlu PSM’de 1 Bilet Ala...",
-   "ozet": "Anadolubank Mastercard® Sahiplerine Zorlu PSM’de 1 Bilet Alana 2. Bilet Hediye Kampanyası Anadolubank Mastercard® Sahiplerine Zorlu PSM’de 1 Bilet Ala...",
+   "baslik": "Anadolubank Mastercard® Sahiplerine Zorlu PSM’de 1 Bilet Alana 2.",
+   "ozet": "Anadolubank Mastercard® Sahiplerine Zorlu PSM’de 1 Bilet Alana 2.",
    "kazanc": {
     "deger": null,
     "birim": null
@@ -78074,7 +78070,6 @@
    "eklenme": "2026-12-22",
    "saglik_tarihi": "2026-12-22",
    "guncellenme": "2026-12-22",
-   "banka_kategori": null,
    "detay_okundu": "2026-12-22",
    "detay_surum": 6,
    "butce": "keyif",
@@ -78095,8 +78090,8 @@
    "kategori": "diger",
    "marka": null,
    "magazalar": [],
-   "baslik": "7/24 Bilgilendirme ve Rezervasyon Hizmeti! Anadolubank müşterilerine C&C’den 7/24 Bilgilendirme ve Reze...",
-   "ozet": "7/24 Bilgilendirme ve Rezervasyon Hizmeti! Anadolubank müşterilerine C&C’den 7/24 Bilgilendirme ve Reze...",
+   "baslik": "7/24 Bilgilendirme ve Rezervasyon Hizmeti!",
+   "ozet": "7/24 Bilgilendirme ve Rezervasyon Hizmeti!",
    "kazanc": {
     "deger": null,
     "birim": null
@@ -78133,8 +78128,8 @@
    "kategori": "seyahat",
    "marka": null,
    "magazalar": [],
-   "baslik": "Ücretsiz Havalimanı Hızlı Geçiş Hizmeti! Anadolubank Özel Bankacılık Müşterilerine ayda 2 kez İstanbu...",
-   "ozet": "Ücretsiz Havalimanı Hızlı Geçiş Hizmeti! Anadolubank Özel Bankacılık Müşterilerine ayda 2 kez İstanbu...",
+   "baslik": "Ücretsiz Havalimanı Hızlı Geçiş Hizmeti!",
+   "ozet": "Ücretsiz Havalimanı Hızlı Geçiş Hizmeti!",
    "kazanc": {
     "deger": null,
     "birim": null
@@ -78241,15 +78236,15 @@
    "id": "troy-drda-troy-kartla-1000-tlye-varan-indirim",
    "program": "troy",
    "bankalar": [],
-   "tur": "diger",
+   "tur": "indirim",
    "kategori": "eglence",
    "marka": "D&R",
    "magazalar": [],
    "baslik": "D&R'da TROY Kartla 1.000 TL'ye Varan İndirim!",
    "ozet": "D&R'da TROY Kartla 1.000 TL'ye Varan İndirim!",
    "kazanc": {
-    "deger": null,
-    "birim": null
+    "deger": 1000.0,
+    "birim": "TL"
    },
    "min_harcama_tl": 1000.0,
    "baslangic": "2026-12-01",
@@ -78269,15 +78264,15 @@
    "yurtdisi": false,
    "kitle": "ozel_kart",
    "kazanc_orani": null,
-   "raf": "ayricalik",
+   "raf": "akis",
    "marka_anahtari": "dr",
-   "skor": 0.0
+   "skor": 20.0
   },
   {
    "id": "troy-troy-kartla-pttavmde-1000-tlye-varan-indirim-firsati",
    "program": "troy",
    "bankalar": [],
-   "tur": "diger",
+   "tur": "indirim",
    "kategori": "e-ticaret",
    "marka": "PttAVM",
    "magazalar": [
@@ -78286,8 +78281,8 @@
    "baslik": "TROY Kartla PttAVM’de 1.000 TL'ye Varan İndirim Fırsatı",
    "ozet": "TROY Kartla PttAVM’de 1.000 TL'ye Varan İndirim Fırsatı",
    "kazanc": {
-    "deger": null,
-    "birim": null
+    "deger": 1000.0,
+    "birim": "TL"
    },
    "min_harcama_tl": 1000.0,
    "baslangic": "2026-12-01",
@@ -78307,9 +78302,9 @@
    "yurtdisi": false,
    "kitle": "ozel_kart",
    "kazanc_orani": null,
-   "raf": "ayricalik",
+   "raf": "akis",
    "marka_anahtari": "pttavm",
-   "skor": 0.0
+   "skor": 20.0
   },
   {
    "id": "troy-troy-kart-ile-turkcell-pasajda-aninda-indirim",
@@ -78351,15 +78346,15 @@
    "id": "troy-troy-kartla-avansasta-1500-tlye-varan-indirim",
    "program": "troy",
    "bankalar": [],
-   "tur": "diger",
+   "tur": "indirim",
    "kategori": "kuyum",
    "marka": "TROY kartla Avansas",
    "magazalar": [],
    "baslik": "TROY kartla Avansas'ta 1.500 TL'ye Varan İndirim!",
    "ozet": "TROY kartla Avansas'ta 1.500 TL'ye Varan İndirim!",
    "kazanc": {
-    "deger": null,
-    "birim": null
+    "deger": 1500.0,
+    "birim": "TL"
    },
    "min_harcama_tl": 6000.0,
    "baslangic": "2026-12-01",
@@ -78379,9 +78374,9 @@
    "yurtdisi": false,
    "kitle": "ozel_kart",
    "kazanc_orani": null,
-   "raf": "ayricalik",
+   "raf": "akis",
    "marka_anahtari": "troykartlaavansas",
-   "skor": 0.0
+   "skor": 30.0
   },
   {
    "id": "troy-getir-ve-getirbuyuk-market-alisverisinde-indirim-firsati",
@@ -78425,15 +78420,15 @@
    "id": "troy-troy-kartla-idefixte-2000-tlye-varan-indirim",
    "program": "troy",
    "bankalar": [],
-   "tur": "diger",
+   "tur": "indirim",
    "kategori": "eglence",
    "marka": "idefix",
    "magazalar": [],
    "baslik": "TROY Kartla idefix'te 2.000 TL'ye varan İndirim!",
    "ozet": "TROY Kartla idefix'te 2.000 TL'ye varan İndirim!",
    "kazanc": {
-    "deger": null,
-    "birim": null
+    "deger": 2000.0,
+    "birim": "TL"
    },
    "min_harcama_tl": 5000.0,
    "baslangic": "2026-12-01",
@@ -78453,9 +78448,9 @@
    "yurtdisi": false,
    "kitle": "ozel_kart",
    "kazanc_orani": null,
-   "raf": "ayricalik",
+   "raf": "akis",
    "marka_anahtari": "idefix",
-   "skor": 0.0
+   "skor": 40.0
   },
   {
    "id": "troy-chippin-ile-1500-tlye-varan-chippuan-kazanma-firsati",
@@ -78497,15 +78492,15 @@
    "id": "troy-troyla-ode-20-indirimli-al",
    "program": "troy",
    "bankalar": [],
-   "tur": "diger",
+   "tur": "indirim",
    "kategori": "diger",
    "marka": null,
    "magazalar": [],
    "baslik": "TROY’la Öde, %20 İndirimli Al!",
    "ozet": "TROY’la Öde, %20 İndirimli Al!",
    "kazanc": {
-    "deger": null,
-    "birim": null
+    "deger": 20.0,
+    "birim": "yuzde"
    },
    "min_harcama_tl": null,
    "baslangic": "2026-12-01",
@@ -78524,16 +78519,16 @@
    "butce": null,
    "yurtdisi": false,
    "kitle": "genel",
-   "kazanc_orani": null,
-   "raf": "ayricalik",
+   "kazanc_orani": 20.0,
+   "raf": "akis",
    "marka_anahtari": null,
-   "skor": 0.0
+   "skor": 60.0
   },
   {
    "id": "troy-trendyolda-400-tl-indirim-firsati",
    "program": "troy",
    "bankalar": [],
-   "tur": "diger",
+   "tur": "indirim",
    "kategori": "e-ticaret",
    "marka": "Trendyol",
    "magazalar": [
@@ -78542,8 +78537,8 @@
    "baslik": "Trendyol’da 400 TL İndirim Fırsatı!",
    "ozet": "Trendyol’da 400 TL İndirim Fırsatı!",
    "kazanc": {
-    "deger": null,
-    "birim": null
+    "deger": 400.0,
+    "birim": "TL"
    },
    "min_harcama_tl": 3000.0,
    "baslangic": null,
@@ -78562,24 +78557,24 @@
    "butce": null,
    "yurtdisi": false,
    "kitle": "genel",
-   "kazanc_orani": null,
-   "raf": "ayricalik",
+   "kazanc_orani": 13.3,
+   "raf": "surekli",
    "marka_anahtari": "trendyol",
-   "skor": 0.0
+   "skor": 39.9
   },
   {
    "id": "troy-evideada-troy-karta-1500-tlye-300-tl-indirim",
    "program": "troy",
    "bankalar": [],
-   "tur": "diger",
+   "tur": "indirim",
    "kategori": "mobilya",
    "marka": "Evidea",
    "magazalar": [],
    "baslik": "Evidea'da TROY Karta 1.500 TL’ye 300 TL İndirim",
    "ozet": "Evidea'da TROY Karta 1.500 TL’ye 300 TL İndirim",
    "kazanc": {
-    "deger": null,
-    "birim": null
+    "deger": 1500.0,
+    "birim": "TL"
    },
    "min_harcama_tl": 1500.0,
    "baslangic": "2026-12-01",
@@ -78598,15 +78593,15 @@
    "yurtdisi": false,
    "kitle": "ozel_kart",
    "kazanc_orani": null,
-   "raf": "ayricalik",
+   "raf": "akis",
    "marka_anahtari": "evidea",
-   "skor": 0.0
+   "skor": 30.0
   },
   {
    "id": "troy-pazaramada-250-tl-indirim-firsati",
    "program": "troy",
    "bankalar": [],
-   "tur": "diger",
+   "tur": "indirim",
    "kategori": "giyim",
    "marka": "Pazarama",
    "magazalar": [
@@ -78615,8 +78610,8 @@
    "baslik": "Pazarama'da 250 TL İndirim Fırsatı!",
    "ozet": "Pazarama'da 250 TL İndirim Fırsatı!",
    "kazanc": {
-    "deger": null,
-    "birim": null
+    "deger": 250.0,
+    "birim": "TL"
    },
    "min_harcama_tl": 1250.0,
    "baslangic": null,
@@ -78635,10 +78630,10 @@
    "butce": "giyim",
    "yurtdisi": false,
    "kitle": "genel",
-   "kazanc_orani": null,
-   "raf": "ayricalik",
+   "kazanc_orani": 20.0,
+   "raf": "surekli",
    "marka_anahtari": "pazarama",
-   "skor": 0.0
+   "skor": 60.0
   },
   {
    "id": "troy-getir-ve-getirbuyuk-market-alisverisinde-indirim-firsati-0926",
@@ -78821,7 +78816,7 @@
    "id": "troy-troy-kartini-trendyola-kaydedenlere-300-tl-indirim-firsati",
    "program": "troy",
    "bankalar": [],
-   "tur": "diger",
+   "tur": "indirim",
    "kategori": "e-ticaret",
    "marka": "Trendyol",
    "magazalar": [
@@ -78830,8 +78825,8 @@
    "baslik": "TROY Kartını Trendyol’a Kaydedenlere 300 TL İndirim Fırsatı",
    "ozet": "TROY Kartını Trendyol’a Kaydedenlere 300 TL İndirim Fırsatı",
    "kazanc": {
-    "deger": null,
-    "birim": null
+    "deger": 300.0,
+    "birim": "TL"
    },
    "min_harcama_tl": 2500.0,
    "baslangic": null,
@@ -78850,10 +78845,10 @@
    "butce": null,
    "yurtdisi": false,
    "kitle": "ozel_kart",
-   "kazanc_orani": null,
-   "raf": "ayricalik",
+   "kazanc_orani": 12.0,
+   "raf": "surekli",
    "marka_anahtari": "trendyol",
-   "skor": 0.0
+   "skor": 36.0
   },
   {
    "id": "troy-0726-pazaramada-ayin-ilk-haftasi-troy-haftasi",
@@ -78971,15 +78966,15 @@
    "id": "troy-evidea-magazalarinda-troy-karta-1500-tlye-300-tl-indirim",
    "program": "troy",
    "bankalar": [],
-   "tur": "diger",
+   "tur": "indirim",
    "kategori": "mobilya",
    "marka": null,
    "magazalar": [],
    "baslik": "Evidea Mağazalarında TROY Karta 1.500 TL'ye 300 TL İndirim",
    "ozet": "Evidea Mağazalarında TROY Karta 1.500 TL'ye 300 TL İndirim",
    "kazanc": {
-    "deger": null,
-    "birim": null
+    "deger": 1500.0,
+    "birim": "TL"
    },
    "min_harcama_tl": 1500.0,
    "baslangic": "2026-06-01",
@@ -78998,9 +78993,9 @@
    "yurtdisi": false,
    "kitle": "ozel_kart",
    "kazanc_orani": null,
-   "raf": "ayricalik",
+   "raf": "akis",
    "marka_anahtari": null,
-   "skor": 0.0
+   "skor": 30.0
   },
   {
    "id": "troy-hafta-ici-her-gun-ilk-ulasimin-troy-kartla-ucretsiz-mayis-26",
@@ -79042,15 +79037,15 @@
    "id": "troy-troy-kartla-tv-yillik-paketi-50-indirimli",
    "program": "troy",
    "bankalar": [],
-   "tur": "diger",
+   "tur": "indirim",
    "kategori": "spor",
    "marka": null,
    "magazalar": [],
    "baslik": "TROY Kartla TV+ Yıllık Paketi %50 İndirimli",
    "ozet": "TROY Kartla TV+ Yıllık Paketi %50 İndirimli",
    "kazanc": {
-    "deger": null,
-    "birim": null
+    "deger": 50.0,
+    "birim": "yuzde"
    },
    "min_harcama_tl": null,
    "baslangic": "2026-04-15",
@@ -79068,10 +79063,10 @@
    "butce": "keyif",
    "yurtdisi": false,
    "kitle": "ozel_kart",
-   "kazanc_orani": null,
-   "raf": "ayricalik",
+   "kazanc_orani": 50.0,
+   "raf": "akis",
    "marka_anahtari": null,
-   "skor": 0.0
+   "skor": 150.0
   },
   {
    "id": "troy-troy-kartla-idefixte-1000-tlye-varan-indirim",
@@ -79113,15 +79108,15 @@
    "id": "troy-troy-kartla-biletinial-kidste-25-indirim",
    "program": "troy",
    "bankalar": [],
-   "tur": "diger",
+   "tur": "indirim",
    "kategori": "eglence",
    "marka": null,
    "magazalar": [],
    "baslik": "TROY Kart'la Biletinial Kids'te %25 İndirim",
    "ozet": "TROY Kart'la Biletinial Kids'te %25 İndirim",
    "kazanc": {
-    "deger": null,
-    "birim": null
+    "deger": 25.0,
+    "birim": "yuzde"
    },
    "min_harcama_tl": null,
    "baslangic": "2026-03-05",
@@ -79139,10 +79134,10 @@
    "butce": "keyif",
    "yurtdisi": false,
    "kitle": "ozel_kart",
-   "kazanc_orani": null,
-   "raf": "ayricalik",
+   "kazanc_orani": 25.0,
+   "raf": "akis",
    "marka_anahtari": null,
-   "skor": 0.0
+   "skor": 75.0
   },
   {
    "id": "troy-pazaramada-ayin-ilk-haftasi-troy-haftasi",
@@ -79256,15 +79251,15 @@
    "id": "troy-troy-kartla-turk-hava-yollari-biletleri-500-tl-indirimli",
    "program": "troy",
    "bankalar": [],
-   "tur": "diger",
+   "tur": "indirim",
    "kategori": "seyahat",
    "marka": null,
    "magazalar": [],
    "baslik": "TROY Kartla Türk Hava Yolları Biletleri 500 TL İndirimli!",
    "ozet": "TROY Kartla Türk Hava Yolları Biletleri 500 TL İndirimli!",
    "kazanc": {
-    "deger": null,
-    "birim": null
+    "deger": 500.0,
+    "birim": "TL"
    },
    "min_harcama_tl": null,
    "baslangic": "2026-03-01",
@@ -79283,15 +79278,15 @@
    "yurtdisi": false,
    "kitle": "ozel_kart",
    "kazanc_orani": null,
-   "raf": "ayricalik",
+   "raf": "akis",
    "marka_anahtari": null,
-   "skor": 0.0
+   "skor": 10.0
   },
   {
    "id": "troy-troy-kartla-pazaramada-ek-10-indirim",
    "program": "troy",
    "bankalar": [],
-   "tur": "diger",
+   "tur": "indirim",
    "kategori": "giyim",
    "marka": "Pazarama",
    "magazalar": [
@@ -79300,8 +79295,8 @@
    "baslik": "TROY Kart’la Pazarama’da Ek %10 İndirim",
    "ozet": "TROY Kart’la Pazarama’da Ek %10 İndirim",
    "kazanc": {
-    "deger": null,
-    "birim": null
+    "deger": 10.0,
+    "birim": "yuzde"
    },
    "min_harcama_tl": null,
    "baslangic": null,
@@ -79320,10 +79315,10 @@
    "butce": "giyim",
    "yurtdisi": false,
    "kitle": "ozel_kart",
-   "kazanc_orani": null,
-   "raf": "ayricalik",
+   "kazanc_orani": 10.0,
+   "raf": "surekli",
    "marka_anahtari": "pazarama",
-   "skor": 0.0
+   "skor": 30.0
   },
   {
    "id": "troy-troyla-ode-market-alisverisinde-kazan-aralik-2025",
@@ -79545,7 +79540,7 @@
    "id": "troy-troy-kart-sahiplerine-trendyolda-300tl-indirim-firsati",
    "program": "troy",
    "bankalar": [],
-   "tur": "diger",
+   "tur": "indirim",
    "kategori": "e-ticaret",
    "marka": "Trendyol",
    "magazalar": [
@@ -79554,8 +79549,8 @@
    "baslik": "TROY Kart Sahiplerine Trendyol’da 300TL İndirim Fırsatı",
    "ozet": "TROY Kart Sahiplerine Trendyol’da 300TL İndirim Fırsatı",
    "kazanc": {
-    "deger": null,
-    "birim": null
+    "deger": 300.0,
+    "birim": "TL"
    },
    "min_harcama_tl": 2000.0,
    "baslangic": null,
@@ -79574,10 +79569,10 @@
    "butce": null,
    "yurtdisi": false,
    "kitle": "ozel_kart",
-   "kazanc_orani": null,
-   "raf": "ayricalik",
+   "kazanc_orani": 15.0,
+   "raf": "surekli",
    "marka_anahtari": "trendyol",
-   "skor": 0.0
+   "skor": 45.0
   },
   {
    "id": "troy-gaziantepte-troy-ulasim-kampanyasi",
@@ -80879,8 +80874,8 @@
    "kaynak_url": "https://www.enpara.com/kampanyalar/chatgpt-gemini-kampanyasi",
    "durum": "aktif",
    "eklenme": "2026-12-22",
+   "saglik_tarihi": "2026-12-22",
    "guncellenme": "2026-12-22",
-   "banka_kategori": null,
    "detay_okundu": "2026-12-22",
    "detay_surum": 6,
    "butce": "keyif",
@@ -80889,8 +80884,7 @@
    "kazanc_orani": null,
    "raf": "ayricalik",
    "marka_anahtari": null,
-   "skor": 0.0,
-   "saglik_tarihi": "2026-12-22"
+   "skor": 0.0
   },
   {
    "id": "enpara-encard-genc-kampanyasi",
@@ -80918,8 +80912,8 @@
    "kaynak_url": "https://www.enpara.com/kampanyalar/encard-genc-kampanyasi",
    "durum": "aktif",
    "eklenme": "2026-12-22",
+   "saglik_tarihi": "2026-12-22",
    "guncellenme": "2026-12-22",
-   "banka_kategori": null,
    "detay_okundu": "2026-12-22",
    "detay_surum": 6,
    "butce": "keyif",
@@ -80928,8 +80922,7 @@
    "kazanc_orani": 20.0,
    "raf": "surekli",
    "marka_anahtari": null,
-   "skor": 60.0,
-   "saglik_tarihi": "2026-12-22"
+   "skor": 60.0
   },
   {
    "id": "enpara-netflix-spotify-youtube-kampanyasi",
@@ -80957,8 +80950,8 @@
    "kaynak_url": "https://www.enpara.com/kampanyalar/netflix-spotify-youtube-kampanyasi",
    "durum": "aktif",
    "eklenme": "2026-12-22",
+   "saglik_tarihi": "2026-12-22",
    "guncellenme": "2026-12-22",
-   "banka_kategori": null,
    "detay_okundu": "2026-12-22",
    "detay_surum": 6,
    "butce": "keyif",
@@ -80967,8 +80960,7 @@
    "kazanc_orani": null,
    "raf": "ayricalik",
    "marka_anahtari": null,
-   "skor": 0.0,
-   "saglik_tarihi": "2026-12-22"
+   "skor": 0.0
   },
   {
    "id": "enpara-ucak-bileti-kampanyasi",
@@ -80996,8 +80988,8 @@
    "kaynak_url": "https://www.enpara.com/kampanyalar/ucak-bileti-kampanyasi",
    "durum": "aktif",
    "eklenme": "2026-12-22",
+   "saglik_tarihi": "2026-12-22",
    "guncellenme": "2026-12-22",
-   "banka_kategori": null,
    "detay_okundu": "2026-12-22",
    "detay_surum": 6,
    "butce": "keyif",
@@ -81006,8 +80998,7 @@
    "kazanc_orani": null,
    "raf": "ayricalik",
    "marka_anahtari": null,
-   "skor": 0.0,
-   "saglik_tarihi": "2026-12-22"
+   "skor": 0.0
   },
   {
    "id": "enpara-uber-kampanyasi",
@@ -81035,8 +81026,8 @@
    "kaynak_url": "https://www.enpara.com/kampanyalar/uber-kampanyasi",
    "durum": "aktif",
    "eklenme": "2026-12-22",
+   "saglik_tarihi": "2026-12-22",
    "guncellenme": "2026-12-22",
-   "banka_kategori": null,
    "detay_okundu": "2026-12-22",
    "detay_surum": 6,
    "butce": "arac",
@@ -81045,8 +81036,7 @@
    "kazanc_orani": null,
    "raf": "ayricalik",
    "marka_anahtari": "uber",
-   "skor": 0.0,
-   "saglik_tarihi": "2026-12-22"
+   "skor": 0.0
   },
   {
    "id": "enpara-oyun-kampanyasi",
@@ -81074,8 +81064,8 @@
    "kaynak_url": "https://www.enpara.com/kampanyalar/oyun-kampanyasi",
    "durum": "aktif",
    "eklenme": "2026-12-22",
+   "saglik_tarihi": "2026-12-22",
    "guncellenme": "2026-12-22",
-   "banka_kategori": null,
    "detay_okundu": "2026-12-22",
    "detay_surum": 6,
    "butce": "keyif",
@@ -81084,8 +81074,7 @@
    "kazanc_orani": null,
    "raf": "ayricalik",
    "marka_anahtari": null,
-   "skor": 0.0,
-   "saglik_tarihi": "2026-12-22"
+   "skor": 0.0
   },
   {
    "id": "enpara-kahve-kampanyasi",
@@ -81113,8 +81102,8 @@
    "kaynak_url": "https://www.enpara.com/kampanyalar/kahve-kampanyasi",
    "durum": "aktif",
    "eklenme": "2026-12-22",
+   "saglik_tarihi": "2026-12-22",
    "guncellenme": "2026-12-22",
-   "banka_kategori": null,
    "detay_okundu": "2026-12-22",
    "detay_surum": 6,
    "butce": "keyif",
@@ -81123,8 +81112,7 @@
    "kazanc_orani": null,
    "raf": "ayricalik",
    "marka_anahtari": null,
-   "skor": 0.0,
-   "saglik_tarihi": "2026-12-22"
+   "skor": 0.0
   },
   {
    "id": "enpara-kitapyurdu-alisveris-kampanyasi",
@@ -81152,8 +81140,8 @@
    "kaynak_url": "https://www.enpara.com/kampanyalar/kitapyurdu-alisveris-kampanyasi",
    "durum": "aktif",
    "eklenme": "2026-12-22",
+   "saglik_tarihi": "2026-12-22",
    "guncellenme": "2026-12-22",
-   "banka_kategori": null,
    "detay_okundu": "2026-12-22",
    "detay_surum": 6,
    "butce": "keyif",
@@ -81162,8 +81150,7 @@
    "kazanc_orani": null,
    "raf": "ayricalik",
    "marka_anahtari": null,
-   "skor": 0.0,
-   "saglik_tarihi": "2026-12-22"
+   "skor": 0.0
   },
   {
    "id": "enpara-trendyol-plus-uyelik-ucretiniz-bizden",
@@ -81193,8 +81180,8 @@
    "kaynak_url": "https://www.enpara.com/kampanyalar/trendyol-plus-uyelik-ucretiniz-bizden",
    "durum": "aktif",
    "eklenme": "2026-12-22",
+   "saglik_tarihi": "2026-12-22",
    "guncellenme": "2026-12-22",
-   "banka_kategori": null,
    "detay_okundu": "2026-12-22",
    "detay_surum": 6,
    "butce": null,
@@ -81203,8 +81190,7 @@
    "kazanc_orani": null,
    "raf": "ayricalik",
    "marka_anahtari": "trendyol",
-   "skor": 0.0,
-   "saglik_tarihi": "2026-12-22"
+   "skor": 0.0
   },
   {
    "id": "enpara-yurt-disi-cikis-harci-kampanyasi",
@@ -81232,8 +81218,8 @@
    "kaynak_url": "https://www.enpara.com/kampanyalar/yurt-disi-cikis-harci-kampanyasi",
    "durum": "aktif",
    "eklenme": "2026-12-22",
+   "saglik_tarihi": "2026-12-22",
    "guncellenme": "2026-12-22",
-   "banka_kategori": null,
    "detay_okundu": "2026-12-22",
    "detay_surum": 6,
    "butce": "yurtdisi",
@@ -81242,8 +81228,7 @@
    "kazanc_orani": null,
    "raf": "ayricalik",
    "marka_anahtari": null,
-   "skor": 0.0,
-   "saglik_tarihi": "2026-12-22"
+   "skor": 0.0
   },
   {
    "id": "enpara-ogrenci-kampanyasi",
@@ -81271,8 +81256,8 @@
    "kaynak_url": "https://www.enpara.com/kampanyalar/ogrenci-kampanyasi",
    "durum": "aktif",
    "eklenme": "2026-12-22",
+   "saglik_tarihi": "2026-12-22",
    "guncellenme": "2026-12-22",
-   "banka_kategori": null,
    "detay_okundu": "2026-12-22",
    "detay_surum": 6,
    "butce": null,
@@ -81281,8 +81266,7 @@
    "kazanc_orani": null,
    "raf": "ayricalik",
    "marka_anahtari": "spotify",
-   "skor": 0.0,
-   "saglik_tarihi": "2026-12-22"
+   "skor": 0.0
   },
   {
    "id": "enpara-egitim-saglik-harcamalarinizi-ve-vergi-odemelerinizi-faizsiz-sonradan-taksitlendirin",
@@ -81310,8 +81294,8 @@
    "kaynak_url": "https://www.enpara.com/kampanyalar/egitim-saglik-harcamalarinizi-ve-vergi-odemelerinizi-faizsiz-sonradan-taksitlendirin",
    "durum": "aktif",
    "eklenme": "2026-12-22",
+   "saglik_tarihi": "2026-12-22",
    "guncellenme": "2026-12-22",
-   "banka_kategori": null,
    "detay_okundu": "2026-12-22",
    "detay_surum": 6,
    "butce": "okul",
@@ -81320,8 +81304,7 @@
    "kazanc_orani": null,
    "raf": "ayricalik",
    "marka_anahtari": null,
-   "skor": 0.0,
-   "saglik_tarihi": "2026-12-22"
+   "skor": 0.0
   },
   {
    "id": "enpara-atm-para-cekme-kampanyasi",
@@ -81349,8 +81332,8 @@
    "kaynak_url": "https://www.enpara.com/kampanyalar/atm-para-cekme-kampanyasi",
    "durum": "aktif",
    "eklenme": "2026-12-22",
+   "saglik_tarihi": "2026-12-22",
    "guncellenme": "2026-12-22",
-   "banka_kategori": null,
    "detay_okundu": "2026-12-22",
    "detay_surum": 6,
    "butce": "keyif",
@@ -81359,8 +81342,7 @@
    "kazanc_orani": null,
    "raf": "ayricalik",
    "marka_anahtari": null,
-   "skor": 0.0,
-   "saglik_tarihi": "2026-12-22"
+   "skor": 0.0
   },
   {
    "id": "enpara-otopark-kampanyasi",
@@ -81389,7 +81371,6 @@
    "durum": "bitti",
    "eklenme": "2026-12-22",
    "guncellenme": "2026-12-22",
-   "banka_kategori": null,
    "detay_okundu": "2026-12-22",
    "detay_surum": 6,
    "butce": "arac",
@@ -81426,8 +81407,8 @@
    "kaynak_url": "https://www.enpara.com/kampanyalar/muzekart-kampanyasi",
    "durum": "aktif",
    "eklenme": "2026-12-22",
+   "saglik_tarihi": "2026-12-22",
    "guncellenme": "2026-12-22",
-   "banka_kategori": null,
    "detay_okundu": "2026-12-22",
    "detay_surum": 6,
    "butce": "keyif",
@@ -81436,8 +81417,7 @@
    "kazanc_orani": null,
    "raf": "ayricalik",
    "marka_anahtari": null,
-   "skor": 0.0,
-   "saglik_tarihi": "2026-12-22"
+   "skor": 0.0
   },
   {
    "id": "enpara-canva-kampanyasi",
@@ -81465,8 +81445,8 @@
    "kaynak_url": "https://www.enpara.com/kampanyalar/canva-kampanyasi",
    "durum": "aktif",
    "eklenme": "2026-12-22",
+   "saglik_tarihi": "2026-12-22",
    "guncellenme": "2026-12-22",
-   "banka_kategori": null,
    "detay_okundu": "2026-12-22",
    "detay_surum": 6,
    "butce": "keyif",
@@ -81475,8 +81455,7 @@
    "kazanc_orani": null,
    "raf": "ayricalik",
    "marka_anahtari": null,
-   "skor": 0.0,
-   "saglik_tarihi": "2026-12-22"
+   "skor": 0.0
   },
   {
    "id": "enpara-taraftar-kampanyasi",
@@ -81504,8 +81483,8 @@
    "kaynak_url": "https://www.enpara.com/kampanyalar/taraftar-kampanyasi",
    "durum": "aktif",
    "eklenme": "2026-12-22",
+   "saglik_tarihi": "2026-12-22",
    "guncellenme": "2026-12-22",
-   "banka_kategori": null,
    "detay_okundu": "2026-12-22",
    "detay_surum": 6,
    "butce": "keyif",
@@ -81514,8 +81493,7 @@
    "kazanc_orani": null,
    "raf": "ayricalik",
    "marka_anahtari": null,
-   "skor": 0.0,
-   "saglik_tarihi": "2026-12-22"
+   "skor": 0.0
   },
   {
    "id": "enpara-tiyatro-kampanyasi",
@@ -81543,8 +81521,8 @@
    "kaynak_url": "https://www.enpara.com/kampanyalar/tiyatro-kampanyasi",
    "durum": "aktif",
    "eklenme": "2026-12-22",
+   "saglik_tarihi": "2026-12-22",
    "guncellenme": "2026-12-22",
-   "banka_kategori": null,
    "detay_okundu": "2026-12-22",
    "detay_surum": 6,
    "butce": "keyif",
@@ -81553,8 +81531,7 @@
    "kazanc_orani": null,
    "raf": "ayricalik",
    "marka_anahtari": null,
-   "skor": 0.0,
-   "saglik_tarihi": "2026-12-22"
+   "skor": 0.0
   },
   {
    "id": "enpara-findeks-risk-raporu-kampanyasi",
@@ -81583,7 +81560,6 @@
    "durum": "bitti",
    "eklenme": "2026-12-22",
    "guncellenme": "2026-12-22",
-   "banka_kategori": null,
    "detay_okundu": "2026-12-22",
    "detay_surum": 6,
    "butce": null,
@@ -82022,15 +81998,15 @@
    "bankalar": [
     "Albaraka Türk"
    ],
-   "tur": "diger",
+   "tur": "indirim",
    "kategori": "diger",
    "marka": null,
    "magazalar": [],
    "baslik": "Albaraka Türk Müşterilerine Özel OTORAPOR’ da %25 İndirim!",
-   "ozet": "Kampanya, OTORAPOR tarafından sunulan tüm paketlerde geçerli %25 indirim oranını kapsar.",
+   "ozet": "Albaraka Türk Müşterilerine Özel OTORAPOR’ da %25 İndirim!",
    "kazanc": {
-    "deger": null,
-    "birim": null
+    "deger": 25.0,
+    "birim": "yuzde"
    },
    "min_harcama_tl": null,
    "baslangic": "2026-11-23",
@@ -82042,18 +82018,17 @@
    "kaynak_url": "https://www.albaraka.com.tr/tr/kampanyalar/detay/albaraka-turk-otorapor-25-indirim",
    "durum": "aktif",
    "eklenme": "2026-12-22",
+   "saglik_tarihi": "2026-12-22",
    "guncellenme": "2026-12-22",
-   "banka_kategori": null,
    "detay_okundu": "2026-12-22",
    "detay_surum": 6,
    "butce": null,
    "yurtdisi": false,
    "kitle": "genel",
-   "kazanc_orani": null,
-   "raf": "ayricalik",
+   "kazanc_orani": 25.0,
+   "raf": "akis",
    "marka_anahtari": null,
-   "skor": 0.0,
-   "saglik_tarihi": "2026-12-22"
+   "skor": 75.0
   },
   {
    "id": "albaraka-saglik-harcamalarina-vade-farksiz-6-taksit-kampanyasi-troy-3",
@@ -82157,8 +82132,8 @@
    "kaynak_url": "https://www.albaraka.com.tr/tr/kampanyalar/detay/kirtasiye-kampanyasi-troy",
    "durum": "aktif",
    "eklenme": "2026-12-22",
+   "saglik_tarihi": "2026-12-22",
    "guncellenme": "2026-12-22",
-   "banka_kategori": null,
    "detay_okundu": "2026-12-22",
    "detay_surum": 6,
    "butce": "okul",
@@ -82167,8 +82142,7 @@
    "kazanc_orani": null,
    "raf": "ayricalik",
    "marka_anahtari": null,
-   "skor": 0.0,
-   "saglik_tarihi": "2026-12-22"
+   "skor": 0.0
   },
   {
    "id": "albaraka-hgs-talimatiniza-500-tl-worldpuan",
@@ -82272,6 +82246,7 @@
    "kaynak_url": "https://www.albaraka.com.tr/tr/kampanyalar/detay/troy-kart-ile-avansascomda-indirim-kampanyasi",
    "durum": "aktif",
    "eklenme": "2026-12-22",
+   "saglik_tarihi": "2026-12-22",
    "guncellenme": "2026-12-22",
    "detay_okundu": "2026-12-22",
    "detay_surum": 6,
@@ -82281,8 +82256,7 @@
    "kazanc_orani": null,
    "raf": "ayricalik",
    "marka_anahtari": "troykartileavansascom",
-   "skor": 0.0,
-   "saglik_tarihi": "2026-12-22"
+   "skor": 0.0
   },
   {
    "id": "albaraka-troy-kart-chippin-kampanyasi",
@@ -82295,7 +82269,7 @@
    "marka": null,
    "magazalar": [],
    "baslik": "TROY Kart Chippin Kampanyası",
-   "ozet": "Kampanya 1 Aralık 2026 saat 00.01 – 31 Aralık 2026 saat 23.59 arasında geçerlidir.",
+   "ozet": "TROY Kart Chippin Kampanyası",
    "kazanc": {
     "deger": null,
     "birim": null
@@ -82312,7 +82286,6 @@
    "eklenme": "2026-12-22",
    "saglik_tarihi": "2026-12-22",
    "guncellenme": "2026-12-22",
-   "banka_kategori": null,
    "detay_okundu": "2026-12-22",
    "detay_surum": 6,
    "butce": "giyim",
@@ -82349,6 +82322,7 @@
    "kaynak_url": "https://www.albaraka.com.tr/tr/kampanyalar/detay/troy-kartla-dandrda-1000-tl-indirim-kampanyasi",
    "durum": "aktif",
    "eklenme": "2026-12-22",
+   "saglik_tarihi": "2026-12-22",
    "guncellenme": "2026-12-22",
    "detay_okundu": "2026-12-22",
    "detay_surum": 6,
@@ -82358,8 +82332,7 @@
    "kazanc_orani": null,
    "raf": "akis",
    "marka_anahtari": "dr",
-   "skor": 20.0,
-   "saglik_tarihi": "2026-12-22"
+   "skor": 20.0
   },
   {
    "id": "albaraka-troy-kartla-idefixte-indirim-kampanyasi",
@@ -82443,15 +82416,15 @@
    "bankalar": [
     "Albaraka Türk"
    ],
-   "tur": "diger",
+   "tur": "nakit_iade",
    "kategori": "ulasim",
    "marka": null,
    "magazalar": [],
    "baslik": "Otopark ve Vale Harcamalarınıza %50 İade Albaraka’da!",
    "ozet": "Otopark ve Vale Harcamalarınıza %50 İade Albaraka’da!",
    "kazanc": {
-    "deger": null,
-    "birim": null
+    "deger": 50.0,
+    "birim": "yuzde"
    },
    "min_harcama_tl": null,
    "baslangic": "2026-12-01",
@@ -82465,16 +82438,15 @@
    "eklenme": "2026-12-22",
    "saglik_tarihi": "2026-12-22",
    "guncellenme": "2026-12-22",
-   "banka_kategori": null,
    "detay_okundu": "2026-12-22",
    "detay_surum": 6,
    "butce": "arac",
    "yurtdisi": false,
    "kitle": "genel",
-   "kazanc_orani": null,
-   "raf": "ayricalik",
+   "kazanc_orani": 50.0,
+   "raf": "akis",
    "marka_anahtari": null,
-   "skor": 0.0
+   "skor": 150.0
   },
   {
    "id": "albaraka-8-taksit-firsatiyla-kasko-zamani-3",
@@ -82502,6 +82474,7 @@
    "kaynak_url": "https://www.albaraka.com.tr/tr/kampanyalar/detay/8-taksit-firsatiyla-kasko-zamani-3",
    "durum": "aktif",
    "eklenme": "2026-12-22",
+   "saglik_tarihi": "2026-12-22",
    "guncellenme": "2026-12-22",
    "detay_okundu": "2026-12-22",
    "detay_surum": 6,
@@ -82511,8 +82484,7 @@
    "kazanc_orani": null,
    "raf": "surekli",
    "marka_anahtari": null,
-   "skor": 16.0,
-   "saglik_tarihi": "2026-12-22"
+   "skor": 16.0
   },
   {
    "id": "albaraka-limitsiz-imm-sigortasinda-vade-farksiz-3-taksit-2",
@@ -82540,6 +82512,7 @@
    "kaynak_url": "https://www.albaraka.com.tr/tr/kampanyalar/detay/limitsiz-imm-sigortasinda-vade-farksiz-3-taksit-2",
    "durum": "aktif",
    "eklenme": "2026-12-22",
+   "saglik_tarihi": "2026-12-22",
    "guncellenme": "2026-12-22",
    "detay_okundu": "2026-12-22",
    "detay_surum": 6,
@@ -82549,8 +82522,7 @@
    "kazanc_orani": null,
    "raf": "surekli",
    "marka_anahtari": null,
-   "skor": 6.0,
-   "saglik_tarihi": "2026-12-22"
+   "skor": 6.0
   },
   {
    "id": "albaraka-havalara-ucuran-kampanya",
@@ -82578,8 +82550,8 @@
    "kaynak_url": "https://www.albaraka.com.tr/tr/kampanyalar/detay/havalara-ucuran-kampanya",
    "durum": "aktif",
    "eklenme": "2026-12-22",
+   "saglik_tarihi": "2026-12-22",
    "guncellenme": "2026-12-22",
-   "banka_kategori": null,
    "detay_okundu": "2026-12-22",
    "detay_surum": 6,
    "butce": null,
@@ -82588,8 +82560,7 @@
    "kazanc_orani": null,
    "raf": "ayricalik",
    "marka_anahtari": null,
-   "skor": 0.0,
-   "saglik_tarihi": "2026-12-22"
+   "skor": 0.0
   },
   {
    "id": "albaraka-park-sizden-yarisi-bizden",
@@ -82617,6 +82588,7 @@
    "kaynak_url": "https://www.albaraka.com.tr/tr/kampanyalar/detay/park-sizden-yarisi-bizden",
    "durum": "aktif",
    "eklenme": "2026-12-22",
+   "saglik_tarihi": "2026-12-22",
    "guncellenme": "2026-12-22",
    "detay_okundu": "2026-12-22",
    "detay_surum": 6,
@@ -82626,8 +82598,7 @@
    "kazanc_orani": null,
    "raf": "ayricalik",
    "marka_anahtari": null,
-   "skor": 0.0,
-   "saglik_tarihi": "2026-12-22"
+   "skor": 0.0
   },
   {
    "id": "albaraka-keyifli-konaklamanin-albaraka-hali",
@@ -82711,35 +82682,38 @@
    "bankalar": [
     "Albaraka Türk"
    ],
-   "tur": "diger",
+   "tur": "nakit_iade",
    "kategori": "sigorta",
    "marka": null,
    "magazalar": [],
    "baslik": "Kasko Sigortası Alımlarında Akaryakıt Harcamalarına 1000 TL İade!",
    "ozet": "Kasko Sigortası Alımlarında Akaryakıt Harcamalarına 1000 TL İade!",
    "kazanc": {
-    "deger": null,
-    "birim": null
+    "deger": 1000.0,
+    "birim": "TL"
    },
-   "min_harcama_tl": null,
-   "baslangic": null,
-   "bitis": null,
-   "katilim_gerekli": null,
+   "min_harcama_tl": 1000.0,
+   "baslangic": "2026-11-18",
+   "bitis": "2026-12-31",
+   "katilim_gerekli": true,
    "katilim_kanali": "Albaraka Mobil",
    "dahil_kartlar": [],
    "haric_kartlar": [],
    "kaynak_url": "https://www.albaraka.com.tr/tr/kampanyalar/detay/kasko-sigortasi-alimlarinda-akaryakit-harcamalarina-1000-tl-iade",
    "durum": "aktif",
    "eklenme": "2026-12-22",
+   "saglik_tarihi": "2026-12-22",
    "guncellenme": "2026-12-22",
+   "banka_kategori": null,
+   "detay_okundu": "2026-12-22",
+   "detay_surum": 6,
    "butce": "arac",
    "yurtdisi": false,
    "kitle": "genel",
    "kazanc_orani": null,
-   "raf": "ayricalik",
+   "raf": "akis",
    "marka_anahtari": null,
-   "skor": 0.0,
-   "saglik_tarihi": "2026-12-22"
+   "skor": 20.0
   },
   {
    "id": "albaraka-seckin-firsatlar",
@@ -82767,6 +82741,7 @@
    "kaynak_url": "https://www.albaraka.com.tr/tr/kampanyalar/detay/seckin-firsatlar",
    "durum": "aktif",
    "eklenme": "2026-12-22",
+   "saglik_tarihi": "2026-12-22",
    "guncellenme": "2026-12-22",
    "detay_okundu": "2026-12-22",
    "detay_surum": 6,
@@ -82776,8 +82751,7 @@
    "kazanc_orani": null,
    "raf": "ayricalik",
    "marka_anahtari": "albarakamobil",
-   "skor": 0.0,
-   "saglik_tarihi": "2026-12-22"
+   "skor": 0.0
   },
   {
    "id": "albaraka-albaraka-kredi-kartinizla-igdas-faturalarinizda-3-taksit-firsati-5",
@@ -82805,6 +82779,7 @@
    "kaynak_url": "https://www.albaraka.com.tr/tr/kampanyalar/detay/albaraka-kredi-kartinizla-igdas-faturalarinizda-3-taksit-firsati-5",
    "durum": "aktif",
    "eklenme": "2026-12-22",
+   "saglik_tarihi": "2026-12-22",
    "guncellenme": "2026-12-22",
    "detay_okundu": "2026-12-22",
    "detay_surum": 6,
@@ -82814,8 +82789,7 @@
    "kazanc_orani": null,
    "raf": "surekli",
    "marka_anahtari": null,
-   "skor": 6.0,
-   "saglik_tarihi": "2026-12-22"
+   "skor": 6.0
   },
   {
    "id": "albaraka-albafx-karma-duzey-1",
@@ -82843,6 +82817,7 @@
    "kaynak_url": "https://www.albaraka.com.tr/tr/kampanyalar/detay/albafx-karma-duzey-1",
    "durum": "aktif",
    "eklenme": "2026-12-22",
+   "saglik_tarihi": "2026-12-22",
    "guncellenme": "2026-12-22",
    "detay_okundu": "2026-12-22",
    "detay_surum": 6,
@@ -82852,8 +82827,7 @@
    "kazanc_orani": null,
    "raf": "ayricalik",
    "marka_anahtari": null,
-   "skor": 0.0,
-   "saglik_tarihi": "2026-12-22"
+   "skor": 0.0
   },
   {
    "id": "albaraka-albafxte-005-komisyon-donemi-basladi-2",
@@ -82881,8 +82855,8 @@
    "kaynak_url": "https://www.albaraka.com.tr/tr/kampanyalar/detay/albafxte-005-komisyon-donemi-basladi-2",
    "durum": "aktif",
    "eklenme": "2026-12-22",
+   "saglik_tarihi": "2026-12-22",
    "guncellenme": "2026-12-22",
-   "banka_kategori": null,
    "detay_okundu": "2026-12-22",
    "detay_surum": 6,
    "butce": null,
@@ -82891,8 +82865,7 @@
    "kazanc_orani": null,
    "raf": "ayricalik",
    "marka_anahtari": null,
-   "skor": 0.0,
-   "saglik_tarihi": "2026-12-22"
+   "skor": 0.0
   },
   {
    "id": "albaraka-satirdan-sanata-ek-10-indirim-ve-vade-farksiz-4-taksit-albarakada-1_1",
@@ -82900,15 +82873,16 @@
    "bankalar": [
     "Albaraka Türk"
    ],
-   "tur": "taksit",
+   "tur": "indirim",
    "kategori": "eglence",
    "marka": null,
    "magazalar": [],
    "baslik": "Satırdan Sanata, Ek %10 İndirim ve Vade Farksız 4 Taksit Albaraka’da!",
    "ozet": "Satırdan Sanata, Ek %10 İndirim ve Vade Farksız 4 Taksit Albaraka’da!",
    "kazanc": {
-    "deger": 4,
-    "birim": "taksit"
+    "deger": 10.0,
+    "birim": "yuzde",
+    "ek_taksit": 4
    },
    "min_harcama_tl": null,
    "baslangic": "2026-10-01",
@@ -82920,17 +82894,17 @@
    "kaynak_url": "https://www.albaraka.com.tr/tr/kampanyalar/detay/satirdan-sanata-ek-10-indirim-ve-vade-farksiz-4-taksit-albarakada-1_1",
    "durum": "aktif",
    "eklenme": "2026-12-22",
+   "saglik_tarihi": "2026-12-22",
    "guncellenme": "2026-12-22",
    "detay_okundu": "2026-12-22",
    "detay_surum": 6,
    "butce": "keyif",
    "yurtdisi": false,
    "kitle": "genel",
-   "kazanc_orani": null,
+   "kazanc_orani": 10.0,
    "raf": "surekli",
    "marka_anahtari": null,
-   "skor": 8.0,
-   "saglik_tarihi": "2026-12-22"
+   "skor": 34.0
   },
   {
    "id": "albaraka-trend-kredi-kart-kirtasiye-harcamalari-indirim-kampanyasi",
@@ -82976,15 +82950,15 @@
    "bankalar": [
     "Albaraka Türk"
    ],
-   "tur": "diger",
+   "tur": "indirim",
    "kategori": "eglence",
    "marka": null,
    "magazalar": [],
    "baslik": "Trend Kredi Kart ile Sinema Harcamalarına %25 İndirim!",
    "ozet": "Trend Kredi Kart ile Sinema Harcamalarına %25 İndirim!",
    "kazanc": {
-    "deger": null,
-    "birim": null
+    "deger": 25.0,
+    "birim": "yuzde"
    },
    "min_harcama_tl": null,
    "baslangic": "2026-01-01",
@@ -83003,10 +82977,10 @@
    "butce": "keyif",
    "yurtdisi": false,
    "kitle": "genel",
-   "kazanc_orani": null,
-   "raf": "ayricalik",
+   "kazanc_orani": 25.0,
+   "raf": "surekli",
    "marka_anahtari": null,
-   "skor": 0.0
+   "skor": 75.0
   },
   {
    "id": "albaraka-enterprise-arac-kiralama-kampanyasi",
@@ -83034,8 +83008,8 @@
    "kaynak_url": "https://www.albaraka.com.tr/tr/kampanyalar/detay/enterprise-arac-kiralama-kampanyasi",
    "durum": "aktif",
    "eklenme": "2026-12-22",
+   "saglik_tarihi": "2026-12-22",
    "guncellenme": "2026-12-22",
-   "banka_kategori": null,
    "detay_okundu": "2026-12-22",
    "detay_surum": 6,
    "butce": "keyif",
@@ -83044,8 +83018,7 @@
    "kazanc_orani": null,
    "raf": "ayricalik",
    "marka_anahtari": null,
-   "skor": 0.0,
-   "saglik_tarihi": "2026-12-22"
+   "skor": 0.0
   },
   {
    "id": "albaraka-enterprise-arac-kiralama-kampanyasi-35-indirim-1",
@@ -83053,15 +83026,15 @@
    "bankalar": [
     "Albaraka Türk"
    ],
-   "tur": "diger",
+   "tur": "indirim",
    "kategori": "seyahat",
    "marka": null,
    "magazalar": [],
    "baslik": "Enterprise Araç Kiralama Kampanyası | %35 İndirim!",
    "ozet": "Enterprise Araç Kiralama Kampanyası | %35 İndirim!",
    "kazanc": {
-    "deger": null,
-    "birim": null
+    "deger": 35.0,
+    "birim": "yuzde"
    },
    "min_harcama_tl": null,
    "baslangic": "2026-07-06",
@@ -83079,10 +83052,11 @@
    "butce": "keyif",
    "yurtdisi": false,
    "kitle": "genel",
-   "kazanc_orani": null,
-   "raf": "ayricalik",
+   "kazanc_orani": 35.0,
+   "raf": "surekli",
    "marka_anahtari": null,
-   "skor": 0.0
+   "skor": 105.0,
+   "saglik_tarihi": "2026-12-22"
   },
   {
    "id": "albaraka-business-kart-ile-elektronik-urun-harcamaniza-250-tl-worldpuan",
@@ -83110,6 +83084,7 @@
    "kaynak_url": "https://www.albaraka.com.tr/tr/kampanyalar/detay/business-kart-ile-elektronik-urun-harcamaniza-250-tl-worldpuan",
    "durum": "aktif",
    "eklenme": "2026-12-22",
+   "saglik_tarihi": "2026-12-22",
    "guncellenme": "2026-12-22",
    "detay_okundu": "2026-12-22",
    "detay_surum": 6,
@@ -83119,8 +83094,7 @@
    "kazanc_orani": 5.0,
    "raf": "akis",
    "marka_anahtari": null,
-   "skor": 15.0,
-   "saglik_tarihi": "2026-12-22"
+   "skor": 15.0
   },
   {
    "id": "albaraka-restoran-harcamalariniza-ozel-10-indirim-firsati-1",
@@ -83128,15 +83102,15 @@
    "bankalar": [
     "Albaraka Türk"
    ],
-   "tur": "diger",
+   "tur": "indirim",
    "kategori": "restoran",
    "marka": null,
    "magazalar": [],
    "baslik": "Restoran Harcamalarınıza Özel %10 İndirim Fırsatı!",
    "ozet": "Restoran Harcamalarınıza Özel %10 İndirim Fırsatı!",
    "kazanc": {
-    "deger": null,
-    "birim": null
+    "deger": 10.0,
+    "birim": "yuzde"
    },
    "min_harcama_tl": null,
    "baslangic": "2026-01-01",
@@ -83154,10 +83128,11 @@
    "butce": "keyif",
    "yurtdisi": false,
    "kitle": "genel",
-   "kazanc_orani": null,
-   "raf": "ayricalik",
+   "kazanc_orani": 10.0,
+   "raf": "surekli",
    "marka_anahtari": null,
-   "skor": 0.0
+   "skor": 30.0,
+   "saglik_tarihi": "2026-12-22"
   },
   {
    "id": "albaraka-otopark-harcamalariniza-ozel-10-indirim-firsati-1",
@@ -83165,15 +83140,15 @@
    "bankalar": [
     "Albaraka Türk"
    ],
-   "tur": "diger",
+   "tur": "indirim",
    "kategori": "ulasim",
    "marka": null,
    "magazalar": [],
    "baslik": "Otopark Harcamalarınıza Özel %10 İndirim Fırsatı!",
    "ozet": "Otopark Harcamalarınıza Özel %10 İndirim Fırsatı!",
    "kazanc": {
-    "deger": null,
-    "birim": null
+    "deger": 10.0,
+    "birim": "yuzde"
    },
    "min_harcama_tl": null,
    "baslangic": "2026-01-01",
@@ -83186,16 +83161,16 @@
    "durum": "aktif",
    "eklenme": "2026-12-22",
    "guncellenme": "2026-12-22",
-   "banka_kategori": null,
    "detay_okundu": "2026-12-22",
    "detay_surum": 6,
    "butce": "arac",
    "yurtdisi": false,
    "kitle": "genel",
-   "kazanc_orani": null,
-   "raf": "ayricalik",
+   "kazanc_orani": 10.0,
+   "raf": "surekli",
    "marka_anahtari": null,
-   "skor": 0.0
+   "skor": 30.0,
+   "saglik_tarihi": "2026-12-22"
   },
   {
    "id": "albaraka-konaklamanin-ayricalikli-hali-1",
@@ -83232,7 +83207,8 @@
    "kazanc_orani": null,
    "raf": "ayricalik",
    "marka_anahtari": null,
-   "skor": 0.0
+   "skor": 0.0,
+   "saglik_tarihi": "2026-12-22"
   },
   {
    "id": "albaraka-ortak-atm-is-birlikleri",
@@ -83278,15 +83254,15 @@
    "bankalar": [
     "Albaraka Türk"
    ],
-   "tur": "diger",
+   "tur": "indirim",
    "kategori": "seyahat",
    "marka": null,
    "magazalar": [],
    "baslik": "Yolcu360 - Yurt Dışı Araç Kiralamalarında %20 İndirim!",
    "ozet": "Yolcu360 - Yurt Dışı Araç Kiralamalarında %20 İndirim!",
    "kazanc": {
-    "deger": null,
-    "birim": null
+    "deger": 20.0,
+    "birim": "yuzde"
    },
    "min_harcama_tl": null,
    "baslangic": "2026-11-01",
@@ -83305,10 +83281,10 @@
    "butce": "yurtdisi",
    "yurtdisi": true,
    "kitle": "genel",
-   "kazanc_orani": null,
-   "raf": "ayricalik",
+   "kazanc_orani": 20.0,
+   "raf": "akis",
    "marka_anahtari": null,
-   "skor": 0.0
+   "skor": 60.0
   },
   {
    "id": "albaraka-yolcu360-yurt-ici-arac-kiralamada-10-indirim",
@@ -83316,20 +83292,20 @@
    "bankalar": [
     "Albaraka Türk"
    ],
-   "tur": "diger",
+   "tur": "indirim",
    "kategori": "seyahat",
    "marka": null,
    "magazalar": [],
    "baslik": "Yolcu360 - Yurt İçi Araç Kiralamada %10 İndirim!",
-   "ozet": "Yolcu360 - Yurt İçi Araç Kiralamada %10 İndirim!",
+   "ozet": "Kampanya %10 indirim sağlamaktadır. 0850 360 5 360 Yolcu360 Misafir Merkezini arayıp Yolcu360 indirim kodunuzu ileterek indirimli fiyatlardan kiralama işleminizi yapabilirsiniz.",
    "kazanc": {
-    "deger": null,
-    "birim": null
+    "deger": 10.0,
+    "birim": "yuzde"
    },
    "min_harcama_tl": null,
-   "baslangic": null,
-   "bitis": null,
-   "katilim_gerekli": null,
+   "baslangic": "2026-11-01",
+   "bitis": "2026-12-31",
+   "katilim_gerekli": false,
    "katilim_kanali": "Albaraka Mobil",
    "dahil_kartlar": [],
    "haric_kartlar": [],
@@ -83337,13 +83313,17 @@
    "durum": "aktif",
    "eklenme": "2026-12-22",
    "guncellenme": "2026-12-22",
+   "banka_kategori": null,
+   "detay_okundu": "2026-12-22",
+   "detay_surum": 6,
    "butce": "keyif",
    "yurtdisi": false,
    "kitle": "genel",
-   "kazanc_orani": null,
-   "raf": "ayricalik",
+   "kazanc_orani": 10.0,
+   "raf": "akis",
    "marka_anahtari": null,
-   "skor": 0.0
+   "skor": 30.0,
+   "saglik_tarihi": "2026-12-22"
   },
   {
    "id": "albaraka-esimbookingte-50-indirim",
@@ -83351,15 +83331,15 @@
    "bankalar": [
     "Albaraka Türk"
    ],
-   "tur": "diger",
+   "tur": "indirim",
    "kategori": "seyahat",
    "marka": null,
    "magazalar": [],
    "baslik": "eSIMbooking'te %50 İndirim!",
    "ozet": "eSIMbooking'te %50 İndirim!",
    "kazanc": {
-    "deger": null,
-    "birim": null
+    "deger": 50.0,
+    "birim": "yuzde"
    },
    "min_harcama_tl": null,
    "baslangic": "2026-11-01",
@@ -83371,17 +83351,17 @@
    "kaynak_url": "https://www.albaraka.com.tr/tr/kampanyalar/detay/esimbookingte-50-indirim",
    "durum": "aktif",
    "eklenme": "2026-12-22",
+   "saglik_tarihi": "2026-12-22",
    "guncellenme": "2026-12-22",
    "detay_okundu": "2026-12-22",
    "detay_surum": 6,
    "butce": "keyif",
    "yurtdisi": false,
    "kitle": "genel",
-   "kazanc_orani": null,
-   "raf": "ayricalik",
+   "kazanc_orani": 50.0,
+   "raf": "akis",
    "marka_anahtari": null,
-   "skor": 0.0,
-   "saglik_tarihi": "2026-12-22"
+   "skor": 150.0
   }
  ]
 }
