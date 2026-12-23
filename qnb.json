@@ -1,5 +1,5 @@
 {
- "guncellenme": "2026-12-22",
+ "guncellenme": "2026-12-23",
  "kampanyalar": [
   {
    "id": "cardfinans-amazonda-pesin-fiyatina-9-aya-varan-taksit-43799",
@@ -145,15 +145,15 @@
    "bankalar": [
     "QNB"
    ],
-   "tur": "diger",
+   "tur": "indirim",
    "kategori": "diger",
    "marka": null,
    "magazalar": [],
    "baslik": "QNB Dijital Ödeme Çözümleriyle 750 TL İndirim Fırsatı!",
    "ozet": "QNB Kredi Kartı ve QNB First bireysel kredi kartlarınızla 31 Aralık'a kadar Karekod ile Ödeme veya Mobil Temassız Ödeme (NFC) ile tek seferde yapacağınız her 1.500 TL ve üzeri harcamanıza 50 TL, toplamda 750 TL indirim fırsatı!",
    "kazanc": {
-    "deger": null,
-    "birim": null
+    "deger": 750.0,
+    "birim": "TL"
    },
    "min_harcama_tl": 1500.0,
    "baslangic": null,
@@ -171,7 +171,7 @@
    "bankalar": [
     "QNB"
    ],
-   "tur": "diger",
+   "tur": "indirim",
    "kategori": "diger",
    "marka": null,
    "magazalar": [
@@ -180,8 +180,8 @@
    "baslik": "QNB Kredi Kartı'nızla Dijital Platform Harcamalarına %20 İndirim Fırsatı!",
    "ozet": "31 Aralık 2026’ya kadar QNB bireysel kredi kartınızla kampanyaya katıldıktan sonra yapacağınız seçili Dijital Platform harcamalarınızdan %20, toplamda 200 TL’ye varan indirim kazanabilirsiniz.",
    "kazanc": {
-    "deger": null,
-    "birim": null
+    "deger": 20.0,
+    "birim": "yuzde"
    },
    "min_harcama_tl": null,
    "baslangic": null,
@@ -199,15 +199,15 @@
    "bankalar": [
     "QNB"
    ],
-   "tur": "diger",
+   "tur": "indirim",
    "kategori": "restoran",
    "marka": null,
    "magazalar": [],
    "baslik": "QNB Terminal Kadıköy Restoran Harcamalarında %10’dan Başlayan İndirim!",
    "ozet": "QNB Kredi Kartı’nızla QNB Terminal Kadıköy’de seçili restoran ve kafelerde yapacağınız harcamalarda ve 7DE7 mobil uygulamasından yapacağınız cüzdan yüklemelerinizde 1 Temmuz- 31 Aralık 2026 tarihleri arasında %10’dan başlayan indirim!",
    "kazanc": {
-    "deger": null,
-    "birim": null
+    "deger": 10.0,
+    "birim": "yuzde"
    },
    "min_harcama_tl": null,
    "baslangic": "2026-07-01",

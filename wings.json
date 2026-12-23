@@ -1,5 +1,5 @@
 {
- "guncellenme": "2026-12-22",
+ "guncellenme": "2026-12-23",
  "kampanyalar": [
   {
    "id": "wings-mavide-chip-para-firsati",
@@ -205,15 +205,15 @@
    "bankalar": [
     "Akbank"
    ],
-   "tur": "diger",
+   "tur": "indirim",
    "kategori": "elektronik",
    "marka": null,
    "magazalar": [],
    "baslik": "brillantstore.com.tr’de %40 İndirim Fırsatı!",
    "ozet": "brillantstore.com.tr’de %40 İndirim Fırsatı!",
    "kazanc": {
-    "deger": null,
-    "birim": null
+    "deger": 40.0,
+    "birim": "yuzde"
    },
    "min_harcama_tl": null,
    "baslangic": "2026-08-01",
@@ -910,15 +910,15 @@
    "bankalar": [
     "Akbank"
    ],
-   "tur": "diger",
+   "tur": "indirim",
    "kategori": "kozmetik",
    "marka": null,
    "magazalar": [],
    "baslik": "IN Street Mağazalarında %10 İndirim!",
    "ozet": "IN Street Mağazalarında %10 İndirim!",
    "kazanc": {
-    "deger": null,
-    "birim": null
+    "deger": 10.0,
+    "birim": "yuzde"
    },
    "min_harcama_tl": null,
    "baslangic": "2026-11-01",
@@ -1063,15 +1063,15 @@
    "bankalar": [
     "Akbank"
    ],
-   "tur": "diger",
+   "tur": "indirim",
    "kategori": "eglence",
    "marka": null,
    "magazalar": [],
    "baslik": "Wings'e Özel letgo'da İlanların için Vitamin Alımlarında %25 İndirim!",
    "ozet": "Wings'e Özel letgo'da İlanların için Vitamin Alımlarında %25 İndirim!",
    "kazanc": {
-    "deger": null,
-    "birim": null
+    "deger": 25.0,
+    "birim": "yuzde"
    },
    "min_harcama_tl": null,
    "baslangic": "2026-12-01",
@@ -1153,15 +1153,15 @@
    "bankalar": [
     "Akbank"
    ],
-   "tur": "diger",
+   "tur": "indirim",
    "kategori": "restoran",
    "marka": "Kahve.com",
    "magazalar": [],
    "baslik": "Kahve.com'da Moliendo Kahvelerde %15 İndirim Fırsatı!",
    "ozet": "Kahve.com'da Moliendo Kahvelerde %15 İndirim Fırsatı!",
    "kazanc": {
-    "deger": null,
-    "birim": null
+    "deger": 15.0,
+    "birim": "yuzde"
    },
    "min_harcama_tl": null,
    "baslangic": "2026-07-01",
@@ -1213,15 +1213,15 @@
    "bankalar": [
     "Akbank"
    ],
-   "tur": "diger",
+   "tur": "indirim",
    "kategori": "eglence",
    "marka": null,
    "magazalar": [],
    "baslik": "Wings'e Özel letgo'da Cüzdanım Güvende ile Yapacağınız Alışverişinize 200 TL İndirim!",
    "ozet": "Wings'e Özel letgo'da Cüzdanım Güvende ile Yapacağınız Alışverişinize 200 TL İndirim!",
    "kazanc": {
-    "deger": null,
-    "birim": null
+    "deger": 200.0,
+    "birim": "TL"
    },
    "min_harcama_tl": null,
    "baslangic": "2026-12-01",
@@ -1699,6 +1699,37 @@
    ],
    "haric_kartlar": [],
    "kaynak_url": "https://www.wingscard.com.tr/kampanyalar/ayakkabi-dunyasinda-cp-firsati",
+   "durum": "aktif",
+   "banka_kategori": "Giyim/Kozmetik/Aksesuar"
+  },
+  {
+   "id": "wings-watsons-magazalarinda-cp-kampanyasi",
+   "program": "wings",
+   "bankalar": [
+    "Akbank"
+   ],
+   "tur": "puan",
+   "kategori": "kozmetik",
+   "marka": "Watsons",
+   "magazalar": [],
+   "baslik": "Watsons Mağazalarında 150 TL'ye Varan Chip-Para!",
+   "ozet": "Watsons Mağazalarında 150 TL'ye Varan Chip-Para!",
+   "kazanc": {
+    "deger": 150.0,
+    "birim": "TL_puan"
+   },
+   "min_harcama_tl": null,
+   "baslangic": "2026-12-22",
+   "bitis": "2026-12-31",
+   "katilim_gerekli": null,
+   "katilim_kanali": "Juzdan / Akbank Mobil",
+   "dahil_kartlar": [
+    "wings",
+    "wings-black",
+    "wings-private"
+   ],
+   "haric_kartlar": [],
+   "kaynak_url": "https://www.wingscard.com.tr/kampanyalar/watsons-magazalarinda-cp-kampanyasi",
    "durum": "aktif",
    "banka_kategori": "Giyim/Kozmetik/Aksesuar"
   },
@@ -2694,15 +2725,15 @@
    "bankalar": [
     "Akbank"
    ],
-   "tur": "diger",
+   "tur": "indirim",
    "kategori": "kozmetik",
    "marka": null,
    "magazalar": [],
    "baslik": "reebok.com.tr’de 700 TL İndirim!",
    "ozet": "reebok.com.tr’de 700 TL İndirim!",
    "kazanc": {
-    "deger": null,
-    "birim": null
+    "deger": 700.0,
+    "birim": "TL"
    },
    "min_harcama_tl": null,
    "baslangic": "2026-12-04",
@@ -2725,15 +2756,15 @@
    "bankalar": [
     "Akbank"
    ],
-   "tur": "diger",
+   "tur": "indirim",
    "kategori": "kozmetik",
    "marka": null,
    "magazalar": [],
    "baslik": "ninewest.com.tr’de 800 TL İndirim!",
    "ozet": "ninewest.com.tr’de 800 TL İndirim!",
    "kazanc": {
-    "deger": null,
-    "birim": null
+    "deger": 800.0,
+    "birim": "TL"
    },
    "min_harcama_tl": null,
    "baslangic": "2026-12-04",
@@ -2756,15 +2787,15 @@
    "bankalar": [
     "Akbank"
    ],
-   "tur": "diger",
+   "tur": "indirim",
    "kategori": "giyim",
    "marka": "Instreet",
    "magazalar": [],
    "baslik": "instreet.com.tr’de 700 TL İndirim!",
    "ozet": "instreet.com.tr’de 700 TL İndirim!",
    "kazanc": {
-    "deger": null,
-    "birim": null
+    "deger": 700.0,
+    "birim": "TL"
    },
    "min_harcama_tl": null,
    "baslangic": "2026-12-04",
@@ -2817,15 +2848,15 @@
    "bankalar": [
     "Akbank"
    ],
-   "tur": "diger",
+   "tur": "indirim",
    "kategori": "kozmetik",
    "marka": "Wings ile lumberjack.com.tr",
    "magazalar": [],
    "baslik": "Wings ile lumberjack.com.tr’de 500 TL İndirim!",
    "ozet": "Wings ile lumberjack.com.tr’de 500 TL İndirim!",
    "kazanc": {
-    "deger": null,
-    "birim": null
+    "deger": 500.0,
+    "birim": "TL"
    },
    "min_harcama_tl": null,
    "baslangic": "2026-12-04",
@@ -2848,15 +2879,15 @@
    "bankalar": [
     "Akbank"
    ],
-   "tur": "diger",
+   "tur": "indirim",
    "kategori": "giyim",
    "marka": "FLO",
    "magazalar": [],
    "baslik": "FLO Mağazalarında %15 İndirim!",
    "ozet": "FLO Mağazalarında %15 İndirim!",
    "kazanc": {
-    "deger": null,
-    "birim": null
+    "deger": 15.0,
+    "birim": "yuzde"
    },
    "min_harcama_tl": null,
    "baslangic": "2026-11-01",
@@ -2879,15 +2910,15 @@
    "bankalar": [
     "Akbank"
    ],
-   "tur": "diger",
+   "tur": "indirim",
    "kategori": "giyim",
    "marka": "FLO",
    "magazalar": [],
    "baslik": "Flo.com.tr’de 500 TL İndirim!",
    "ozet": "Flo.com.tr’de 500 TL İndirim!",
    "kazanc": {
-    "deger": null,
-    "birim": null
+    "deger": 500.0,
+    "birim": "TL"
    },
    "min_harcama_tl": null,
    "baslangic": "2026-12-04",
@@ -3003,7 +3034,7 @@
    "bankalar": [
     "Akbank"
    ],
-   "tur": "diger",
+   "tur": "indirim",
    "kategori": "giyim",
    "marka": "Pazarama",
    "magazalar": [
@@ -3012,8 +3043,8 @@
    "baslik": "Wings'e Özel Pazarama Tatil'de 7.500 TL'ye Varan İndirim!",
    "ozet": "Wings'e Özel Pazarama Tatil'de 7.500 TL'ye Varan İndirim!",
    "kazanc": {
-    "deger": null,
-    "birim": null
+    "deger": 7500.0,
+    "birim": "TL"
    },
    "min_harcama_tl": null,
    "baslangic": "2026-12-01",
