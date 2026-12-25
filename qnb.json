@@ -1,5 +1,5 @@
 {
- "guncellenme": "2026-12-24",
+ "guncellenme": "2026-12-25",
  "kampanyalar": [
   {
    "id": "cardfinans-amazonda-pesin-fiyatina-9-aya-varan-taksit-43799",
@@ -140,6 +140,33 @@
    "durum": "aktif"
   },
   {
+   "id": "cardfinans-oxxoda-500-tl-degerinde-parapuan-ve-5-taksit-43627",
+   "program": "cardfinans",
+   "bankalar": [
+    "QNB"
+   ],
+   "tur": "puan",
+   "kategori": "diger",
+   "marka": "OXXO",
+   "magazalar": [],
+   "baslik": "OXXO’da 500 TL değerinde ParaPuan ve 5 taksit!",
+   "ozet": "QNB Kredi Kartı'nızla QNB POS'larından 05 Kasım-31 Aralık 2026 tarihleri arasında OXXO mağazalarından veya oxxo.com.tr’den tek seferde yapacağınız 3.000 TL ve üzeri alışverişinize OXXO mağazalarında geçerli 500 TL değerinde ParaPuan hediye!",
+   "kazanc": {
+    "deger": 500.0,
+    "birim": "TL_puan",
+    "ek_taksit": 5
+   },
+   "min_harcama_tl": 3000.0,
+   "baslangic": "2026-11-05",
+   "bitis": "2026-12-31",
+   "katilim_gerekli": true,
+   "katilim_kanali": "SMS / QNB Mobil",
+   "dahil_kartlar": [],
+   "haric_kartlar": [],
+   "kaynak_url": "https://www.qnbcard.com.tr/kampanyalar/oxxoda-500-tl-degerinde-parapuan-ve-5-taksit-43627",
+   "durum": "aktif"
+  },
+  {
    "id": "cardfinans-qnb-dijital-odeme-cozumleriyle-750-tl-indirim-firsati-43781",
    "program": "cardfinans",
    "bankalar": [
@@ -204,14 +231,14 @@
    "marka": null,
    "magazalar": [],
    "baslik": "QNB Terminal Kadıköy Restoran Harcamalarında %10’dan Başlayan İndirim!",
-   "ozet": "QNB Kredi Kartı’nızla QNB Terminal Kadıköy’de seçili restoran ve kafelerde yapacağınız harcamalarda ve 7DE7 mobil uygulamasından yapacağınız cüzdan yüklemelerinizde 1 Temmuz- 31 Aralık 2026 tarihleri arasında %10’dan başlayan indirim!",
+   "ozet": "QNB Kredi Kartı’nızla QNB Terminal Kadıköy’de seçili restoran ve kafelerde yapacağınız harcamalarda ve 7DE7 mobil uygulamasından yapacağınız cüzdan yüklemelerinizde 1 Temmuz 2026 - 28 Şubat 2027 tarihleri arasında %10’dan başlayan indirim!",
    "kazanc": {
     "deger": 10.0,
     "birim": "yuzde"
    },
    "min_harcama_tl": null,
    "baslangic": "2026-07-01",
-   "bitis": "2026-12-31",
+   "bitis": "2027-02-28",
    "katilim_gerekli": false,
    "katilim_kanali": "SMS / QNB Mobil",
    "dahil_kartlar": [],
@@ -299,32 +326,6 @@
    "dahil_kartlar": [],
    "haric_kartlar": [],
    "kaynak_url": "https://www.qnbcard.com.tr/kampanyalar/yilbasi-kampanyalarimiz-ile-10000-tlye-varan-parapuan-kazanin-43715",
-   "durum": "aktif"
-  },
-  {
-   "id": "cardfinans-zara-massimo-dutti-oysho-bershka-pullandbear-stradivarius-lefties-ve-zara-home-magazalarinda-1000-tl-parapuan",
-   "program": "cardfinans",
-   "bankalar": [
-    "QNB"
-   ],
-   "tur": "puan",
-   "kategori": "giyim",
-   "marka": "Zara",
-   "magazalar": [],
-   "baslik": "Zara, Massimo Dutti, Oysho, Bershka, Pull&Bear, Stradivarius, Lefties ve Zara Home mağazalarında 1.000 TL ParaPuan!",
-   "ozet": "QNB Kredi Kartı’nızla 01-24 Aralık 2026 tarihleri arasında Zara, Massimo Dutti, Oysho, Bershka, Pull&Bear, Stradivarius, Lefties ve Zara Home mağazalarından toplam yapacağınız 15.000 TL ve üzeri alışverişinize Zara, Massimo Dutti, Oysho, Bershka, Pull&Bear, Stradivarius, Lefties ve Zara Home mağazal",
-   "kazanc": {
-    "deger": 1000.0,
-    "birim": "TL_puan"
-   },
-   "min_harcama_tl": 15000.0,
-   "baslangic": "2026-12-01",
-   "bitis": "2026-12-24",
-   "katilim_gerekli": false,
-   "katilim_kanali": "SMS / QNB Mobil",
-   "dahil_kartlar": [],
-   "haric_kartlar": [],
-   "kaynak_url": "https://www.qnbcard.com.tr/kampanyalar/zara-massimo-dutti-oysho-bershka-pullandbear-stradivarius-lefties-ve-zara-home-magazalarinda-1000-tl-parapuan-43791",
    "durum": "aktif"
   }
  ]
